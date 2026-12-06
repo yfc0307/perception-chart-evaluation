@@ -45,6 +45,10 @@
       "sha256": "3d79980a09b4e8ea2c0859db6b669c33ff86bdd614dae2e85efbbc64356bbdf6",
       "bytes": 244
     },
+    "AGENTS.md": {
+      "sha256": "245c224f69118b3304124dc95d3cb293de40c259297cafe8b779f8f166ac5268",
+      "bytes": 1229
+    },
     "LICENSE": {
       "sha256": "933d46427b512c746063d0876e76e8f35975bfd602820288a6ab4b59e4f5d20c",
       "bytes": 1106
