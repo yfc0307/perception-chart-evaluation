@@ -2,7 +2,7 @@
 
 Code and results for **Perception-Inspired Evaluation of Rhythm-Game Chart Generators Through Four Complementary Representations**.
 
-We compare two-view, four-view and fusion evaluators using song retrieval, bar shuffling, lane transformations and generated osu!mania charts.
+The study compares two-view, four-view and fusion evaluators using song retrieval, bar shuffling, lane transformations and generated osu!mania charts.
 
 ## Reproduce the results
 
