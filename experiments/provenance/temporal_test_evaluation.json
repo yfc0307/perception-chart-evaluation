@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "split": "test",
+  "signature": "3874d42aa15ea9e3c6393f17219440b021f083a589400732de45862d9d07f7ab",
+  "protocol": {
+    "version": "bar_shuffle_v1",
+    "corruption_seed": 20261206,
+    "fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "variants_per_condition": 10,
+    "duplicate_retry_limit": 32,
+    "model_seeds": [
+      20261202,
+      114514,
+      1919810
+    ],
+    "methods": [
+      "two_view",
+      "four_view",
+      "fusion"
+    ],
+    "precision": "fp32",
+    "tf32": false,
+    "chart_batch_size": 8,
+    "tie_tolerance": 1e-06,
+    "identity_score_tolerance": 1e-05,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 20261206,
+    "score": "unscaled_cosine; fusion=(AC+AV+SC+SV)/4; no mean-vector renormalization",
+    "selection": "existing best.pt checkpoints selected by previous A-C validation retrieval",
+    "eligibility": "complete internal bars, compatible timing region/meter/tempo, no hold crossing either boundary",
+    "labels": "reviewed_original versus synthetic_temporal_rearrangement; not expert-confirmed quality labels",
+    "test_history": "Existing test partition is training-disjoint; earlier project test analyses exist. Not a newly collected external test.",
+    "gate": "engineering checks only; no minimum validation accuracy and no tuning on test scores"
+  },
+  "implementation_sha256": {
+    "<PROJECT_ROOT>/four_view/scripts/run_bar_shuffle_benchmark.py": "db5ede62e76b597582ccc5356e4fd71dbae10e0438308a8537bc4111ab7acd1e",
+    "<PROJECT_ROOT>/four_view/fourview/bar_shuffle.py": "4c678918de78a29e24d7fb742ef14187d39465245b22a1dd015acc504e76b13a",
+    "<PROJECT_ROOT>/four_view/fourview/shuffle_metrics.py": "4e2818a17f649edaf527d9bc74709e0ac55797ae4b28be430193ca82b66b12e9"
+  },
+  "checkpoint_provenance": {
+    "two_view_20261202": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/best.pt",
+      "sha256": "4c5b44220efcf3acfd1edf45990f075781b5041e0c8c76f6ebbc89391cff41a3",
+      "global_step": 1000,
+      "views": [
+        "A",
+        "C"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "four_view_20261202": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202/best.pt",
+      "sha256": "f6e2464f98c84d6569c0dd14ba021cf6c133be3949bb7b7040330b4dad74930c",
+      "global_step": 1440,
+      "views": [
+        "A",
+        "S",
+        "C",
+        "V"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "two_view_114514": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed114514/best.pt",
+      "sha256": "16cbf8d101a416fd524e510c474d985ad3864ab73e7203309254f02cabbd3480",
+      "global_step": 1360,
+      "views": [
+        "A",
+        "C"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "four_view_114514": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514/best.pt",
+      "sha256": "eceea058b61ef8976d1c085adbe8a5c15ff3ea56aaae12622d765fc455701838",
+      "global_step": 1360,
+      "views": [
+        "A",
+        "S",
+        "C",
+        "V"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "two_view_1919810": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed1919810/best.pt",
+      "sha256": "fdf407c0fe284d095144c986b248d165e2a6c1983dbae0fe6d208f1e55788bd4",
+      "global_step": 320,
+      "views": [
+        "A",
+        "C"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "four_view_1919810": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed1919810/best.pt",
+      "sha256": "d15a403d29684999520ee4389bf77bd887d3e7785b0891d0cb3f328181ec47af",
+      "global_step": 1240,
+      "views": [
+        "A",
+        "S",
+        "C",
+        "V"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    }
+  },
+  "counts": {
+    "source_charts": 112,
+    "source_recordings": 81,
+    "source_families": 78,
+    "eligible_charts": 107,
+    "variants": 3066,
+    "by_condition": {
+      "25": 1023,
+      "50": 1023,
+      "100": 1020
+    }
+  },
+  "score_rows": 27594,
+  "training_performed": false,
+  "original_image_identity_all_passed": true,
+  "all_source_and_candidate_hashes_verified": true,
+  "identity_max_absolute_score_error": 1.0584140730518499e-07,
+  "elapsed_seconds": 352.219000000041,
+  "finished_utc": "2026-12-06T06:41:23.880521+00:00",
+  "candidates_sha256": "4388d7a854934e922be678f91dda69178e3b1c2291ebab5533f5f07a39bcf7af",
+  "scores_sha256": "c6dd5b64fa05afb844dffc574e44c18262fc97b0b5a176a339c4a368f5f009c0",
+  "summary_sha256": "fe4dea5d5dcd6ba5dbb41cd15433cb93c53570ccff6e8af65560b5be668e2d20"
+}

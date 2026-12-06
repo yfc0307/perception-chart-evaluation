@@ -1,0 +1,49 @@
+{
+  "data": {
+    "processed_dir": "artifacts/processed",
+    "audio_cache_dir": "artifacts/audio/mert-v1-95m"
+  },
+  "audio": {
+    "model_id": "m-a-p/MERT-v1-95M",
+    "revision": "12af15fef9d0ac838c3f475bfbbf26d2060dd4f5",
+    "sample_rate": 24000,
+    "window_seconds": 5.0,
+    "pool_seconds": 0.25,
+    "window_batch_size": 16,
+    "device": "cuda",
+    "cache_dir": ".cache/huggingface"
+  },
+  "model": {
+    "hidden_dim": 256,
+    "embedding_dim": 256,
+    "event_feature_dim": 6,
+    "bar_feature_dim": 8,
+    "audio_feature_dim": 768,
+    "bar_layers": 2,
+    "chart_layers": 4,
+    "audio_layers": 4,
+    "heads": 8,
+    "ff_dim": 1024,
+    "dropout": 0.1,
+    "bar_microbatch_size": 64,
+    "checkpoint_bars": true
+  },
+  "training": {
+    "seed": 20261202,
+    "epochs": 50,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "warmup_fraction": 0.05,
+    "patience": 8,
+    "grad_clip": 1.0,
+    "num_workers": 0,
+    "precision": "bf16",
+    "device": "cuda",
+    "num_threads": 4
+  },
+  "run_dir": "runs/original_audio_chart",
+  "evaluation": {
+    "batch_size": 8
+  }
+}

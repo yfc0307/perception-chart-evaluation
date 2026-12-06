@@ -1,0 +1,300 @@
+{
+  "selection_pair": "A-C",
+  "selection_score": 0.34411365269017735,
+  "audio_to_chart": {
+    "mAP": 0.34036715799377065,
+    "MRR": 0.3445003491318018,
+    "hit_rate@1": 0.20253164556962025,
+    "hit_rate@5": 0.5189873417721519,
+    "hit_rate@10": 0.6582278481012658
+  },
+  "chart_to_audio": {
+    "MRR": 0.34163140711352263,
+    "macro_MRR": 0.347860147386584,
+    "recall@1": 0.18,
+    "macro_recall@1": 0.18354430379746836,
+    "recall@5": 0.5,
+    "macro_recall@5": 0.5158227848101266,
+    "recall@10": 0.77,
+    "macro_recall@10": 0.759493670886076
+  },
+  "counts": {
+    "audio": 79,
+    "charts": 100,
+    "recordings": 79
+  },
+  "pairs": {
+    "A-C": {
+      "status": "complete",
+      "audio_to_chart": {
+        "mAP": 0.34036715799377065,
+        "MRR": 0.3445003491318018,
+        "hit_rate@1": 0.20253164556962025,
+        "hit_rate@5": 0.5189873417721519,
+        "hit_rate@10": 0.6582278481012658
+      },
+      "chart_to_audio": {
+        "MRR": 0.34163140711352263,
+        "macro_MRR": 0.347860147386584,
+        "recall@1": 0.18,
+        "macro_recall@1": 0.18354430379746836,
+        "recall@5": 0.5,
+        "macro_recall@5": 0.5158227848101266,
+        "recall@10": 0.77,
+        "macro_recall@10": 0.759493670886076
+      },
+      "selection_score": 0.34411365269017735,
+      "counts": {
+        "audio": 79,
+        "charts": 100,
+        "recordings": 79
+      },
+      "tie_policy": "stable_gallery_order",
+      "balanced_gallery": {
+        "repeats": 20,
+        "seed": 20261202,
+        "charts_per_recording": 1,
+        "metrics": {
+          "audio_to_chart": {
+            "mAP": {
+              "mean": 0.3495556317793509,
+              "std": 0.0083103007685456
+            },
+            "MRR": {
+              "mean": 0.3495556317793509,
+              "std": 0.0083103007685456
+            },
+            "hit_rate@1": {
+              "mean": 0.19303797468354433,
+              "std": 0.008838126609980339
+            },
+            "hit_rate@5": {
+              "mean": 0.5398734177215189,
+              "std": 0.014584453951649276
+            },
+            "hit_rate@10": {
+              "mean": 0.7063291139240506,
+              "std": 0.01240247971029455
+            }
+          },
+          "chart_to_audio": {
+            "MRR": {
+              "mean": 0.34927312696882323,
+              "std": 0.010039822819851564
+            },
+            "macro_MRR": {
+              "mean": 0.34927312696882323,
+              "std": 0.010039822819851564
+            },
+            "recall@1": {
+              "mean": 0.18607594936708863,
+              "std": 0.012721361545722648
+            },
+            "macro_recall@1": {
+              "mean": 0.18607594936708863,
+              "std": 0.012721361545722648
+            },
+            "recall@5": {
+              "mean": 0.5132911392405063,
+              "std": 0.01522937900698221
+            },
+            "macro_recall@5": {
+              "mean": 0.5132911392405063,
+              "std": 0.01522937900698221
+            },
+            "recall@10": {
+              "mean": 0.7607594936708862,
+              "std": 0.00972296930109951
+            },
+            "macro_recall@10": {
+              "mean": 0.7607594936708862,
+              "std": 0.00972296930109951
+            }
+          }
+        }
+      },
+      "song_bootstrap": {
+        "samples": 1000,
+        "seed": 20261202,
+        "families": 78,
+        "resampling": "query_family_clusters_with_fixed_candidate_galleries",
+        "intervals": {
+          "audio_mAP": {
+            "estimate": 0.34036715799377065,
+            "lower_95": 0.26999331085268047,
+            "upper_95": 0.4191568572022651
+          },
+          "chart_macro_MRR": {
+            "estimate": 0.347860147386584,
+            "lower_95": 0.2779607285320593,
+            "upper_95": 0.425326243829437
+          },
+          "selection_score": {
+            "estimate": 0.34411365269017735,
+            "lower_95": 0.2811911926928183,
+            "upper_95": 0.41524823346931566
+          }
+        }
+      }
+    },
+    "fused": {
+      "status": "complete",
+      "audio_to_chart": {
+        "mAP": 0.34036715799377065,
+        "MRR": 0.3445003491318018,
+        "hit_rate@1": 0.20253164556962025,
+        "hit_rate@5": 0.5189873417721519,
+        "hit_rate@10": 0.6582278481012658
+      },
+      "chart_to_audio": {
+        "MRR": 0.34163140711352263,
+        "macro_MRR": 0.347860147386584,
+        "recall@1": 0.18,
+        "macro_recall@1": 0.18354430379746836,
+        "recall@5": 0.5,
+        "macro_recall@5": 0.5158227848101266,
+        "recall@10": 0.77,
+        "macro_recall@10": 0.759493670886076
+      },
+      "selection_score": 0.34411365269017735,
+      "counts": {
+        "audio": 79,
+        "charts": 100,
+        "recordings": 79
+      },
+      "tie_policy": "stable_gallery_order",
+      "balanced_gallery": {
+        "repeats": 20,
+        "seed": 20261202,
+        "charts_per_recording": 1,
+        "metrics": {
+          "audio_to_chart": {
+            "mAP": {
+              "mean": 0.3495556317793509,
+              "std": 0.0083103007685456
+            },
+            "MRR": {
+              "mean": 0.3495556317793509,
+              "std": 0.0083103007685456
+            },
+            "hit_rate@1": {
+              "mean": 0.19303797468354433,
+              "std": 0.008838126609980339
+            },
+            "hit_rate@5": {
+              "mean": 0.5398734177215189,
+              "std": 0.014584453951649276
+            },
+            "hit_rate@10": {
+              "mean": 0.7063291139240506,
+              "std": 0.01240247971029455
+            }
+          },
+          "chart_to_audio": {
+            "MRR": {
+              "mean": 0.34927312696882323,
+              "std": 0.010039822819851564
+            },
+            "macro_MRR": {
+              "mean": 0.34927312696882323,
+              "std": 0.010039822819851564
+            },
+            "recall@1": {
+              "mean": 0.18607594936708863,
+              "std": 0.012721361545722648
+            },
+            "macro_recall@1": {
+              "mean": 0.18607594936708863,
+              "std": 0.012721361545722648
+            },
+            "recall@5": {
+              "mean": 0.5132911392405063,
+              "std": 0.01522937900698221
+            },
+            "macro_recall@5": {
+              "mean": 0.5132911392405063,
+              "std": 0.01522937900698221
+            },
+            "recall@10": {
+              "mean": 0.7607594936708862,
+              "std": 0.00972296930109951
+            },
+            "macro_recall@10": {
+              "mean": 0.7607594936708862,
+              "std": 0.00972296930109951
+            }
+          }
+        }
+      },
+      "song_bootstrap": {
+        "samples": 1000,
+        "seed": 20261202,
+        "families": 78,
+        "resampling": "query_family_clusters_with_fixed_candidate_galleries",
+        "intervals": {
+          "audio_mAP": {
+            "estimate": 0.34036715799377065,
+            "lower_95": 0.26999331085268047,
+            "upper_95": 0.4191568572022651
+          },
+          "chart_macro_MRR": {
+            "estimate": 0.347860147386584,
+            "lower_95": 0.2779607285320593,
+            "upper_95": 0.425326243829437
+          },
+          "selection_score": {
+            "estimate": 0.34411365269017735,
+            "lower_95": 0.2811911926928183,
+            "upper_95": 0.41524823346931566
+          }
+        }
+      }
+    }
+  },
+  "coverage": {
+    "A": {
+      "available": 79,
+      "total": 79
+    },
+    "C": {
+      "available": 100,
+      "total": 100
+    }
+  },
+  "fusion": {
+    "music_weights": {
+      "A": 1.0,
+      "S": 1.0,
+      "H": 1.0
+    },
+    "chart_weights": {
+      "C": 1.0,
+      "V": 1.0
+    },
+    "missing_view_policy": "renormalize_available_views_without_removing_gallery_items"
+  },
+  "split": "validation",
+  "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/best.pt",
+  "global_step": 1000,
+  "provenance": {
+    "framework": "fourview_v1",
+    "views": [
+      "A",
+      "C"
+    ],
+    "smoke_or_diagnostic": false,
+    "overfit_recordings": null,
+    "max_steps": null,
+    "test_used_for_selection": false,
+    "full_song": true,
+    "music_chart_supervision": "whole_example_only",
+    "structure_weight": 0.0,
+    "evaluation_split": "validation",
+    "checkpoint_selection": "heldout_validation",
+    "trainable_parameters": 8779265,
+    "view_coverage": {
+      "train": {},
+      "evaluation": {}
+    }
+  }
+}

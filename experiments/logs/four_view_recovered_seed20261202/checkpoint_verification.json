@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "started_utc": "2026-12-05T11:02:12.022722+00:00",
+  "script_sha256": "b06b06e59474c81f343074194febef5bb4b8f9cecc40bd330ed0ebc5321b2bf6",
+  "run_dir": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202",
+  "test_evaluation_performed": false,
+  "training_performed": false,
+  "epochs_completed": 44,
+  "optimizer_steps": 1760,
+  "all_logged_metrics_finite": true,
+  "all_validation_galleries_complete": true,
+  "validation_counts": {
+    "audio": 79,
+    "charts": 100,
+    "recordings": 79
+  },
+  "best_epoch_one_based": 36,
+  "stop_reason": "early_stopping",
+  "checkpoints": {
+    "best.pt": {
+      "sha256": "f6e2464f98c84d6569c0dd14ba021cf6c133be3949bb7b7040330b4dad74930c",
+      "bytes": 214515941,
+      "epoch_one_based": 36,
+      "global_step": 1440,
+      "strict_model_load": true,
+      "model_and_optimizer_finite": true,
+      "optimizer_scheduler_scaler_load": true,
+      "optimizer_moment_shapes_valid": true,
+      "resume_cursor_valid": true,
+      "rng_state_present": true,
+      "checkpoint_matches_training_log": true,
+      "saved_input_hashes_match": true,
+      "verified_input_hashes": 751,
+      "fresh_validation_matches_saved_metrics_exactly": true,
+      "validation_report": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202/validation_best.json",
+      "scores_output": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202/validation_best_scores.npz",
+      "selection_score": 0.3733230341742036
+    },
+    "latest.pt": {
+      "sha256": "1ce172c1a9940e72e46e896c417f8e40809dc6bf4b4b09927ea5bc18d37064d0",
+      "bytes": 214518997,
+      "epoch_one_based": 44,
+      "global_step": 1760,
+      "strict_model_load": true,
+      "model_and_optimizer_finite": true,
+      "optimizer_scheduler_scaler_load": true,
+      "optimizer_moment_shapes_valid": true,
+      "resume_cursor_valid": true,
+      "rng_state_present": true,
+      "checkpoint_matches_training_log": true,
+      "saved_input_hashes_match": true,
+      "verified_input_hashes": 751,
+      "fresh_validation_matches_saved_metrics_exactly": true,
+      "validation_report": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202/validation_latest.json",
+      "scores_output": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202/validation_latest_scores.npz",
+      "selection_score": 0.34867313364897623
+    }
+  },
+  "finished_utc": "2026-12-05T11:02:28.331225+00:00"
+}

@@ -1,0 +1,1896 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "counts": {
+    "ranked_charts": 1067,
+    "audio_files": 794,
+    "songs": 780,
+    "charts_per_split": {
+      "test": 112,
+      "validation": 100,
+      "train": 855
+    },
+    "audio_files_per_split": {
+      "train": 634,
+      "test": 81,
+      "validation": 79
+    },
+    "songs_per_split": {
+      "test": 78,
+      "train": 624,
+      "validation": 78
+    },
+    "benchmark_eligible_charts_per_split": {
+      "validation": 96,
+      "test": 107
+    }
+  },
+  "beatmap_ids_authenticated_against_ranked_collection_audit": true,
+  "numeric_training_log_values_preserved": true,
+  "numeric_scores_preserved": true,
+  "excluded": [
+    "audio",
+    "osu chart content",
+    "weights",
+    "feature caches",
+    "local absolute paths",
+    "third-party source code"
+  ],
+  "source_files": {
+    "artifacts/processed/charts.jsonl": {
+      "sha256": "c1d19906f4fff9f848872b520679d093234ef86583dac66b682294851497b743",
+      "bytes": 1079107
+    },
+    "artifacts/processed/recordings.jsonl": {
+      "sha256": "d5a106ee7862cb1eb24445eb249e7a806da99af017301e1e5be654dc95b17bb2",
+      "bytes": 520536
+    },
+    "artifacts/processed/audit.json": {
+      "sha256": "f28644647aca4afddb0691856abdf0aa3d1144bc439d16d0200eef3e1ed795cc",
+      "bytes": 131976
+    },
+    "external_collection_metadata/human_preprocessing_audit.json": {
+      "sha256": "fb9d818d66f784150ddd463f050a3437701c554cc6ee8c65e0d2b0215bfa4a6e",
+      "bytes": 14032129
+    },
+    "external_collection_metadata/retained_source_verification.json": {
+      "sha256": "78f35f35462c48b3e59dfd494dc86f6e748bfd47c9b9061cc775a394c6e745cd",
+      "bytes": 1314584
+    },
+    "four_view/artifacts/bar_shuffle_v1/validation/candidates.json": {
+      "sha256": "fa01e3a4f844c7306daaacf1e803e811b86ce05761c011e445fabfd7b06942aa",
+      "bytes": 31141145
+    },
+    "four_view/artifacts/bar_shuffle_v1/validation/scores.json": {
+      "sha256": "c96b39a9ace5d009aa1752ee8a2eb87cf16801c60da9d6d333d7aa253038a596",
+      "bytes": 10509139
+    },
+    "four_view/artifacts/bar_shuffle_v1/validation/evaluation.json": {
+      "sha256": "0b911bb51c6e35b95637c0f71eaf98072a051e4016103675a531c4ae232a3e31",
+      "bytes": 5004
+    },
+    "four_view/artifacts/bar_shuffle_v1/test/candidates.json": {
+      "sha256": "4388d7a854934e922be678f91dda69178e3b1c2291ebab5533f5f07a39bcf7af",
+      "bytes": 33239668
+    },
+    "four_view/artifacts/bar_shuffle_v1/test/scores.json": {
+      "sha256": "c6dd5b64fa05afb844dffc574e44c18262fc97b0b5a176a339c4a368f5f009c0",
+      "bytes": 11486457
+    },
+    "four_view/artifacts/bar_shuffle_v1/test/evaluation.json": {
+      "sha256": "fb0d3f8282342b09285934f8ad0051544938b998077a71d300d1a16204dc9cc0",
+      "bytes": 5011
+    },
+    "four_view/artifacts/quality_extensions_v1/lanes/validation/manifest.json": {
+      "sha256": "8030dbbdc4a7284f2ff941af3a3573bf8bc31a675a5aa5da501b218ae36c192b",
+      "bytes": 26333525
+    },
+    "four_view/artifacts/quality_extensions_v1/lanes/validation/scores.json": {
+      "sha256": "d779ecb235b2a0c127f89762d058f0120a45c7ddf486a92afca93cdb1a71de5d",
+      "bytes": 10537180
+    },
+    "four_view/artifacts/quality_extensions_v1/lanes/validation/evaluation.json": {
+      "sha256": "329520e1b3e45cff0bc9b69f76d422e05c206d1afdee5b60e1107d0fdecd5e45",
+      "bytes": 19812
+    },
+    "four_view/artifacts/quality_extensions_v1/lanes/test/manifest.json": {
+      "sha256": "99762828106815a1b1f98edee52467bcd32a75238dc4137a0addd6c96982f281",
+      "bytes": 31533008
+    },
+    "four_view/artifacts/quality_extensions_v1/lanes/test/scores.json": {
+      "sha256": "36d7a118b98c9b36c91c1b6df2c876eb94b0d053c551cccf4bd97abd9ebc5f43",
+      "bytes": 11551088
+    },
+    "four_view/artifacts/quality_extensions_v1/lanes/test/evaluation.json": {
+      "sha256": "039d03cba38ab82e72e49b6de7add8b8385cdc9ba83be7e2ca64226e8955f9ba",
+      "bytes": 19531
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/manifest.json": {
+      "sha256": "33cd70beb5289fecdb90e04e8dc8dc7bfe04e54d916e7832a37054c5b40b47b7",
+      "bytes": 852687
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/scores.json": {
+      "sha256": "9ffaa399be15943acf4d100eebffa61e5a548ff1b821cdafcab4b62497565a42",
+      "bytes": 1700994
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/evaluation.json": {
+      "sha256": "67e8bc0f93f737766e93b2b735f0350a1904c09316ce0119fd442d2ba55db203",
+      "bytes": 19534
+    },
+    "artifacts/processed/split_manifest.json": {
+      "sha256": "9975e5ad31a4f1086a791651aee73c7495da4cc6649a9904e5d0fd90a50b9d60",
+      "bytes": 127849
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/validation_best_scores.npz": {
+      "sha256": "406bfdf575cbbf425925ad0723d4b6b81bc0e02b859615348395010751e1b010",
+      "bytes": 214901
+    },
+    "four_view/runs/four_view_recovered_seed20261202/validation_best_scores.npz": {
+      "sha256": "7aca7a3592452ab81897904e8aefacedc927c4ff1513a705b318e12a05036ff2",
+      "bytes": 451360
+    },
+    "four_view/runs/audio_chart_matched_seed114514/validation_best_scores.npz": {
+      "sha256": "a11daff6cba667846ec3176dd4270d37ba2af6d7a1467aa10c7b002324f4f63e",
+      "bytes": 215185
+    },
+    "four_view/runs/four_view_recovered_seed114514/validation_best_scores.npz": {
+      "sha256": "9fa3870ed7103701508c90f0db7d3240b4f949a3a93f80984aa203f2dfdebcbe",
+      "bytes": 450882
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/validation_best_scores.npz": {
+      "sha256": "fa662f10bd3b47f7061b13c81128ed501b876ba193e236a35e52cc39599e0243",
+      "bytes": 214323
+    },
+    "four_view/runs/four_view_recovered_seed1919810/validation_best_scores.npz": {
+      "sha256": "d559e8125271eee39e635f64fd0a89053f8b8cfd23fa17535d83c744a8bf0aa5",
+      "bytes": 450681
+    },
+    "four_view/artifacts/song_level_v1/retrieval/test/audio_chart_matched_seed20261202/scores.npz": {
+      "sha256": "a6916f9c2f4cf1444b4fc52cda33443f548f420b3549a5f8c26f7227eba97b02",
+      "bytes": 235723
+    },
+    "four_view/artifacts/song_level_v1/retrieval/test/four_view_recovered_seed20261202/scores.npz": {
+      "sha256": "2cad7f35b0ee2227aa00dbe4051fa70def91baac847f23a05dd0f4904b951cef",
+      "bytes": 497344
+    },
+    "four_view/artifacts/song_level_v1/retrieval/test/audio_chart_matched_seed114514/scores.npz": {
+      "sha256": "ea206e685e188216df687bc4b7d7aa7b2e322ca9350a7cb15f3507460f8863b7",
+      "bytes": 236067
+    },
+    "four_view/artifacts/song_level_v1/retrieval/test/four_view_recovered_seed114514/scores.npz": {
+      "sha256": "436e845f1f28bbf7b838bd0da48573719424abb4a3fed79e5ed1d506920a628d",
+      "bytes": 496648
+    },
+    "four_view/artifacts/song_level_v1/retrieval/test/audio_chart_matched_seed1919810/scores.npz": {
+      "sha256": "bf6fd8565c3f437245018ba15dca6b3c8bbe9fe7f3f537e3cb8cc83afb9098fc",
+      "bytes": 235428
+    },
+    "four_view/artifacts/song_level_v1/retrieval/test/four_view_recovered_seed1919810/scores.npz": {
+      "sha256": "64224b49298f3b4e5b70190a93f7cddc51e1d4cb11c3551afea647bc3eca7d16",
+      "bytes": 496286
+    },
+    "four_view/artifacts/song_level_v1/benchmarks/temporal_validation.json": {
+      "sha256": "ddf6b6e32a60dda955748e1ed70d296f1104d4a992acbe18a61e7ac6d3172aeb",
+      "bytes": 2016223
+    },
+    "four_view/artifacts/song_level_v1/benchmarks/temporal_test.json": {
+      "sha256": "577b087bdc6a89d3aa3889e781f54f300248385c475ecee1c4d57bd33afb1dd7",
+      "bytes": 1997971
+    },
+    "four_view/artifacts/song_level_v1/benchmarks/lanes_validation.json": {
+      "sha256": "44e934b0e299f11379fb83017f714e71b2f1e032bddf3adfc1aaec4f70e07098",
+      "bytes": 2934976
+    },
+    "four_view/artifacts/song_level_v1/benchmarks/lanes_test.json": {
+      "sha256": "9101392b865aad6a64ab096587236dad62b1723f18b4070af43451700aa5dd62",
+      "bytes": 2907404
+    },
+    "four_view/artifacts/song_level_v1/benchmarks/generated_test.json": {
+      "sha256": "7ca4588ebd7f143ccf65add7f15ee3a8e57113474922809c8ee8d7116fdb409a",
+      "bytes": 741089
+    },
+    "four_view/artifacts/song_level_v1/retrieval/summary.json": {
+      "sha256": "6a51d045c986daae44912af6f3eb985ef933cfdd12097a97dc17fcab11bd99a1",
+      "bytes": 1065681
+    },
+    "four_view/artifacts/song_level_v1/retrieval/paired_seed_differences.json": {
+      "sha256": "22a980b5a94da629b8e144d38d4ad65508f460d8097d142ada197fc976f5e1c6",
+      "bytes": 20899
+    },
+    "four_view/artifacts/song_level_v1/independent_audit.json": {
+      "sha256": "972d57764e30448bde32847ded91ba906bb5778a28081c88bd9ba392b03104aa",
+      "bytes": 4893
+    },
+    "four_view/artifacts/song_level_v1/benchmarks/protocol.json": {
+      "sha256": "800e64074d56636cb781ea55743beb1857b79b3c7e038eccaed5b132f93a1983",
+      "bytes": 5267
+    },
+    "four_view/artifacts/song_level_v1/retrieval/protocol.json": {
+      "sha256": "aafaa0215e8977080c80e2139649761e150bdadf4f154900ace1735705debf31",
+      "bytes": 6777
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/config.json": {
+      "sha256": "2ada881675b6c718e78e5abaf345302730ed5d285491c717ad63d8eb9fe8cd42",
+      "bytes": 2262
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/environment.json": {
+      "sha256": "61e6a429311675be8ddb48f256687a945e80899cea5e2a0c1deaf283f5c89666",
+      "bytes": 5581
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/metrics.jsonl": {
+      "sha256": "cbee0351bc03f274523a779ff50262ce9b06662241dd90189162c76db1ebc437",
+      "bytes": 609159
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/summary.json": {
+      "sha256": "ab42f2eb75673103eae7690f54d9e644d30c51edf3118a18e6f853572cfbb29f",
+      "bytes": 3986
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/checkpoint_verification.json": {
+      "sha256": "2fe54ce38e9986944ce605e8e2825514c4e948e7a1be374f18be2c8959e80350",
+      "bytes": 2631
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/validation_best.json": {
+      "sha256": "666fdbf2701066b9917968c12a2c7adaeee622404aa03ea6f49c3902497c2e6e",
+      "bytes": 8822
+    },
+    "four_view/runs/audio_chart_matched_seed20261202/validation_latest.json": {
+      "sha256": "8cde73d73a3222c462956645af401fc6df03427430651fb74e1a9cb8c67aaa7c",
+      "bytes": 3440
+    },
+    "four_view/runs/four_view_recovered_seed20261202/config.json": {
+      "sha256": "e82f046505275a7136dff7d2f17ad091ba54d3d9a8ca22a72e92a0f6e4510c5f",
+      "bytes": 2286
+    },
+    "four_view/runs/four_view_recovered_seed20261202/environment.json": {
+      "sha256": "e2192885927ed1b3bb4937e8dfd7b73f6a51b71fe95f71cce5cb5ae7ab058f65",
+      "bytes": 130386
+    },
+    "four_view/runs/four_view_recovered_seed20261202/metrics.jsonl": {
+      "sha256": "3fb4d293aa079ae29d785cbbc844acf3fc66a23bc8ab189ee2b07976498631c0",
+      "bytes": 1223410
+    },
+    "four_view/runs/four_view_recovered_seed20261202/summary.json": {
+      "sha256": "9499710718b0c6abdabf800592994622cb86e5a4417d561295e4e542476884cd",
+      "bytes": 6975
+    },
+    "four_view/runs/four_view_recovered_seed20261202/checkpoint_verification.json": {
+      "sha256": "13fac30a4a9e33ceae143d3bd1a5b52ce0ccb3ad2ee0440be5dc298228715a07",
+      "bytes": 2539
+    },
+    "four_view/runs/four_view_recovered_seed20261202/validation_best.json": {
+      "sha256": "9be20f72be4e7ce7df003fcf14c5ae6e175621ae18c9f580ba6c080692d4e264",
+      "bytes": 19777
+    },
+    "four_view/runs/four_view_recovered_seed20261202/validation_latest.json": {
+      "sha256": "183e81795924c30440deba9943b1909626e7bebdaec7788f97ad80060253ac84",
+      "bytes": 6251
+    },
+    "four_view/runs/audio_chart_matched_seed114514/config.json": {
+      "sha256": "0d5f5af0f0299ec86c08651144299a8321f1ec0c4fa3e936e34479281f9e355c",
+      "bytes": 2258
+    },
+    "four_view/runs/audio_chart_matched_seed114514/environment.json": {
+      "sha256": "14d114665a172591782b74bc7955c1cf2e8c70b15f6d02fb00c1a4f4103bf566",
+      "bytes": 5581
+    },
+    "four_view/runs/audio_chart_matched_seed114514/metrics.jsonl": {
+      "sha256": "7b4c03519a7bdb2b736bbdbbb20e0fa7bda5a51a219125895fe79fd29608cabc",
+      "bytes": 776641
+    },
+    "four_view/runs/audio_chart_matched_seed114514/summary.json": {
+      "sha256": "492cc8e5b611416cc2be96df59a21c6ad8a751b0cbbef72dc8226ecb0847abdc",
+      "bytes": 3967
+    },
+    "four_view/runs/audio_chart_matched_seed114514/checkpoint_verification.json": {
+      "sha256": "0b99f94c0e63ff693f1adf450d516fe473e54fbe3891b985a15068e5900bfe47",
+      "bytes": 2620
+    },
+    "four_view/runs/audio_chart_matched_seed114514/validation_best.json": {
+      "sha256": "8a28114af40831140f16e4f138b91141e7f5dc3c7459e720a1b75bba8d5a4d7a",
+      "bytes": 8828
+    },
+    "four_view/runs/audio_chart_matched_seed114514/validation_latest.json": {
+      "sha256": "79f9c2109eea9ecb821ac1a67ef3aba00c04429939876fbafd14714c0a3a4f43",
+      "bytes": 3435
+    },
+    "four_view/runs/four_view_recovered_seed114514/config.json": {
+      "sha256": "f016f61dc4164c9ac352cc0debecbf0ad26bcd7568849989c0b5b3ace32bd9af",
+      "bytes": 2282
+    },
+    "four_view/runs/four_view_recovered_seed114514/environment.json": {
+      "sha256": "39d176aa4197223d2b92b77f28691c5dceeb61d06fad8a63aacde4b3fd92de51",
+      "bytes": 130386
+    },
+    "four_view/runs/four_view_recovered_seed114514/metrics.jsonl": {
+      "sha256": "984eb3b47696febe0fc785a8cf2750a07feab4b1c94468e50f6e5822a25166df",
+      "bytes": 1167106
+    },
+    "four_view/runs/four_view_recovered_seed114514/summary.json": {
+      "sha256": "80a720295d9216bf11187c1d4deb13b275d0b6326a33f252048d8479a7267f2e",
+      "bytes": 6975
+    },
+    "four_view/runs/four_view_recovered_seed114514/checkpoint_verification.json": {
+      "sha256": "bf5445fd5b4b3a7c8aa1438a42500c9a9da708cdeb63e3bfa41cce0482fd78f8",
+      "bytes": 2677
+    },
+    "four_view/runs/four_view_recovered_seed114514/validation_best.json": {
+      "sha256": "abc9b75dda1cc1faed4bf005f5b44aed515756e82dc75381f8165a61fa94bb70",
+      "bytes": 19754
+    },
+    "four_view/runs/four_view_recovered_seed114514/validation_latest.json": {
+      "sha256": "d3ec8aaf65fe80904e6399175a7cfde4bc1859b5a546e60f9e1bd7019d184bf5",
+      "bytes": 6253
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/config.json": {
+      "sha256": "0aad48ae1d7b173c9fcdf20134a15e2a55361281729272ed7c291342af683e75",
+      "bytes": 2260
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/environment.json": {
+      "sha256": "fc93eee4970fc8772e1edc9a9ba73ca045553064a7f485f024b603c765732d7b",
+      "bytes": 5581
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/metrics.jsonl": {
+      "sha256": "025a40050d1965f115d83b7f8c17eedbe1241ed73958c4b8650c227ef9ffa2a7",
+      "bytes": 294016
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/summary.json": {
+      "sha256": "9f78e3f58a47da943121c8f6185bc549f2dcd5d178fa38257f1e28ee13a274de",
+      "bytes": 3974
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/checkpoint_verification.json": {
+      "sha256": "f6002b9bd13d1e192512becd9f60f37e9626fb1f99ac62d52842c0040e404594",
+      "bytes": 2621
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/validation_best.json": {
+      "sha256": "c546cd0b5ddf1e20b0b5eda7abc2d6ef5b97145e843863921f971916f7af96f7",
+      "bytes": 8849
+    },
+    "four_view/runs/audio_chart_matched_seed1919810/validation_latest.json": {
+      "sha256": "11304e4e7cb5ef0ccd31ff6d1ebbd4d8712483c2a0da35fa743da0e186387b0f",
+      "bytes": 3429
+    },
+    "four_view/runs/four_view_recovered_seed1919810/config.json": {
+      "sha256": "5816b3e4bf5c538a436bd0bd3ecb933f07e6f215a08330748ffd4fd3a4994bd5",
+      "bytes": 2284
+    },
+    "four_view/runs/four_view_recovered_seed1919810/environment.json": {
+      "sha256": "05511e14d86f6615dbbdcd57a3df4bf907ee590f9bafd99c6e3bb8f0cb1bfd19",
+      "bytes": 130386
+    },
+    "four_view/runs/four_view_recovered_seed1919810/metrics.jsonl": {
+      "sha256": "dcde0ae85af60682ae62812a3e9a3fd860b0a3046f92e8c2d55010faf6c4220b",
+      "bytes": 1082684
+    },
+    "four_view/runs/four_view_recovered_seed1919810/summary.json": {
+      "sha256": "bcf28b73af250bfcdef50fc78f55daf3ff17669dbbe59424a6f2fca360263217",
+      "bytes": 6982
+    },
+    "four_view/runs/four_view_recovered_seed1919810/checkpoint_verification.json": {
+      "sha256": "01915ee0d25cdc1afa98f43862a43ba724cbbfbda04a7415db2a45b899ad7c90",
+      "bytes": 2683
+    },
+    "four_view/runs/four_view_recovered_seed1919810/validation_best.json": {
+      "sha256": "d5b0741fcc97445e189ce8a56f33c1a4f72f380ffd76ee80493115183e3f62e5",
+      "bytes": 19771
+    },
+    "four_view/runs/four_view_recovered_seed1919810/validation_latest.json": {
+      "sha256": "9e095816daec4952f785e946153b96c698953f4f7f8617eb32a77a918980d95c",
+      "bytes": 6259
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_003325a5b01c2c2c/generation.json": {
+      "sha256": "ed63ed838ccf0a79502643399021c4e5c78dde631dfcd11292a3dbed3699a794",
+      "bytes": 144494
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_003325a5b01c2c2c/generation.json": {
+      "sha256": "ebc2ef557a3b3379f9face157e46e784503807ec698eb9644067fe86b3444e87",
+      "bytes": 58315
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_036a7a04472ff836/generation.json": {
+      "sha256": "fcaa1a96887d59fd66743dc7931000e6b6106f9a67493b819d37c7e26cd99c3a",
+      "bytes": 140256
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_036a7a04472ff836/generation.json": {
+      "sha256": "fd135e0406ba5e4a6fded92567bfc920ba3424be2dc442c95e3be5a416eef955",
+      "bytes": 58326
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0705c9633f7b7778/generation.json": {
+      "sha256": "4310141861b34341792360b861cc20167d644f109610cd42531ff1c0f078adf1",
+      "bytes": 140210
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0705c9633f7b7778/generation.json": {
+      "sha256": "8beeb03e1326576951bdc83115eb0a2490c05f1aecddc7b457eb98106315cd5d",
+      "bytes": 58304
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_097a7efad589a3aa/generation.json": {
+      "sha256": "c237c521bdc1b23bc47808912a26b38d3e75daf9ba21b26af67fdc2195d17d9f",
+      "bytes": 140290
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_097a7efad589a3aa/generation.json": {
+      "sha256": "2b9d81f5884b38ca0ea0c10db8a6a2ecaabf7b49d8e817258648ba62665c0a0e",
+      "bytes": 98840
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0c78f933f2e6b58b/generation.json": {
+      "sha256": "a7b79dc7faf96fc15de92c8f054fb02e1f2dcbfff2e98c3e7580b0ed243b2342",
+      "bytes": 140120
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0c78f933f2e6b58b/generation.json": {
+      "sha256": "7a6a6898f4e27d33e418c4b4d10a23a56bfd1a0ec586afd80eecc352490d5b90",
+      "bytes": 58339
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0d7f1f734dd1b279/generation.json": {
+      "sha256": "c7fbe5befb37fc2ec25f86056e35b3063d51e2a049172ce25d571ac57dfce3ef",
+      "bytes": 141097
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0d7f1f734dd1b279/generation.json": {
+      "sha256": "842d23b5a9c81e21c66e19f3d9e0d6bda403a481173ebbabe6e2c71a90316c8b",
+      "bytes": 58321
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0e3d1474dbe80e53/generation.json": {
+      "sha256": "6b08295378a2d2ad097e67db7ff325de5c530017c75dc034eb9c78a0b9ba4587",
+      "bytes": 140236
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0e3d1474dbe80e53/generation.json": {
+      "sha256": "c71d478e5f5fcf049ab80b3dd522688c7f498ce8047b2f88143b2a1df7a630dc",
+      "bytes": 58312
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_105594bb15e5e542/generation.json": {
+      "sha256": "ede263e62734bc5c0a66562ab66a246549828702f4171c90dee29d3bb919bebd",
+      "bytes": 141655
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_105594bb15e5e542/generation.json": {
+      "sha256": "74ef94426acc100ad65c3fb098c49598222a2d7ef4f9a71a73acdacfba2093b4",
+      "bytes": 58335
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_17253649d3dbb705/generation.json": {
+      "sha256": "dc6150fd7ea78c4a056ed228aef3ea224985a8ef6e75a90d8fcd16b96dd9f65a",
+      "bytes": 188975
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_17253649d3dbb705/generation.json": {
+      "sha256": "b0d6bea1ce785a60e5f4c52f8a5bf1d92fae380f7eade46cd174672bd7d143bf",
+      "bytes": 98859
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_1b357c52515b0578/generation.json": {
+      "sha256": "6006a5cfd278a30c44ef97df125f130b794ff928d83472fac6c1c9d5d0576e45",
+      "bytes": 140440
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_1b357c52515b0578/generation.json": {
+      "sha256": "037b07e94f34450d44e3639f2debe9582456d42cccaec71cb669b40801be4620",
+      "bytes": 58308
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_1f11bde6e46434cd/generation.json": {
+      "sha256": "b6c9bc304e4a411770ba197481f13f9a1dc6e44ee9099b49cc4c9dab1885bd35",
+      "bytes": 140397
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_1f11bde6e46434cd/generation.json": {
+      "sha256": "cf093413c8e8c54a04ba918a40ac35c065a380c3e20723e24ac1806705c831ed",
+      "bytes": 58321
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_21d0e9577da166fa/generation.json": {
+      "sha256": "f333dfd67f10b5d49de5adbb5a32916991070f164172508ea63347fee7f14105",
+      "bytes": 140217
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_21d0e9577da166fa/generation.json": {
+      "sha256": "943c1c8eb4ac2e6009c1a830a5b20acd982d6b19b0c31f475914e97524e417b9",
+      "bytes": 58327
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_222ec35b2927ef33/generation.json": {
+      "sha256": "dde2264f4bed8f3cf4dc2722bf1973abfcd1ec75a62562311c6b9c93b6b7ab5a",
+      "bytes": 140203
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_222ec35b2927ef33/generation.json": {
+      "sha256": "2bf378d321793be64d20a02c2ff25bb19f7a1afd80817d430c31917b57d4ea2c",
+      "bytes": 58323
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_239ab0002c6fa80c/generation.json": {
+      "sha256": "5b4e4e729fcc311625e286f3e90835852776cfaf9dcd07e1736b6eeb814663da",
+      "bytes": 143249
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_239ab0002c6fa80c/generation.json": {
+      "sha256": "f431bd4215dc6ebd7f50879811ce6036611cb7ef3977fd7e9c67de9005448140",
+      "bytes": 58322
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_25a4128036272bec/generation.json": {
+      "sha256": "ec56545af3f955219679bcba494372cd960bd04e3f4d4f0bdf222539f7469a12",
+      "bytes": 140251
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_25a4128036272bec/generation.json": {
+      "sha256": "dfc5490a10f7e9d6543994c63ad2d707fc99ba2c47b9d5896bddcf896c119b47",
+      "bytes": 59288
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_28e704d756a4689f/generation.json": {
+      "sha256": "f8de3e321cde099c5292fe4af80de3e880104021a27a23ab8a072e5d57bcd739",
+      "bytes": 144203
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_28e704d756a4689f/generation.json": {
+      "sha256": "70ad54803e82016785e4142f57b7286ff3d65083673e29cfe83d92537346d413",
+      "bytes": 58310
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_2bb1cfa2aa3480b5/generation.json": {
+      "sha256": "ca27018612c95bc79938baa055867e1aeb95782262384921e208ee8ebad08086",
+      "bytes": 141753
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_2bb1cfa2aa3480b5/generation.json": {
+      "sha256": "874b97708ccf7ae7210d8f7dc41f6668f30d9ffa8b7076125e4a319d025416dc",
+      "bytes": 58319
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_30b7eb04924bdd19/generation.json": {
+      "sha256": "35a15e5ec909d1f704c0bd8b8d0cd52a6c44e4051af4d0e05aeaf41b8b5e96bc",
+      "bytes": 140090
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_30b7eb04924bdd19/generation.json": {
+      "sha256": "b369fbac69b38fbd4639a8a45a9c66b10041a1e1ccc058044d422f779981f744",
+      "bytes": 58291
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_321b535c7e2a51d9/generation.json": {
+      "sha256": "1683182bdd245ffb10c7be98695ceb66f57cac2e0acaf1d978cbca52eb5863a8",
+      "bytes": 140244
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_321b535c7e2a51d9/generation.json": {
+      "sha256": "074724f4ef6a7dd9410a1334b30eb8aa5fbe13f103f2e2ed54c8460f93ffb6e2",
+      "bytes": 98860
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_385950d7cd67f056/generation.json": {
+      "sha256": "4a102f6f0caf422eff15433d106926469121b4a0494624bc057d5716693f952d",
+      "bytes": 140828
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_385950d7cd67f056/generation.json": {
+      "sha256": "f3a59908ead1c666e2af06b570bf2d6274601a851b0abdfca949f2774b738760",
+      "bytes": 58314
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_3aa7f9e0e93ddbb0/generation.json": {
+      "sha256": "523c01bf14408a291e2d40a8797f2047daf3062cd86105a1a3b6e6d416e7a072",
+      "bytes": 140212
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_3aa7f9e0e93ddbb0/generation.json": {
+      "sha256": "17bae866cedc3d9677ecb0b4ca7e405182ed7db9794e475ffb7d972f73d149e6",
+      "bytes": 58314
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_3af7a3f9dc7e3811/generation.json": {
+      "sha256": "cde502480f677f436398435edafbff6152b2d0b7b6936e0fcda850941ef28cac",
+      "bytes": 140640
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_3af7a3f9dc7e3811/generation.json": {
+      "sha256": "b87c9ddba5d0c9120133ceef1b840857487549cde5a03d3303f185099a928d37",
+      "bytes": 58323
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_3fff0a4715e43352/generation.json": {
+      "sha256": "d84ad844690ac9e4609b2ef075deab80e5f129e5c374aa49145a29753d4822a3",
+      "bytes": 141400
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_3fff0a4715e43352/generation.json": {
+      "sha256": "463be793bb8d392a8c459da2fd3d61e26e52cd69853081a2c7bda2076160b136",
+      "bytes": 58303
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_417c554d3373a31b/generation.json": {
+      "sha256": "9da644070f64164cd8b6d6c01803aca418f13129df256602a176959b9097a68c",
+      "bytes": 140197
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_417c554d3373a31b/generation.json": {
+      "sha256": "46121d7eedf325db1e845bdd5567d8939e2761e1ad09a82b0a0291cefdaded66",
+      "bytes": 58274
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_41d25bfb5a79aea8/generation.json": {
+      "sha256": "f831097f507ff3f61bb1a05a709776fd4abad5b95d6861235804caf3d63054ff",
+      "bytes": 140232
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_41d25bfb5a79aea8/generation.json": {
+      "sha256": "d964dc8d0a186a7632e22b05898617846774152346268db4d5b6c9bf6b916331",
+      "bytes": 58298
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_42925363b93a432c/generation.json": {
+      "sha256": "c0b5886c36e08396d82b476d38eeaa932a20dd4a1ece0bbce876e9d7f664900e",
+      "bytes": 140225
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_42925363b93a432c/generation.json": {
+      "sha256": "0b6cec85170cca035c11f7a6632e0e1472754a401104159f43f628a63644f23b",
+      "bytes": 58284
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_45e1680ec07817c4/generation.json": {
+      "sha256": "c446a101ae92200dffafd61eb7d684ce5b7436f58af7729e754da16a4102fefa",
+      "bytes": 140225
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_45e1680ec07817c4/generation.json": {
+      "sha256": "2b957789611e3ae9c8defef938eea27c10ca62d8ab30f1fd57ea2f88eb2ec43a",
+      "bytes": 58329
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_4b074e1457e1e20b/generation.json": {
+      "sha256": "fe7afddc1d5c4d91a68e6d12f340d264a34b31fe24461487fd536eda06df66c7",
+      "bytes": 140245
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_4b074e1457e1e20b/generation.json": {
+      "sha256": "cadc38ac4b8dacb58bf7924b43446a3d03c3606b24fc0f96cf17d3b971891a79",
+      "bytes": 58341
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_4cc5cad11f3b5b01/generation.json": {
+      "sha256": "d1e766849111ec606a6329205c4bfa87f9f7172853ef240f15cf657138101c8b",
+      "bytes": 140347
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_4cc5cad11f3b5b01/generation.json": {
+      "sha256": "141c2a6530d306e0edb94ab55fdbad1d2bfb8bcf0fd5cc560420898f0a805588",
+      "bytes": 58340
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5473f69481b32ddd/generation.json": {
+      "sha256": "84cedf210a2e4bc2cd181ae78df5a5fb272fa5b358b64903a5b09b858508ba6e",
+      "bytes": 140252
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5473f69481b32ddd/generation.json": {
+      "sha256": "c8c2dd10362300fd3036487ec28f3308df3d016d63b9940c3ae04b065ebc84ab",
+      "bytes": 58322
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_54ed90e37ec623cc/generation.json": {
+      "sha256": "a0fdcc26ca7b03b2ccb333718c47b660814bf5d315ca2c7a59675649deb0b793",
+      "bytes": 140251
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_54ed90e37ec623cc/generation.json": {
+      "sha256": "6ba1c7e87d0f7d1651880be7492e7585e0e9665fbc7e62bd6ba8b8464b7f14cf",
+      "bytes": 58333
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_556496264e4ad64b/generation.json": {
+      "sha256": "55517e2716505683524baf2d25ffa61ca72563540f4cc6d29df5c1834559f6b8",
+      "bytes": 164596
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_556496264e4ad64b/generation.json": {
+      "sha256": "b930018875beb2ea50a678ec427ebdfdc0f6309925d47e1c8755b68341a9177e",
+      "bytes": 58353
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5920b12b5f18b40c/generation.json": {
+      "sha256": "bc5a057d6cdab0d35a0c21c98e2bfefa15f328646e1077ad78e5227ffff4b17c",
+      "bytes": 165469
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5920b12b5f18b40c/generation.json": {
+      "sha256": "b20ce5c3ab5d70f483b5d218ede496695b8b1453c29c12b204ae99ce4fbdfe3c",
+      "bytes": 58350
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5e2f6903f11c9ebb/generation.json": {
+      "sha256": "1d0a6e0c88abb6472e6c5c71de1c6f4dcdc4a9ca28dcf217212f7f9501355274",
+      "bytes": 142578
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5e2f6903f11c9ebb/generation.json": {
+      "sha256": "b10e6bb45ec58b841f256d7c6d5b924433914eb30688c412f2cc9e880039bb0d",
+      "bytes": 58347
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5e42429c4060f71b/generation.json": {
+      "sha256": "e171c60d7a96db062acad38987aafe20411c9fed518793f978e4a0a900d33349",
+      "bytes": 140262
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5e42429c4060f71b/generation.json": {
+      "sha256": "78b5f6ed3bc82acf76b0bdb54c1a2c832185b438d7f18463c2588a42d27b9945",
+      "bytes": 58327
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_640a40450f955eeb/generation.json": {
+      "sha256": "2e5bacd631d37687ac8459591e883170e6bcef1258ec6885dcf02b62541ece3a",
+      "bytes": 140125
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_640a40450f955eeb/generation.json": {
+      "sha256": "248ca425fb3a2f80d02c09f7d280975c4d1e275a38ac2635bf2083a46b2d3df1",
+      "bytes": 98833
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_64f6e298424ac29a/generation.json": {
+      "sha256": "f98d50825122e04a0b9dc0e297a7c8f00c1a98a42e21deb1c13d91c6272932a8",
+      "bytes": 140148
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_64f6e298424ac29a/generation.json": {
+      "sha256": "f92f6c907846c548c12c6c9a338b570df39532b9e784a8dc0987ba03c3258579",
+      "bytes": 58333
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_65c49227f7881325/generation.json": {
+      "sha256": "4d845017cb3a95b09e2e6820f7581a7c979751856a16ee7d71b78013f587a4b0",
+      "bytes": 237731
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_65c49227f7881325/generation.json": {
+      "sha256": "f261c089acb35e2c82f9ffbaa8c57ccc01a8419ebfa4728aeac380677b9bc592",
+      "bytes": 98873
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_6b685af957bc70bd/generation.json": {
+      "sha256": "ca131e4b13f34a0ea71d4f10c56cfbbeff9d49e13392b5a0c6dcb676df27289c",
+      "bytes": 165504
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_6b685af957bc70bd/generation.json": {
+      "sha256": "439d4022ab33a6178b209329cfc344ce9b0e4b299368d436fee028a532e5440b",
+      "bytes": 98852
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_6d89a616aa30ae7b/generation.json": {
+      "sha256": "f95c1eb3c2cf603c444dbb6b267faed0d0479e989dc4155a2f7909a6b2084d1a",
+      "bytes": 140600
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_6d89a616aa30ae7b/generation.json": {
+      "sha256": "f0dd666fd898e2ae98d9c3113ed73575443ea39b8c316c2476269a96c902fb18",
+      "bytes": 58323
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_6d9da583386d281d/generation.json": {
+      "sha256": "52598646eb74c53e8786c3cc9168bbc923b56d9ca57559ebb7bb26ce7e55ca6c",
+      "bytes": 188882
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_6d9da583386d281d/generation.json": {
+      "sha256": "252b1e1c0f255d2074d7c28f210b69bbb3c3fd4e8e3e7756b321a2155307f754",
+      "bytes": 58281
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_70dcb76e9a95375a/generation.json": {
+      "sha256": "f0e36e46cd95ffe9b25d435e866317724f9c11e779da4b1e3ce5e8909055f01f",
+      "bytes": 140212
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_70dcb76e9a95375a/generation.json": {
+      "sha256": "0a19f9ada1537f5bfe3336c5962547c5398e5b5c30130b4ebfdc37f21ee67a10",
+      "bytes": 98836
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_77b015c8eddd1516/generation.json": {
+      "sha256": "092a16130aad01fc46cf8aa2d34b3aad63fb68c269eca732dbb17f35d36ac00c",
+      "bytes": 408857
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_77b015c8eddd1516/generation.json": {
+      "sha256": "ba5849a482094b0090c7b4c9388f7ed8cdc7a85153413f3ba6dfe4fcd66eb06a",
+      "bytes": 58339
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_77b6917fa652b454/generation.json": {
+      "sha256": "8ff5b16b9064aaa9196cf78542818a42d8904ea23b0ce982b581252fa1b488a1",
+      "bytes": 140211
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_77b6917fa652b454/generation.json": {
+      "sha256": "c98b06eb9a1079210bfc11c20ff382c4195d42cd6bcfc36ed8e6df7df6e0e555",
+      "bytes": 98855
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_798744bf3f60c341/generation.json": {
+      "sha256": "d02519bd247a106c6010a0fa95cd4170e0ac1fb3c72a1b987d999b93d60a41d1",
+      "bytes": 142376
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_798744bf3f60c341/generation.json": {
+      "sha256": "0f09d258c18a9c4b30c3d0a384a67e3340653867b723a8862f51e7d2f27c4f85",
+      "bytes": 58317
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_85ef1cf310950416/generation.json": {
+      "sha256": "0d9b8c4743585def5a7e8b35313145b3ba64595babf999a44fb01942de2b1f3a",
+      "bytes": 141109
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_85ef1cf310950416/generation.json": {
+      "sha256": "6e9de19cef11f7b020b60f14d04b129aa00d2c74749d3e213c8a5bfd32123c33",
+      "bytes": 98832
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_87dbbfb3304d50e3/generation.json": {
+      "sha256": "7c46d0070e98c9973c9dd03206a1f58bbad33e8b8fd0a1c20a710a498d429f2d",
+      "bytes": 141331
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_87dbbfb3304d50e3/generation.json": {
+      "sha256": "f0db5f24fa2c88d05be5ba830e2df553244efd8fcd58c8d58e244f9f2a1a41d6",
+      "bytes": 58315
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_8ccee94d0a3595a9/generation.json": {
+      "sha256": "e0a75b292d4143737bd7597287733d347134277125825b79e282e74aca3b274d",
+      "bytes": 188908
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_8ccee94d0a3595a9/generation.json": {
+      "sha256": "b6d3e08eda6f61cd1d1c8d4342157c0c01d72b767aefbe6b3458685dfcfb982c",
+      "bytes": 58303
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_8f8bd70f287efa3d/generation.json": {
+      "sha256": "2d18087a7dcf54d5b6b0b4b388d733318beba5f9cb6867ada87cbbb84b054c5a",
+      "bytes": 164592
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_8f8bd70f287efa3d/generation.json": {
+      "sha256": "7c59ef294b5bfe8d3ec2521f4c2555882ea7271b59f9c1b5db7070a7806d1400",
+      "bytes": 58347
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_91bcf560f1ebce65/generation.json": {
+      "sha256": "1f4813585814a8f972c6495d8367ff720da22b653091e5a7dcebe9598df7d7f9",
+      "bytes": 140217
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_91bcf560f1ebce65/generation.json": {
+      "sha256": "5ee1099185905fa49577dfd514082e4540d2e45055165c341721e2fbc70f8a34",
+      "bytes": 58315
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_920e2c071cb5e3b2/generation.json": {
+      "sha256": "9da33baaa6fb1ceb52fe238cb1443b877ec2e5d35e1a445392290888daf11e54",
+      "bytes": 140680
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_920e2c071cb5e3b2/generation.json": {
+      "sha256": "d553e7a24d7f9a1f53bcd7d20eb1ee8d84d1996e1a40c51f3618ff87826baf77",
+      "bytes": 139412
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_925b890732cb63e7/generation.json": {
+      "sha256": "85cf9fa1853d5bb532bfe764c220c77c84a6ac05667da9ba9655f75da8eeaa6d",
+      "bytes": 140201
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_925b890732cb63e7/generation.json": {
+      "sha256": "48edb0eb336d359e4a398b6a0459f26d27de00f6bd0ba33b8c9276676cc63d9f",
+      "bytes": 98839
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_9702d22537b64194/generation.json": {
+      "sha256": "19417d76e7aa21181a58c69001db68ffc7c52e5d9c28d68fb274f7ab2ab21156",
+      "bytes": 140228
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_9702d22537b64194/generation.json": {
+      "sha256": "7eb53e4c043dbca42b34f5fe5892f6d6afcca2042f55214caa8ebfd3bf16c508",
+      "bytes": 98865
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_9ec2443473755b26/generation.json": {
+      "sha256": "313375919d5d26a5d9a0a65ad7ee2c7eab1ddd636e05857c0117c09f8cbc6ee5",
+      "bytes": 140779
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_9ec2443473755b26/generation.json": {
+      "sha256": "bc35f09c4b46158eae77e962d00e3f776ff62af96b48d849e4f0b28d21559cb3",
+      "bytes": 58309
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a25f80da44773934/generation.json": {
+      "sha256": "c05ccebdfd673b75720c1c8ebb7ef8da9ba814d007d1a405e7c7fb3ba0220acb",
+      "bytes": 140949
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a25f80da44773934/generation.json": {
+      "sha256": "531b08e15b353dbd3177ab7609595707e3760803ecf733d287a3e7127d7d398f",
+      "bytes": 58307
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a42b17c3cfa736c9/generation.json": {
+      "sha256": "3e8226da8c36a4c25f8e9f6036216704b1baeebeaa4550bd8abe6a2fe5581566",
+      "bytes": 140223
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a42b17c3cfa736c9/generation.json": {
+      "sha256": "a9bba6ef153e52042a32a26102317d673efbc2810d2cc0c92bbb90cd9830c44c",
+      "bytes": 58326
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a53217c95f5143aa/generation.json": {
+      "sha256": "48ef926674d09c606722bc556faeba9efddda77b6c000025a8c84682e89eb621",
+      "bytes": 142049
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a53217c95f5143aa/generation.json": {
+      "sha256": "d20788dfe3e208df3195de0b1897e74604ee7f55173b3a2572aa8cacb3a24f99",
+      "bytes": 58324
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a572e938a65cddfb/generation.json": {
+      "sha256": "36ace89410139978176aa3b22ff3286742d611089a652210893b8a8210b8136c",
+      "bytes": 140248
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a572e938a65cddfb/generation.json": {
+      "sha256": "80256d6d9100cb4ca4fc0090d59490c76ec4f4fc991b7e9fe13da27a1bf21d59",
+      "bytes": 58329
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_b7668aaf0bdfed44/generation.json": {
+      "sha256": "0c223d705e33e5e629d6da78a2a98d270e4aead931c03cbc5841102ef0c69015",
+      "bytes": 140192
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_b7668aaf0bdfed44/generation.json": {
+      "sha256": "d4d7c783a31d31e6710ade44820356d4196deb47b9b3974ec4d1e7839e9cca3e",
+      "bytes": 58295
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_b7a2bc95c79b944f/generation.json": {
+      "sha256": "2366ec13fbed9cf0249c677ef711e3f25686ca1fefa5889140d25155d4a79315",
+      "bytes": 140943
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_b7a2bc95c79b944f/generation.json": {
+      "sha256": "705c91ab196dab4db2910da3006a198a39d98b9c757d4e11752cf50c7ca9216b",
+      "bytes": 58291
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_bc906b7f91f94269/generation.json": {
+      "sha256": "d5b70b3ca724c4e4385579daee9e6f8661eda38772baa70117ed520657bc62d5",
+      "bytes": 435006
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_bc906b7f91f94269/generation.json": {
+      "sha256": "b26b6514011e0aa385aefbf1457593b8611a770ce3c7d9bd1481073b0e0544e5",
+      "bytes": 98818
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_bfe9f3e866bbd66b/generation.json": {
+      "sha256": "c4eeb3d0e45c88ecc6b49aeb9a16b52ff9b3296c70a0bf62056b2054b2c13a79",
+      "bytes": 140320
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_bfe9f3e866bbd66b/generation.json": {
+      "sha256": "e17130b91a69da358e7af4e17dc2bf655bf3898e1d4dc6ca938677be90768901",
+      "bytes": 58301
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_c207a8d2919412eb/generation.json": {
+      "sha256": "f7d33fd61edb4766b8fc603020ab444022b3815b3542c0600feb722f7099f8b7",
+      "bytes": 140126
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_c207a8d2919412eb/generation.json": {
+      "sha256": "38effe7ef8667bc420fa869e4e874b0fc4b3ed70a3315a39e4b0d707b50e707d",
+      "bytes": 58292
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_c5d000d3d5bc0405/generation.json": {
+      "sha256": "fc948f96a237f6853f2237c8a091baaa7b4e148e14a2df39664fe8699fa3aaac",
+      "bytes": 140240
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_c5d000d3d5bc0405/generation.json": {
+      "sha256": "92dd3c886dc45f36efa9e5a6b0a61086bf5017042292aed34f030102a5d9993a",
+      "bytes": 58317
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_c8d5c85dc8febcd5/generation.json": {
+      "sha256": "288a571f6d6406f8f68ebece874540de0f58fba1809e5b5a3d7487a12b9263db",
+      "bytes": 140432
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_c8d5c85dc8febcd5/generation.json": {
+      "sha256": "a1d60df8b55aa46a1514e08ff1097f3c87ce128451da4bb01c4a23da6aa29cde",
+      "bytes": 98839
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_cb77aa741482d007/generation.json": {
+      "sha256": "9a7fd212550a5850bc1a96a144cbc975b2c286511f137b87ba8d425e21327bda",
+      "bytes": 140201
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_cb77aa741482d007/generation.json": {
+      "sha256": "31b349c6b7ce1b29eaae5a3ee36f8aa4b88e9eb11449c6d6c65be105bdbacf41",
+      "bytes": 98811
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_cf0710be0b5b1812/generation.json": {
+      "sha256": "8eb0c578cfdcf3a15260061b064a6771a015d44b6799645bbb7e35de84bd0878",
+      "bytes": 141426
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_cf0710be0b5b1812/generation.json": {
+      "sha256": "cebc915d0d403b21ea85e68bd90da78ad2c717251c9273071d322e68513e9744",
+      "bytes": 58318
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_d64032b618e7e53e/generation.json": {
+      "sha256": "4310494fb644caba86f53f0e3e1509d2cd6c977360aea6fef892f88612e6d301",
+      "bytes": 214128
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_d64032b618e7e53e/generation.json": {
+      "sha256": "52b0b7e383567a175d9170e3ebd086bf5f2df8cb68a0eb04da0ea29b6342f77b",
+      "bytes": 58315
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_d8e73f2fa14b6029/generation.json": {
+      "sha256": "93bd2087ba8a4314d9ebe3574621fc41c5541b9c2f12dc88c123fdb6206323a3",
+      "bytes": 141075
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_d8e73f2fa14b6029/generation.json": {
+      "sha256": "1e3611d544d6df86cd735b2afef9d7f66b77732160b8dc9fd7df90a98c787356",
+      "bytes": 58344
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_dccd89dc3eb4b01e/generation.json": {
+      "sha256": "d27d3f9a85caf0cbf0449cd611bc0726d5702dc832b8bd85732370d5750d58a4",
+      "bytes": 140879
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_dccd89dc3eb4b01e/generation.json": {
+      "sha256": "a7035fbd36e73da915754e2159fab8c4ec1746ad5e0ac1ce9a71751b5733f545",
+      "bytes": 58334
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_dd08eb7da44315ba/generation.json": {
+      "sha256": "4e5fdc8c440cfa0f3fcf93420e18f729aaccfbf0bd6ff32f725984f0c26ff9c1",
+      "bytes": 140249
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_dd08eb7da44315ba/generation.json": {
+      "sha256": "98cee4f6d09e2b9219ee34e32fc022533c7fdfc85e013f70ceb1143902a89009",
+      "bytes": 98869
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_e1f42ed4d643f169/generation.json": {
+      "sha256": "95dcfa8b635d1eea5aeb03e2fa89a6004caa193172c8d31f6a722bb6ad7dc4f6",
+      "bytes": 140249
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_e1f42ed4d643f169/generation.json": {
+      "sha256": "296568edd0257523e984b5339e7c8246f6a5209ef4120594b7e2a75bfca9b534",
+      "bytes": 58342
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_e4ffee0ded4071c5/generation.json": {
+      "sha256": "c6e136514162d1a6182001d15b6d057d617d842699d84d2d30a0c021d7aa0bc2",
+      "bytes": 188925
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_e4ffee0ded4071c5/generation.json": {
+      "sha256": "ccfc639db347b6cc74e0938c31df57e5e8b376561840c512f44b85a38be6f84e",
+      "bytes": 58322
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_e82b1551764831a6/generation.json": {
+      "sha256": "a9d31e9c106175bcadcf0eac66128c97ce417cc4fe7655c90fa90680f0a80967",
+      "bytes": 140442
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_e82b1551764831a6/generation.json": {
+      "sha256": "72e94dfe4e1dc481cc0bd0554ba91d36276cd4f040e38d2af38855ecc7e03ea4",
+      "bytes": 58327
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_eb9345d4b7109d79/generation.json": {
+      "sha256": "ca57e40293af0eb485b4ab0833c1573bac7d65c3be0e2dc6d83ddec8ee3d3a9c",
+      "bytes": 189107
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_eb9345d4b7109d79/generation.json": {
+      "sha256": "f85f1878fccb802e18f7d7d1352607d4b08045f2e57b9f372b660c379c3108e5",
+      "bytes": 58317
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_f1dc6f88149c783a/generation.json": {
+      "sha256": "5fac7af587733aac0e96b15679fdcc9b9cef338beccef8be42263beef38cdb18",
+      "bytes": 140082
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_f1dc6f88149c783a/generation.json": {
+      "sha256": "80a35ebbc2babc4e4960e7d48ffc519881fce9fccd5328e067b53fc81acb2fd8",
+      "bytes": 98822
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_f77c65ef45a9c03f/generation.json": {
+      "sha256": "d0f53b05c84df9b79f5ba55daf77b4c0bdd273da9ac0d8972f276cf4612f9df6",
+      "bytes": 141126
+    },
+    "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_f77c65ef45a9c03f/generation.json": {
+      "sha256": "3a904be0411b4a2fa8903fe7bd049cdd348306d312a5ec3022f94f9515916539",
+      "bytes": 98820
+    }
+  },
+  "public_files": {
+    "data/README.txt": {
+      "sha256": "f76d3f63036c448fc913feb5e1ae0160699de120cdb266c0c6cb1a140bd2dc82",
+      "bytes": 1204,
+      "sources": [],
+      "transformation": "Public data schema documentation."
+    },
+    "data/audio_files.jsonl": {
+      "sha256": "93da52c5aa95d0eb9288370a67ec66f63673f6c6880af01c143ac80f247170ab",
+      "bytes": 422987,
+      "sources": [
+        "artifacts/processed/recordings.jsonl"
+      ],
+      "transformation": "Public audio metadata and identities only."
+    },
+    "data/beatmap_ids.txt": {
+      "sha256": "0442240ce5c7b940fd1f29370e542d798d55abce811bca55d2edefb776a5e561",
+      "bytes": 8536,
+      "sources": [
+        "artifacts/processed/charts.jsonl"
+      ],
+      "transformation": "Ascending unique BeatmapIDs, one per line."
+    },
+    "data/counts.json": {
+      "sha256": "ef84fa8d2f212f7864107e3d78c72009697792d5558570b293745f4df01cfa94",
+      "bytes": 410,
+      "sources": [
+        "data/ranked_charts.jsonl",
+        "data/audio_files.jsonl",
+        "data/split_manifest.json"
+      ],
+      "transformation": "Derived public inventory counts."
+    },
+    "data/ranked_charts.jsonl": {
+      "sha256": "8cbcbc5fad3a62185b52cba53454806ae942726e584c05894f790ca0b5b3f628",
+      "bytes": 1245644,
+      "sources": [
+        "artifacts/processed/charts.jsonl",
+        "artifacts/processed/recordings.jsonl",
+        "external_collection_metadata/human_preprocessing_audit.json"
+      ],
+      "transformation": "Public metadata only. No chart, audio, cache paths or note events. Original Beatmap IDs and hashes authenticated."
+    },
+    "data/retrieval/test/four_view_seed114514.npz": {
+      "sha256": "3b7666e11d37f516883bb606a59d312124b2e1cd833ad6d3539cacf6626fd739",
+      "bytes": 85700,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/test/four_view_recovered_seed114514/scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/test/four_view_seed1919810.npz": {
+      "sha256": "c88e104c6601044ffc7fdef9eb3593f6e46472f7187dfaf2824a5da764eb53b2",
+      "bytes": 85674,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/test/four_view_recovered_seed1919810/scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/test/four_view_seed20261202.npz": {
+      "sha256": "1dc7e17fe26d5353cf232a0cf58b5d6f1caf9ea9334062e5932f58f03cdeae74",
+      "bytes": 85965,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/test/four_view_recovered_seed20261202/scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/test/two_view_seed114514.npz": {
+      "sha256": "6eed985cf17c63131ff1c2217b3613ed602db1d972096c0e7d80ef4a7de945e8",
+      "bytes": 41308,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/test/audio_chart_matched_seed114514/scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/test/two_view_seed1919810.npz": {
+      "sha256": "b8985d5fae03d5ae03f4c9d6700b0e8324dfa95b58feeecffb3ffd86806c1615",
+      "bytes": 41128,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/test/audio_chart_matched_seed1919810/scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/test/two_view_seed20261202.npz": {
+      "sha256": "2faeb3aa516b7babab3fe90c83611baf3bbe398ecb4c43f06a27a083b0490d83",
+      "bytes": 41337,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/test/audio_chart_matched_seed20261202/scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/validation/four_view_seed114514.npz": {
+      "sha256": "71276f6fd7bdf0ea82ed06a0f48213936f9f0f1ca449711832dd3c0e8d505ffd",
+      "bytes": 75427,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/validation_best_scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/validation/four_view_seed1919810.npz": {
+      "sha256": "d47489c6f7667ab90b1d0bc063471e21d9ff5019624beb6660f85a08fb7d766c",
+      "bytes": 75221,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/validation_best_scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/validation/four_view_seed20261202.npz": {
+      "sha256": "1271ca6463a83b7f32c91d08a21ec02625c741863da1409242e6d756faff5bd1",
+      "bytes": 75527,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/validation_best_scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/validation/two_view_seed114514.npz": {
+      "sha256": "e946921ccf94e0ed2c633a10759b71ff04a3947d47055f7e353441ce7ffd797b",
+      "bytes": 36635,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/validation_best_scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/validation/two_view_seed1919810.npz": {
+      "sha256": "d9c2fb9b0e658d659a5485b0045bdab60a6d36243317d3d19a2b6ae5748894eb",
+      "bytes": 36422,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/validation_best_scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/retrieval/validation/two_view_seed20261202.npz": {
+      "sha256": "d06f89ab3ab65c25d15cb31e4bc97b6db38e10c017d76ed5dc33d75115f68c31",
+      "bytes": 36673,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/validation_best_scores.npz"
+      ],
+      "transformation": "Only original score matrices and identities retained. Song prefixes normalized. Score values and dtypes unchanged."
+    },
+    "data/scores/generated_test.json.gz": {
+      "sha256": "1e6cde5add8f47b8eef176e8210152f2380cacc62cfa2894b62b39e370854214",
+      "bytes": 69349,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/generated/scores.json",
+        "four_view/artifacts/quality_extensions_v1/generated/manifest.json"
+      ],
+      "transformation": "Preserved row ordering and every numeric value. Normalized song ID prefixes and added manifest changed-share fields where missing."
+    },
+    "data/scores/lanes_test.json.gz": {
+      "sha256": "21efec4b058364054fa5e5f897b4f936c142f1c2453fb5df335cb32bfe49c3ce",
+      "bytes": 553809,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/lanes/test/scores.json",
+        "four_view/artifacts/quality_extensions_v1/lanes/test/manifest.json"
+      ],
+      "transformation": "Preserved row ordering and every numeric value. Normalized song ID prefixes and added manifest changed-share fields where missing."
+    },
+    "data/scores/lanes_validation.json.gz": {
+      "sha256": "c33a9329d198965359f653391895692438cd37e076bfaa560aa1c616414e5639",
+      "bytes": 500230,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/lanes/validation/scores.json",
+        "four_view/artifacts/quality_extensions_v1/lanes/validation/manifest.json"
+      ],
+      "transformation": "Preserved row ordering and every numeric value. Normalized song ID prefixes and added manifest changed-share fields where missing."
+    },
+    "data/scores/temporal_test.json.gz": {
+      "sha256": "ce40334db1e7c94bc84af7b7fd49e8555978618c9fe69ccc6ba9738faa71694d",
+      "bytes": 440851,
+      "sources": [
+        "four_view/artifacts/bar_shuffle_v1/test/scores.json",
+        "four_view/artifacts/bar_shuffle_v1/test/candidates.json"
+      ],
+      "transformation": "Preserved row ordering and every numeric value. Normalized song ID prefixes and added manifest changed-share fields where missing."
+    },
+    "data/scores/temporal_validation.json.gz": {
+      "sha256": "43355f869a2a609be0cf6dd460a381a20f9db246089f8ca73be76684340e8be0",
+      "bytes": 397482,
+      "sources": [
+        "four_view/artifacts/bar_shuffle_v1/validation/scores.json",
+        "four_view/artifacts/bar_shuffle_v1/validation/candidates.json"
+      ],
+      "transformation": "Preserved row ordering and every numeric value. Normalized song ID prefixes and added manifest changed-share fields where missing."
+    },
+    "data/split_manifest.json": {
+      "sha256": "fd89ee546d61cad16d50543f21d26fb3f7a79d789b436233c08dd15a2bb4eb37",
+      "bytes": 116464,
+      "sources": [
+        "artifacts/processed/split_manifest.json"
+      ],
+      "transformation": "Renamed identity fields and val split label only."
+    },
+    "data/splits/test_beatmap_ids.txt": {
+      "sha256": "97340ef95570ac53736015d26ac11e3c8de01db99924006e5e6e5adfe3aabe74",
+      "bytes": 896,
+      "sources": [
+        "artifacts/processed/charts.jsonl"
+      ],
+      "transformation": "Ascending unique BeatmapIDs, one per line."
+    },
+    "data/splits/train_beatmap_ids.txt": {
+      "sha256": "3af3fb62b3affcf458ae9d9d5f874dff40115bf8b74809c93172d488327e25f4",
+      "bytes": 6840,
+      "sources": [
+        "artifacts/processed/charts.jsonl"
+      ],
+      "transformation": "Ascending unique BeatmapIDs, one per line."
+    },
+    "data/splits/validation_beatmap_ids.txt": {
+      "sha256": "f085749693a6e90b6cc7c497b738f4bd2776324cad1e361efe22052c53ecc7fa",
+      "bytes": 800,
+      "sources": [
+        "artifacts/processed/charts.jsonl"
+      ],
+      "transformation": "Ascending unique BeatmapIDs, one per line."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/checkpoint_verification.json": {
+      "sha256": "7f45939d78c752c974effaceeb32967755a2d7777fbd14cfb93fa264c777b473",
+      "bytes": 2525,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/checkpoint_verification.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/config.json": {
+      "sha256": "3deb1fb569b20964c8ef911c577db700d3636968474385fa13c4f27af6f7e01c",
+      "bytes": 2141,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/config.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/environment.json": {
+      "sha256": "c2bc32811308b5a239808b8665f25d0f483b8ff68c649501dea2af4aee4f9ca1",
+      "bytes": 5324,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/environment.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/metrics.jsonl": {
+      "sha256": "a934155f332420b01cd6433e46d8d7803ee3e9e4dbc1c9561cac5d77be65b74e",
+      "bytes": 710995,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/metrics.jsonl"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/summary.json": {
+      "sha256": "dfda8bf85ab9681f4520c77985e7790b086ec24b083000fc83e437a4554f7eb1",
+      "bytes": 3820,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/summary.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/validation_best.json": {
+      "sha256": "f179692a8b3bbfd86871e8ce92e95614947083ffbfd7f960ee1d7cc290dbbd00",
+      "bytes": 8520,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/validation_best.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed114514/validation_latest.json": {
+      "sha256": "1e45963e606adbe803ca6449f08ed1b414fabcb1da3101cbee60f45a94a7e24c",
+      "bytes": 3303,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed114514/validation_latest.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/checkpoint_verification.json": {
+      "sha256": "92edfdf5a146d746295d998e617562c6e8f7a1ba0707c20d58a5f207028fd653",
+      "bytes": 2526,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/checkpoint_verification.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/config.json": {
+      "sha256": "6394641a9d5e9a68f8617c5a9db65060338a20f71885fdcbff7b956d79ba1855",
+      "bytes": 2143,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/config.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/environment.json": {
+      "sha256": "5d1c98ab6ba47909cb33d33db83c9c09ce57995aefe22fd5aeb80e069929a62d",
+      "bytes": 5324,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/environment.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/metrics.jsonl": {
+      "sha256": "925bf51be779c517a04a49f79d44837965533aafcb8ab1bdef7dc55da450316e",
+      "bytes": 269008,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/metrics.jsonl"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/summary.json": {
+      "sha256": "88aa5dc44e0b9cea810556311fd528fe6dc9bdc75f00a5f86b536f778ebfdc40",
+      "bytes": 3827,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/summary.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/validation_best.json": {
+      "sha256": "1227866ed2cc8979d9d946a3d09ca4592af908bb39614d302d7f834d9efd101e",
+      "bytes": 8541,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/validation_best.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed1919810/validation_latest.json": {
+      "sha256": "f937ef062f8bd67381f21a51d563a2d94b45e6147589d3d18b9e1057f7381507",
+      "bytes": 3297,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed1919810/validation_latest.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/checkpoint_verification.json": {
+      "sha256": "d6631e53a4a196732fea9d9c9324a8481fdd87c406f12e90c2ebb9a0d0da695e",
+      "bytes": 2536,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/checkpoint_verification.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/config.json": {
+      "sha256": "6734d331484ab26fa664626e6799abe26909e80bed7196725781adcceed56931",
+      "bytes": 2145,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/config.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/environment.json": {
+      "sha256": "56ac3172212f9db2b93cb464c61a1edf4fdb2d0bb35e5b05f010e443208c8157",
+      "bytes": 5324,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/environment.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/metrics.jsonl": {
+      "sha256": "ecf7fd3933f1c1d12563d8a282eb40f90ce5c5243c47ee3a5c42c470f636359b",
+      "bytes": 557580,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/metrics.jsonl"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/summary.json": {
+      "sha256": "204cd3c73dee27381bc6eca42d0a900867e33c5d484448bf4a914f526ceb1907",
+      "bytes": 3839,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/summary.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/validation_best.json": {
+      "sha256": "da5534f9174aa9430b31d43bab9b8b4166f0316a80a32c1e3c128ad1d5dbe3b0",
+      "bytes": 8514,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/validation_best.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/audio_chart_matched_seed20261202/validation_latest.json": {
+      "sha256": "476ed1b7720eb469a0bad8e24ed8d8c1935a34483f5e8bed21aecbd47501614c",
+      "bytes": 3308,
+      "sources": [
+        "four_view/runs/audio_chart_matched_seed20261202/validation_latest.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/checkpoint_verification.json": {
+      "sha256": "a5c2ad73104e20b945fee9a22d9c08c1a3f404df854efb27dcadb20a0c23be64",
+      "bytes": 2577,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/checkpoint_verification.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/config.json": {
+      "sha256": "bbab77d7d3e2f2682113a70167ef57ac3d2f8cc12674056dbafb8d1d3ea967d0",
+      "bytes": 2163,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/config.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/environment.json": {
+      "sha256": "dc9a5dd6971ad6db0559ff3ad5d4910678c32e64a06c3602536d781f903aea70",
+      "bytes": 124316,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/environment.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/metrics.jsonl": {
+      "sha256": "3fdd71964da77f22828d7ab9e33cebc03a8739f28275a112f2313f578f762308",
+      "bytes": 1060468,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/metrics.jsonl"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/summary.json": {
+      "sha256": "beb5f8cb5e22ca8a658e3ca9ab14a3bb6770a1752dffca73dbb600367c90c1fb",
+      "bytes": 6725,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/summary.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/validation_best.json": {
+      "sha256": "29fa2d0c15014a89ba9cc9b8780a365bfd1b1b49cdd8ebc5f293e2920cd1417d",
+      "bytes": 19079,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/validation_best.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed114514/validation_latest.json": {
+      "sha256": "9e02ce1891cdd265aea553f8da8f1f88af5b581d56017b842c95125f3ec51ca0",
+      "bytes": 6018,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed114514/validation_latest.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/checkpoint_verification.json": {
+      "sha256": "b1bcc0356904c465788120ee1e78b1239f75a7d74ace236f15964a439e7128ff",
+      "bytes": 2583,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/checkpoint_verification.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/config.json": {
+      "sha256": "74e197ec6e4ea889c61e711d0c1549f70beb2aaaaa256ed8ff4de923e9669a09",
+      "bytes": 2165,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/config.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/environment.json": {
+      "sha256": "c6a7561113b8a6b615e72cc9553dbb77e5663ab4d7d2ef139e416e8f2a492096",
+      "bytes": 124316,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/environment.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/metrics.jsonl": {
+      "sha256": "28e54d35a84a57954b0f42ba5cc8281fc998434c9c7ec3b8b268d30ea245e51f",
+      "bytes": 983663,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/metrics.jsonl"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/summary.json": {
+      "sha256": "3a00ab4f14af57b749088579d2305a6a69a40eb8d17b8d22c7b22ddb6370106a",
+      "bytes": 6732,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/summary.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/validation_best.json": {
+      "sha256": "b78ad53d1ef193fcf43933d5b63ed7dc54b5769e4f87996cc80683914c4f231f",
+      "bytes": 19096,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/validation_best.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed1919810/validation_latest.json": {
+      "sha256": "655caaed716d688ebfa21880c4bde610c3406bf4b94442089e89c58c6f2cf5d3",
+      "bytes": 6024,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed1919810/validation_latest.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/checkpoint_verification.json": {
+      "sha256": "e8958e920d8a84269d1490f9b876c2cdea8348320006ab5588911a70abba339f",
+      "bytes": 2452,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/checkpoint_verification.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/config.json": {
+      "sha256": "f5b0a4b638ebcc5f8a3a983be143def89a263515f5a78a95ec4e3fbab8b66d01",
+      "bytes": 2167,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/config.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/environment.json": {
+      "sha256": "4885a76c2041676e33776225347cb2646106f37cff60d88f509902652e2311e7",
+      "bytes": 124316,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/environment.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/metrics.jsonl": {
+      "sha256": "def513aa50908c2f23cf434c278bc746aef958c891c7c7ef5bd13a69fdb16449",
+      "bytes": 1111694,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/metrics.jsonl"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/summary.json": {
+      "sha256": "7b1720b998ca765e23de995441b51bc454fd1d66e0c0a18291afe6d7aba19501",
+      "bytes": 6725,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/summary.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/validation_best.json": {
+      "sha256": "cd028f52a2ea8bc665b61fd21bf23d9b83f29df5acf985838f26069a75fc89f6",
+      "bytes": 19102,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/validation_best.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/logs/four_view_recovered_seed20261202/validation_latest.json": {
+      "sha256": "323d20930405b8407adba2114ec47f8049383a2e2e42423c1be18d7d29b84804",
+      "bytes": 6016,
+      "sources": [
+        "four_view/runs/four_view_recovered_seed20261202/validation_latest.json"
+      ],
+      "transformation": "Actual historical training log/metadata. All numeric values retained. Machine-specific paths sanitized and song prefixes normalized."
+    },
+    "experiments/provenance/benchmarks_protocol.json": {
+      "sha256": "446a10c12034be61832ff30cd9683f27d1bfd91dd9a4c0cc982cb59ee90580a8",
+      "bytes": 5163,
+      "sources": [
+        "four_view/artifacts/song_level_v1/benchmarks/protocol.json"
+      ],
+      "transformation": "Archived provenance with local paths sanitized and song ID prefixes normalized."
+    },
+    "experiments/provenance/checkpoints.json": {
+      "sha256": "7c0daf7b5c3defab4b80f74277c89650fffe4d34ec8e7ae9e09d647fad88b47f",
+      "bytes": 1781,
+      "sources": [],
+      "transformation": "Original verified checkpoint identity. Weights omitted from code repository."
+    },
+    "experiments/provenance/dataset_preprocessing_audit.json": {
+      "sha256": "60f148d0e09a0d2d21ba03417654610ea7c1eda1c16ba22e9f97ad48310157fa",
+      "bytes": 129346,
+      "sources": [
+        "artifacts/processed/audit.json"
+      ],
+      "transformation": "Archived provenance with local paths sanitized and song ID prefixes normalized."
+    },
+    "experiments/provenance/generated_pipeline_records.json.gz": {
+      "sha256": "5b6349dc9799a0842fa6f34392be0ff1012036e6d2fca44bd93021a6e0fef791",
+      "bytes": 1289687,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_003325a5b01c2c2c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_003325a5b01c2c2c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_036a7a04472ff836/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_036a7a04472ff836/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0705c9633f7b7778/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0705c9633f7b7778/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_097a7efad589a3aa/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_097a7efad589a3aa/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0c78f933f2e6b58b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0c78f933f2e6b58b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0d7f1f734dd1b279/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0d7f1f734dd1b279/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_0e3d1474dbe80e53/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_0e3d1474dbe80e53/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_105594bb15e5e542/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_105594bb15e5e542/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_17253649d3dbb705/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_17253649d3dbb705/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_1b357c52515b0578/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_1b357c52515b0578/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_1f11bde6e46434cd/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_1f11bde6e46434cd/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_21d0e9577da166fa/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_21d0e9577da166fa/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_222ec35b2927ef33/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_222ec35b2927ef33/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_239ab0002c6fa80c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_239ab0002c6fa80c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_25a4128036272bec/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_25a4128036272bec/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_28e704d756a4689f/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_28e704d756a4689f/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_2bb1cfa2aa3480b5/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_2bb1cfa2aa3480b5/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_30b7eb04924bdd19/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_30b7eb04924bdd19/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_321b535c7e2a51d9/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_321b535c7e2a51d9/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_385950d7cd67f056/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_385950d7cd67f056/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_3aa7f9e0e93ddbb0/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_3aa7f9e0e93ddbb0/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_3af7a3f9dc7e3811/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_3af7a3f9dc7e3811/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_3fff0a4715e43352/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_3fff0a4715e43352/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_417c554d3373a31b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_417c554d3373a31b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_41d25bfb5a79aea8/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_41d25bfb5a79aea8/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_42925363b93a432c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_42925363b93a432c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_45e1680ec07817c4/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_45e1680ec07817c4/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_4b074e1457e1e20b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_4b074e1457e1e20b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_4cc5cad11f3b5b01/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_4cc5cad11f3b5b01/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5473f69481b32ddd/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5473f69481b32ddd/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_54ed90e37ec623cc/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_54ed90e37ec623cc/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_556496264e4ad64b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_556496264e4ad64b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5920b12b5f18b40c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5920b12b5f18b40c/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5e2f6903f11c9ebb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5e2f6903f11c9ebb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_5e42429c4060f71b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_5e42429c4060f71b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_640a40450f955eeb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_640a40450f955eeb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_64f6e298424ac29a/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_64f6e298424ac29a/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_65c49227f7881325/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_65c49227f7881325/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_6b685af957bc70bd/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_6b685af957bc70bd/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_6d89a616aa30ae7b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_6d89a616aa30ae7b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_6d9da583386d281d/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_6d9da583386d281d/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_70dcb76e9a95375a/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_70dcb76e9a95375a/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_77b015c8eddd1516/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_77b015c8eddd1516/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_77b6917fa652b454/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_77b6917fa652b454/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_798744bf3f60c341/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_798744bf3f60c341/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_85ef1cf310950416/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_85ef1cf310950416/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_87dbbfb3304d50e3/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_87dbbfb3304d50e3/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_8ccee94d0a3595a9/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_8ccee94d0a3595a9/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_8f8bd70f287efa3d/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_8f8bd70f287efa3d/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_91bcf560f1ebce65/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_91bcf560f1ebce65/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_920e2c071cb5e3b2/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_920e2c071cb5e3b2/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_925b890732cb63e7/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_925b890732cb63e7/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_9702d22537b64194/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_9702d22537b64194/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_9ec2443473755b26/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_9ec2443473755b26/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a25f80da44773934/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a25f80da44773934/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a42b17c3cfa736c9/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a42b17c3cfa736c9/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a53217c95f5143aa/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a53217c95f5143aa/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_a572e938a65cddfb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_a572e938a65cddfb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_b7668aaf0bdfed44/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_b7668aaf0bdfed44/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_b7a2bc95c79b944f/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_b7a2bc95c79b944f/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_bc906b7f91f94269/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_bc906b7f91f94269/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_bfe9f3e866bbd66b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_bfe9f3e866bbd66b/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_c207a8d2919412eb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_c207a8d2919412eb/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_c5d000d3d5bc0405/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_c5d000d3d5bc0405/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_c8d5c85dc8febcd5/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_c8d5c85dc8febcd5/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_cb77aa741482d007/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_cb77aa741482d007/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_cf0710be0b5b1812/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_cf0710be0b5b1812/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_d64032b618e7e53e/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_d64032b618e7e53e/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_d8e73f2fa14b6029/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_d8e73f2fa14b6029/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_dccd89dc3eb4b01e/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_dccd89dc3eb4b01e/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_dd08eb7da44315ba/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_dd08eb7da44315ba/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_e1f42ed4d643f169/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_e1f42ed4d643f169/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_e4ffee0ded4071c5/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_e4ffee0ded4071c5/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_e82b1551764831a6/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_e82b1551764831a6/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_eb9345d4b7109d79/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_eb9345d4b7109d79/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_f1dc6f88149c783a/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_f1dc6f88149c783a/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mapper/rec_f77c65ef45a9c03f/generation.json",
+        "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_f77c65ef45a9c03f/generation.json"
+      ],
+      "transformation": "Actual archived generation metadata with local paths sanitized. Generated audio and chart content omitted."
+    },
+    "experiments/provenance/generated_test_evaluation.json": {
+      "sha256": "b460bf8d7ce568ee67a3d1f32f56b209530b2b22864626f586a58f333cfdaa86",
+      "bytes": 18635,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/generated/evaluation.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/generated_test_manifest.json.gz": {
+      "sha256": "929c4e6d66cd4beff35d94b506162fc1c94d63462b3c602480d1bddf91cbcc48",
+      "bytes": 105467,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/generated/manifest.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/independent_audit.json": {
+      "sha256": "628b6949ff2219c76332f23e6cbbb3d6e49e4d951a2498c0456596cba0663326",
+      "bytes": 4852,
+      "sources": [
+        "four_view/artifacts/song_level_v1/independent_audit.json"
+      ],
+      "transformation": "Archived provenance with local paths sanitized and song ID prefixes normalized."
+    },
+    "experiments/provenance/lanes_test_evaluation.json": {
+      "sha256": "79c2b2164ecd9c76c67aac68900af8d118be2af46ecb2b54264bfa7aba3b88c0",
+      "bytes": 18632,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/lanes/test/evaluation.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/lanes_test_manifest.json.gz": {
+      "sha256": "3942bd6ae7049b5e3c4efae9904037f02b98cf9186a07b21ce2bc0b8fd4c25ab",
+      "bytes": 1146412,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/lanes/test/manifest.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/lanes_validation_evaluation.json": {
+      "sha256": "8f5dc65b1f07b82ddabddb9d56d14e5260f986adff73bea33b568e27a9e23c51",
+      "bytes": 18922,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/lanes/validation/evaluation.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/lanes_validation_manifest.json.gz": {
+      "sha256": "db7d43fa3312b0a7544b236b386d8ed6c54a1bf4a2f5aa312311196f16b0ec4c",
+      "bytes": 981403,
+      "sources": [
+        "four_view/artifacts/quality_extensions_v1/lanes/validation/manifest.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/retrieval_protocol.json": {
+      "sha256": "3dab7b7c35b508eafc8f87bb1a87ba13eea0d52af6924a846f4430c2f4cfb3c9",
+      "bytes": 6631,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/protocol.json"
+      ],
+      "transformation": "Archived provenance with local paths sanitized and song ID prefixes normalized."
+    },
+    "experiments/provenance/temporal_test_evaluation.json": {
+      "sha256": "eb1957f6ae9820024b784300d3ca8be3781701e8ef6fc905784e19d2be76d302",
+      "bytes": 4822,
+      "sources": [
+        "four_view/artifacts/bar_shuffle_v1/test/evaluation.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/temporal_test_manifest.json.gz": {
+      "sha256": "65614b66c5d0d6ba677ed8d4b1c0c4d07b042d76a4047af0f2de3cc1b9bd3f76",
+      "bytes": 1136074,
+      "sources": [
+        "four_view/artifacts/bar_shuffle_v1/test/candidates.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/temporal_validation_evaluation.json": {
+      "sha256": "91d0dc9f5f1a42edf1d41ca34b559001418ea1e4885d1579d74c5a4d11299787",
+      "bytes": 4815,
+      "sources": [
+        "four_view/artifacts/bar_shuffle_v1/validation/evaluation.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "experiments/provenance/temporal_validation_manifest.json.gz": {
+      "sha256": "01c5530fc43429e9510bc5b031de27893ebfb5beba575a89b382584cf182b4c0",
+      "bytes": 1012067,
+      "sources": [
+        "four_view/artifacts/bar_shuffle_v1/validation/candidates.json"
+      ],
+      "transformation": "Sanitized local paths and normalized song ID prefixes."
+    },
+    "results/reference/generated_test.json": {
+      "sha256": "3fa37d825a5e6afc1de2d37a8a8b4fdc327c387a933cb104a1311d2e6812dc26",
+      "bytes": 723803,
+      "sources": [
+        "four_view/artifacts/song_level_v1/benchmarks/generated_test.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "results/reference/lanes_test.json": {
+      "sha256": "51b1174d54144e68ec7479401ea0e08c454643e62c6afbbd393656f3c6328262",
+      "bytes": 2847167,
+      "sources": [
+        "four_view/artifacts/song_level_v1/benchmarks/lanes_test.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "results/reference/lanes_validation.json": {
+      "sha256": "ce2142ce18f5f19564513b73762d2ee99a1ca36200a1fc5d7dc5d3206dcf18c0",
+      "bytes": 2874067,
+      "sources": [
+        "four_view/artifacts/song_level_v1/benchmarks/lanes_validation.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "results/reference/retrieval.json": {
+      "sha256": "c71129f0615b4e466518643c8e3a7e71be82dde791523aa3604b7f1d59c08ae2",
+      "bytes": 1030758,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/summary.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "results/reference/retrieval_paired_differences.json": {
+      "sha256": "6d2437a3d391ad62d29a4f9b3f6980bbf6582487e92ad2052acba1bd7d59bc95",
+      "bytes": 20290,
+      "sources": [
+        "four_view/artifacts/song_level_v1/retrieval/paired_seed_differences.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "results/reference/temporal_test.json": {
+      "sha256": "0e11ba3b9471a5df8d925571153c51b7d2cdb89e75c1077356dc29e9b074115d",
+      "bytes": 1955649,
+      "sources": [
+        "four_view/artifacts/song_level_v1/benchmarks/temporal_test.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "results/reference/temporal_validation.json": {
+      "sha256": "7ad8901f3f7bdc331f64074faded6b18ff4e98b541eb191ce6f666e2b3157542",
+      "bytes": 1973433,
+      "sources": [
+        "four_view/artifacts/song_level_v1/benchmarks/temporal_validation.json"
+      ],
+      "transformation": "Original numerical summary, local paths sanitized and song ID prefixes normalized."
+    },
+    "experiments/provenance/generator_protocol.json": {
+      "sha256": "4634c6e5f4451040aa9ace0f7ebc433970f188b1029573ccfa77b2a8322a9703",
+      "bytes": 5220,
+      "sources": [
+        "experiments/provenance/generated_pipeline_records.json.gz"
+      ],
+      "transformation": "Extracted common settings after equality checks across all77 outputs per generator. Full per-output logs retained."
+    }
+  },
+  "export_script_sha256": "cdb1d970e258774659a7e139a6aa524470692452e0bf74f16bcfe852e105a041",
+  "note": "Original source hashes describe private archival artifacts. Public hashes describe their portable exports and are not interchangeable.",
+  "supplementary_export": "generator_protocol.json is a compact derived common-settings view of the exported complete generation records."
+}

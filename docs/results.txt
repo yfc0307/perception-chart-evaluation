@@ -1,0 +1,54 @@
+Song-level results
+==================
+
+All means weight songs equally. Variation after +/- is sample standard
+deviation over three training seeds. The frozen checkpoints retain their
+original audio-file-level validation selection.
+
+Retrieval mAP (%)
+                         Two-view       Four-view       Fusion
+Validation               32.87 +/-6.21   39.38 +/-2.48    38.37 +/-2.98
+Test                     28.64 +/-3.67   34.58 +/-1.07    35.78 +/-4.59
+
+Each full retrieval split contains 78 songs. Validation contains 79 audio
+files and 100 charts. Test contains 81 audio files and 112 charts.
+
+Benchmark preferences (%) and 95% song bootstrap intervals
+                         Two-view          Four-view         Fusion
+Original > max shuffle   52.05 [46.53,57.48] 54.71 [49.87,59.61] 53.63 [48.21,59.19]
+Original > shuffle+lanes  52.13 [46.60,57.52] 53.67 [47.85,59.38] 59.25 [53.33,65.09]
+Ranked > MuGDiffusion     48.35 [40.99,55.71] 52.14 [44.74,59.57] 61.79 [53.30,69.97]
+Ranked > Mapperatorinator 39.08 [31.34,46.85] 49.47 [41.25,57.66] 48.65 [39.94,57.36]
+Mapperatorinator > MuG   51.80 [44.37,59.46] 54.73 [46.40,62.61] 66.44 [58.33,74.32]
+
+These comparisons cover 74 test songs, represented by 77 audio files and
+107 ranked charts. There are 77 selected outputs per generator. Each chart
+stays paired with its original audio file. Ties contribute one half.
+
+The intervals use 10,000 paired song bootstrap draws after averaging matched
+training seeds within song. They describe uncertainty over songs conditional
+on the frozen models and selected candidates. They are exploratory and are
+not adjusted for multiple comparisons.
+
+Interpretation
+--------------
+50% means no net preference for either member of a paired comparison. All
+temporal-shuffle intervals include 50%, so this study does not establish a
+positive temporal preference at this interval level. The estimated effects
+remain modestly positive. Inclusion of 50% does not establish equivalence to
+random scoring or prove that the models cannot use musical structure.
+
+Four-view configurations retrieve songs better in these runs, but retrieval
+performance alone does not validate chart-quality evaluation. Timing-preserving
+lane changes alter scores, and generated-source preferences vary by evaluator.
+The benchmark therefore supports a diagnostic audit of learned compatibility.
+It has no independent human quality ratings and does not establish generator
+superiority or an autonomous chart acceptance rule.
+
+Reproduction
+------------
+Run python scripts/reproduce_results.py to verify export hashes and recompute
+all published summaries from bundled frozen scores. Detailed machine-readable
+references are in results/reference/. This recomputation needs no audio or
+model weights. Retraining and fresh inference require separately obtained
+charts/audio, pretrained dependencies and feature preparation.

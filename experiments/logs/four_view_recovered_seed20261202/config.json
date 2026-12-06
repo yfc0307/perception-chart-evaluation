@@ -1,0 +1,86 @@
+{
+  "data": {
+    "processed_dir": "<PROJECT_ROOT>/artifacts/processed",
+    "audio_cache_dir": "<PROJECT_ROOT>/artifacts/audio/mert-v1-95m",
+    "view_cache_dir": "<PROJECT_ROOT>/four_view/artifacts/views_recovery_v2",
+    "allow_missing_views": false
+  },
+  "model": {
+    "hidden_dim": 256,
+    "embedding_dim": 256,
+    "event_feature_dim": 6,
+    "bar_feature_dim": 8,
+    "audio_feature_dim": 768,
+    "bar_layers": 2,
+    "chart_layers": 4,
+    "audio_layers": 4,
+    "heads": 8,
+    "ff_dim": 1024,
+    "dropout": 0.1,
+    "bar_microbatch_size": 64,
+    "checkpoint_bars": true,
+    "views": [
+      "A",
+      "S",
+      "C",
+      "V"
+    ],
+    "score_window_seconds": 5.0,
+    "score_window_layers": 2,
+    "score_layers": 4,
+    "score_microbatch_size": 16,
+    "image_channels": 3,
+    "visual_microbatch_size": 16,
+    "hidden_feature_dim": 1024,
+    "structure_enabled": false
+  },
+  "training": {
+    "seed": 20261202,
+    "epochs": 50,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "warmup_fraction": 0.05,
+    "patience": 8,
+    "grad_clip": 1.0,
+    "num_workers": 0,
+    "precision": "bf16",
+    "device": "cuda",
+    "num_threads": 4,
+    "structure_weight": 0.0
+  },
+  "run_dir": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202",
+  "evaluation": {
+    "batch_size": 8,
+    "selection_pair": "A-C",
+    "music_weights": {
+      "A": 1.0,
+      "S": 1.0,
+      "H": 1.0
+    },
+    "chart_weights": {
+      "C": 1.0,
+      "V": 1.0
+    }
+  },
+  "render": {
+    "height": 256,
+    "width": 64
+  },
+  "amt": {
+    "model_id": "MuScriptor/muscriptor-medium",
+    "revision": "f32236969308476e01fd3aae67357de5feb05a2d",
+    "code_revision": "2d8f3289cd65b743fb2aee9ce78131214a744ca4",
+    "source_dir": "<PROJECT_ROOT>/four_view/vendor/muscriptor",
+    "cache_dir": "<PROJECT_ROOT>/four_view/.cache/huggingface",
+    "hidden_layer": 19,
+    "pool_seconds": 0.25,
+    "window_seconds": 5.0,
+    "device": "cuda",
+    "dtype": "float32",
+    "download": false,
+    "failure_policy": "raise",
+    "strict_eos": true,
+    "weights_path": "<PROJECT_ROOT>/four_view/weights/muscriptor-medium/model.safetensors"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "units": "fraction",
+  "estimate": "Mean preference across three frozen training seeds, songs equally weighted",
+  "interval": "95% percentile interval from 10,000 paired song bootstrap draws",
+  "methods": [
+    {
+      "id": "two_view",
+      "label": "Two-view",
+      "color": "#0072B2"
+    },
+    {
+      "id": "four_view",
+      "label": "Four-view direct",
+      "color": "#D55E00"
+    },
+    {
+      "id": "fusion",
+      "label": "Fusion",
+      "color": "#009E73"
+    }
+  ],
+  "panels": [
+    {
+      "title": "(a) Perturbation diagnostics",
+      "rows": [
+        {
+          "id": "global_mirror",
+          "label": "Whole-chart mirror",
+          "values": {
+            "two_view": [
+              0.46809309309309316,
+              0.40240240240240244,
+              0.5364114114114114
+            ],
+            "four_view": [
+              0.4388138138138139,
+              0.38288288288288275,
+              0.4939939939939939
+            ],
+            "fusion": [
+              0.4361861861861862,
+              0.37575075075075076,
+              0.4981231231231232
+            ]
+          }
+        },
+        {
+          "id": "bar_mirror",
+          "label": "Bar-wise mirror",
+          "values": {
+            "two_view": [
+              0.47269412269412264,
+              0.43440583440583447,
+              0.5113953238953238
+            ],
+            "four_view": [
+              0.5276490776490775,
+              0.48871715465465465,
+              0.5684581456456459
+            ],
+            "fusion": [
+              0.5122533247533249,
+              0.47103670634920625,
+              0.555108858858859
+            ]
+          }
+        },
+        {
+          "id": "bar_permutation",
+          "label": "Bar-wise permutation",
+          "values": {
+            "two_view": [
+              0.5482732732732731,
+              0.5057789039039038,
+              0.5904654654654653
+            ],
+            "four_view": [
+              0.5267267267267268,
+              0.47105574324324306,
+              0.580556493993994
+            ],
+            "fusion": [
+              0.5612612612612612,
+              0.5046527777777777,
+              0.6158427177177177
+            ]
+          }
+        },
+        {
+          "id": "temporal",
+          "label": "Temporal shuffle",
+          "values": {
+            "two_view": [
+              0.520533033033033,
+              0.4653125000000001,
+              0.5748498498498499
+            ],
+            "four_view": [
+              0.5471096096096095,
+              0.49872090840840844,
+              0.5960979729729728
+            ],
+            "fusion": [
+              0.5362987987987988,
+              0.4820936561561561,
+              0.591855292792793
+            ]
+          }
+        },
+        {
+          "id": "temporal_plus_bar_permutation",
+          "label": "Temporal + lanes",
+          "values": {
+            "two_view": [
+              0.5213213213213214,
+              0.46598911411411403,
+              0.5751501501501503
+            ],
+            "four_view": [
+              0.5366741741741742,
+              0.47845345345345347,
+              0.5937715840840843
+            ],
+            "fusion": [
+              0.5924924924924926,
+              0.5332582582582585,
+              0.6509018393393393
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "(b) Generated charts",
+      "rows": [
+        {
+          "id": "ranked_vs_mug_preference",
+          "label": "Ranked > MuG",
+          "values": {
+            "two_view": [
+              0.48348348348348347,
+              0.40990990990991,
+              0.5570570570570569
+            ],
+            "four_view": [
+              0.5213963963963965,
+              0.4474474474474473,
+              0.5957207207207208
+            ],
+            "fusion": [
+              0.6178678678678678,
+              0.5330330330330332,
+              0.6996996996996995
+            ]
+          }
+        },
+        {
+          "id": "ranked_vs_mapper_preference",
+          "label": "Ranked > Mapper",
+          "values": {
+            "two_view": [
+              0.39076576576576577,
+              0.3134290540540539,
+              0.4684684684684685
+            ],
+            "four_view": [
+              0.49474474474474467,
+              0.4125375375375376,
+              0.5765765765765766
+            ],
+            "fusion": [
+              0.4864864864864864,
+              0.3993806306306304,
+              0.5735735735735734
+            ]
+          }
+        },
+        {
+          "id": "mapper_vs_mug_preference",
+          "label": "Mapper > MuG",
+          "values": {
+            "two_view": [
+              0.518018018018018,
+              0.44369369369369355,
+              0.5945945945945945
+            ],
+            "four_view": [
+              0.5472972972972973,
+              0.463963963963964,
+              0.6261261261261262
+            ],
+            "fusion": [
+              0.6644144144144144,
+              0.5833333333333334,
+              0.7432432432432432
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "source_artifacts": {
+    "artifacts/song_level_v1/retrieval/summary.json": "6a51d045c986daae44912af6f3eb985ef933cfdd12097a97dc17fcab11bd99a1",
+    "artifacts/song_level_v1/retrieval/paired_seed_differences.json": "22a980b5a94da629b8e144d38d4ad65508f460d8097d142ada197fc976f5e1c6",
+    "artifacts/song_level_v1/benchmarks/temporal_test.json": "577b087bdc6a89d3aa3889e781f54f300248385c475ecee1c4d57bd33afb1dd7",
+    "artifacts/song_level_v1/benchmarks/lanes_test.json": "9101392b865aad6a64ab096587236dad62b1723f18b4070af43451700aa5dd62",
+    "artifacts/song_level_v1/benchmarks/lanes_validation.json": "44e934b0e299f11379fb83017f714e71b2f1e032bddf3adfc1aaec4f70e07098",
+    "artifacts/song_level_v1/benchmarks/generated_test.json": "7ca4588ebd7f143ccf65add7f15ee3a8e57113474922809c8ee8d7116fdb409a",
+    "artifacts/song_level_v1/benchmarks/temporal_validation.json": "ddf6b6e32a60dda955748e1ed70d296f1104d4a992acbe18a61e7ac6d3172aeb"
+  }
+}

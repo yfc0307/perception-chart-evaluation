@@ -1,0 +1,24 @@
+{
+  "ranked_charts": 1067,
+  "audio_files": 794,
+  "songs": 780,
+  "charts_per_split": {
+    "test": 112,
+    "validation": 100,
+    "train": 855
+  },
+  "audio_files_per_split": {
+    "train": 634,
+    "test": 81,
+    "validation": 79
+  },
+  "songs_per_split": {
+    "test": 78,
+    "train": 624,
+    "validation": 78
+  },
+  "benchmark_eligible_charts_per_split": {
+    "validation": 96,
+    "test": 107
+  }
+}

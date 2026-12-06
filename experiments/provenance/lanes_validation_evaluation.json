@@ -1,0 +1,213 @@
+{
+  "status": "passed",
+  "track": "lanes",
+  "split": "validation",
+  "protocol": {
+    "version": "quality_extensions_v1",
+    "seed": 20261206,
+    "model_seeds": [
+      20261202,
+      114514,
+      1919810
+    ],
+    "methods": [
+      "two_view",
+      "four_view",
+      "fusion"
+    ],
+    "lane_modes": [
+      "global_mirror",
+      "bar_mirror",
+      "bar_permutation",
+      "temporal_plus_bar_permutation"
+    ],
+    "local_variants": 10,
+    "duplicate_retry_limit": 32,
+    "bar_mirror": "independent Bernoulli(0.5) reversal on each v1-eligible bar",
+    "bar_permutation": "independent uniform nonidentity 4-lane bijection on each v1-eligible bar",
+    "combined": "apply bar_permutation to each saved 100%-eligible temporal candidate",
+    "global_mirror": "one whole-chart lane->3-lane control, including crossing holds",
+    "lane_labels": "diagnostic transformations; no automatic quality-negative labels",
+    "generated_labels": "ranked/mug/mapper source labels, not positive/negative quality labels",
+    "precision": "fp32",
+    "tf32": false,
+    "chart_batch_size": 8,
+    "tie_tolerance": 1e-06,
+    "identity_tolerance": 1e-05,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 20261206,
+    "generated_cohort": "77 recording IDs with evaluable original charts in existing test benchmark",
+    "human_reference": "all 107 previously eligible originals; equal-chart average within recording",
+    "test_status": "Exploratory extension specified after observing v1 test results; not a fresh confirmatory test"
+  },
+  "implementation_sha256": {
+    "<PROJECT_ROOT>/four_view/scripts/run_bar_shuffle_benchmark.py": "db5ede62e76b597582ccc5356e4fd71dbae10e0438308a8537bc4111ab7acd1e",
+    "<PROJECT_ROOT>/four_view/fourview/bar_shuffle.py": "4c678918de78a29e24d7fb742ef14187d39465245b22a1dd015acc504e76b13a",
+    "<PROJECT_ROOT>/four_view/fourview/shuffle_metrics.py": "4e2818a17f649edaf527d9bc74709e0ac55797ae4b28be430193ca82b66b12e9",
+    "<PROJECT_ROOT>/four_view/scripts/run_quality_extensions.py": "dd66b638a91016d217f610f80fccfb8071c1a89f86790f5ed52f2b492feb5e7d",
+    "<PROJECT_ROOT>/four_view/fourview/lane_perturbation.py": "24a266679122a3cca2144e20ee78306fbfaa8e81c5b2906729f2541337a4d88a",
+    "<PROJECT_ROOT>/four_view/fourview/generated_metrics.py": "f5de613db574f3a43acdfade378daddf91d18c5ca9d6a13b34dd8f79fb29cb75",
+    "<PROJECT_ROOT>/four_view/scripts/prepare_generated_chart_evaluation.py": "54a8b2b38f779d6ae8bde71b15639a44ba08561862932a16af076f6105b69e1b"
+  },
+  "signature": "0dd610f99ae1d3a5dab8a927be7014f16a3dc49e2c15264dd0c121cff5f1b5bf",
+  "training_performed": false,
+  "checkpoint_provenance": {
+    "two_view_20261202": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/best.pt",
+      "sha256": "4c5b44220efcf3acfd1edf45990f075781b5041e0c8c76f6ebbc89391cff41a3",
+      "global_step": 1000,
+      "views": [
+        "A",
+        "C"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "four_view_20261202": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202/best.pt",
+      "sha256": "f6e2464f98c84d6569c0dd14ba021cf6c133be3949bb7b7040330b4dad74930c",
+      "global_step": 1440,
+      "views": [
+        "A",
+        "S",
+        "C",
+        "V"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "two_view_114514": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed114514/best.pt",
+      "sha256": "16cbf8d101a416fd524e510c474d985ad3864ab73e7203309254f02cabbd3480",
+      "global_step": 1360,
+      "views": [
+        "A",
+        "C"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "four_view_114514": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514/best.pt",
+      "sha256": "eceea058b61ef8976d1c085adbe8a5c15ff3ea56aaae12622d765fc455701838",
+      "global_step": 1360,
+      "views": [
+        "A",
+        "S",
+        "C",
+        "V"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "two_view_1919810": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed1919810/best.pt",
+      "sha256": "fdf407c0fe284d095144c986b248d165e2a6c1983dbae0fe6d208f1e55788bd4",
+      "global_step": 320,
+      "views": [
+        "A",
+        "C"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    },
+    "four_view_1919810": {
+      "checkpoint": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed1919810/best.pt",
+      "sha256": "d15a403d29684999520ee4389bf77bd887d3e7785b0891d0cb3f328181ec47af",
+      "global_step": 1240,
+      "views": [
+        "A",
+        "S",
+        "C",
+        "V"
+      ],
+      "strict_load": true,
+      "checkpoint_inputs_verified": true
+    }
+  },
+  "parent_evaluation_sha256": "0b911bb51c6e35b95637c0f71eaf98072a051e4016103675a531c4ae232a3e31",
+  "manifest_sha256": "8030dbbdc4a7284f2ff941af3a3573bf8bc31a675a5aa5da501b218ae36c192b",
+  "music_embedding_sha256": {
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_01b59218bce4e56d.npz": "2d1b2972a43b4f096d76752b8b3225d84a94cd089b0fb711a566ac27b3cb1ad5",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_05be97fa6d423080.npz": "9ee3325d33d1027e9472d2e184056bdeb554a856294c2822d42df9a3a71eaac8",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_079d99c41393a778.npz": "f64f4f8c9aa5f750e654ee5dfea43ec6cfd6f4c568496efede0b2558c9dc3e82",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_09600aa75a07580e.npz": "23acd9fc142ffe690b8b529f32594749e86252fa7bec8c3aa3e1e11f45836fec",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_0c73d951e83977e1.npz": "610c3f2ba4ad39c6d429ebae959252320cf3e0d6e6daf00809e1f13fdbabf379",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_0c90b9e7d6e9e598.npz": "6f78f029aadd16f96ec414625863e1f4ffec8073af4176a596ca5bf627fd8c7e",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_0ceb949c0ac1af91.npz": "79279b0c9499efa1ca7597f47c15fce545e2766546559715d870a6c1ffffb86a",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_0df0b551ac6a236f.npz": "81d0a3659f0133b6dab33ac05f81d5fde1a4e83c20f118d69df743d50e7ea882",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_15704b769027cf4a.npz": "22c8e8d04c297e5e2f3f9597f0f9f960e1ff558da902dc52f8bd0dc55dad2d6d",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_189c2f93d6dab394.npz": "99a4777d15c22fb9ee4a093a4307a2e4e99384adf669dbf068c3b43878741140",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_19aa28263095453e.npz": "88c02f2b9ec7c5132306e27ac55164e6dde26f4a2d133868340147662c62a307",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_19dc7cfb8e9ce93b.npz": "4bc8ab831eebaa76fd00221ce925ac5a7ec056c9e4a0c9227b608b6ac79c5234",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_1d09be043833e397.npz": "b079ccdf7074e7e1ded75e8f0e11e20c1c0bc062ea7bc057d0c8a1d03e2c70e1",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_1e699f027451b9ad.npz": "a1dde1e939a301014c37076cf12bb7e7635e59541b853faca834d90523ec52a1",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_1ef9de3c2f54f7a3.npz": "8798603aefc31c1010a2cde2a7f35c7fec9326dabafec7809bf247af579b5d61",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_24d46070997230c1.npz": "e90038513dc7f9393bd0c9157df66f833add62b702cc5b1a9d689026624af18b",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_25206b70f640763d.npz": "1ed380218bc25f3933b8cbf47ba51a04fe506bd50e49069ef27e3b9865f67b7c",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_2a48de36447666d9.npz": "380a2e481045dbca15063b2e038d6429c863b9352e8b58827578391a810400fe",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_2ec748181ef2f49d.npz": "9f77ffdea428793fd647efcbd82be0b65e525160f1de797e30c740ea0ee6a3b9",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_37d4408c52156aae.npz": "1cfd7cfd682a5c22b4088f492ff46096c5712a3c95b10ffd44b6078b125f4d3c",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_3fed4e5e620b1921.npz": "6e63b4477d862155c21f5068a84b380ac1b15a073d3dbe8cb35353b4b64ad19f",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_434f86f58f1d0198.npz": "42fdee9d4d6d9742ed077e8b42d8fa6fa506734e813dcfcc5efaf3b9fdc8aed3",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_4883331f87584671.npz": "98f39599f9448727db3da61a25c7925d5feaabf5b96ba6adfc6af16d6f9a74c0",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_48b8cd401495a2a4.npz": "e2451e72086cfe99e1bdfb419e0985a9ca5c81d96d293772feacb8278a981b76",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_4b4cd47c3261f50e.npz": "86e5e9c6b44b563fb60239343ddebfd456947aee32fd8309e2cdf38bc208266c",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_4d6304a22e84fe74.npz": "97e15a4f6edd2bd2bee13d7f0befb393812dbf968ad508e30f7b2d904f1820e9",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_4f2c5c2bf7ba55bd.npz": "59cea27162eea52e2b14891c87be11237b0a59a1c78dbf6d6bef54eda34117cb",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_50aa485ecc37dcac.npz": "9949e2c3bb7e72cb99c90769d7b602f3783210ca510a590cda37246e6c74a29b",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_548b886dc8e9a8a7.npz": "8372f52dbdd2fd53b7878eda80ca95982b610831daefe94e8619038d6b6aeaf1",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_5499c67ca6d4ed94.npz": "17d9c590775db0e60cc139117bb0a6b5817650b6aa3a7eb977c248e0d565a162",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_5a1aa3eb6ae7022b.npz": "29b13483348c5344364f0ae2dddf3575a46553356f3c955faefa24ad0a9f4380",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_5af08bfeb221b51f.npz": "8b85af93fcf2615069dccd503ea65b314be976a86198e5b29171f1eda6d25430",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_5b2e3559f9b1e41d.npz": "38803e2a971c4c347d5933957a9604a83185f46bcde1b4a9efeb161ecaadb565",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_5b72feaea4afd24a.npz": "e86622cc1420a37cd437fc9f8f55c192986795c4eb0e79d0d59e8a27c6d441db",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_5c1c503f935a3940.npz": "c88d0102fccf00452c0fa625b43642ca4f58c088c89c28748b27ec20ac091844",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_649a97618ff8cda2.npz": "9acc81251b9f2f11633d96b62fff738a123db225cccef46d497200c70f9d8177",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_68bb3e61ba219e59.npz": "cfed1d5b200c0bd1ed177d920c93e8bb79e93d13cb2a1fc4bba806cd1c7d3aa9",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_71068b81534558f5.npz": "a73918843bca2327c47d44cf7cd32403060e058812f18b51482062f0ff7b6cf2",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_71484344ae8ef30b.npz": "da49ddec31ea62c634a96c9bba5a436b940b38869a8ca6ace156b94e19541ae3",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_7aca048c093f4f29.npz": "acb8b5fe7cd60b11a9fd8e7c8f7d7fbcebd63535977eac627d7f0c8cda623cbb",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_7cf0dc9731be7816.npz": "34c7130f5ae62ab1fcfc72206a0ff330f50b73c9d905c871733755b675553fc2",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_7e0e22f925033e17.npz": "b33322e87dc1558c9fe768e2aa02f26976ca888a99c67ac54d976b0b82724509",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_8048dc7f9a53936c.npz": "f5ff4586f9b9c7d2c0cc0d719d2a4e4be79686d6f51370471310b15ef7317cab",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_81a92ebc6fb67818.npz": "7fe598d4999f4ef1c5568ff571268cb8f15518cde8a50984f8b74ff7c81b24f9",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_832fbff332eb2681.npz": "4334a6a3d446331d783f5dca8f056e5e86960a69487aac4729230aeeb866be0e",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_894e9dc21023f254.npz": "d3933caceec9a54b3dbabed2d77c2357a2bcd0c136f442df8a0630636eee5c88",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_8a577a67ee0a230e.npz": "430fa578cca623b47bb29ea777eef5e20daa222489de331adb949e4a75023b96",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_95cd81ddfe7c6a19.npz": "2880faea14a180093cbb19ef356ef3244512e8b28cfed7fd1813f485fd353be6",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_a43cf0985d1a7745.npz": "3bea54e7ecd85467031403807c034ece76b4d4b4ca1d0965ea8ecf489da67d4e",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_a9dbf4dc53d4a9d8.npz": "bd5c397333bcf1fc703cbd7e5941052c290f7f3ed2d817e51038d08366863340",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_b0754e8992396975.npz": "4cc391f4d2636410186492e16389a480e86594bb1c1209e1579c9302f2ccb84d",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_b09551f5ca833e24.npz": "f3e814f74c280bce7f59938513b84624f9ce9151a9a946130cd3b2e78cba12b0",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_b1253ffc58360d69.npz": "66f3e862fc05215a8897ef489c4f280f28f3d7a075beb621cb841566ec3ba79c",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_b745567f7d6b6fa6.npz": "cab4a30c267c60df6720ee5579e00233ecc785130baf7315b45f2bf027441f00",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_c1a7d783afd9efa4.npz": "dbbd4f0e017487856100c7e1d8f22029649ac07e1dae2f31dd524609cb55ffec",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_c801d03f4a38d208.npz": "9b5f8e7ce1a057a247a535dfcaf633d9c70e689b4e6467388dd7bb3f81ac2c90",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_c97625e768b17e9d.npz": "ae94e2ee83c92d558d3aa4d1a11ba95fec9ca7562d8c9caff203aa909688d258",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_cc6e684f09d4356f.npz": "cc17f9fc84e8ddfe61b5e3fe1a747892c91054ebfe9a191827e498ddb8154d04",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_cdce4e91d5dcb39a.npz": "85795b4133f69514705957b435007109d2bd2c64d3fea117152344b096d4a3e6",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_cfed2262d45d36b0.npz": "e66d5af7c91ae0b257cdc7e86ff906dd58d617c06edd4f6625498463044093b6",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_d1331824a5211fcd.npz": "e302f2be479653dcf4e3099ce6551f8c9e589d53cc5d0ae92c3ab2030fa856d9",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_d279a20dd357126c.npz": "42657ecda103852f07773ba5c98706b1a7203bad788aae6971424840a055abf4",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e0a32ee4ec5bbf09.npz": "0d30df6d4a6ccd8cf0fcc2cc33dea2713c86f6d9685801897bca404a49a8453f",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e2b18dc109e88b73.npz": "f94c2e53c591b739a301699a3e26834d48beffbb75b2ee49f76619f34f329f84",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e384dd5c8e8da145.npz": "c1782be23140e9ced66646476234924f2a48fe6a2e0031ae473f38dcedf463d0",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e4aa7c20f696d7aa.npz": "fb63d7838a78d4a60d84d59e70744ffd5deafefbf4ed418b313f1ff249caa716",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e57a2f2f5908cf1e.npz": "d6179ecb7eecac738824c2a3518c339aedb743166026f4c0db4b43d1a5df3e51",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e710c965d46f0968.npz": "e5671253af9839ec01ffe9e941180433610dc38425fa0da77d2c6b3bfd1b7caf",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e71c563184713ecd.npz": "bc7ba5267299849f678942726fb412ebae72376071f86f6975381d5521b9cb05",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e750810160648b51.npz": "c425fb4e36a9006e33a28e54c3bffdebcc35ea13a43071a22e2f67a3fd2630b3",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_e81caa3059fc563a.npz": "64c4fddb649a3ed50687c9ff3b5d0b8c8a075bb5357a5687a56a009fbc659bec",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_ea93be2b3d7f5a13.npz": "666adba8d0abc26c9ec2296b0da19d4251a3cf4244180123c29477e42ab26466",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_f139f0ecedfc152c.npz": "8e25ba51defa217638e09e0198cb5843dd8b7765e7332141d3b01f925e44146c",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_f96adb7cd5a1c239.npz": "01be9213b6a15c09fbee35251a8e77a041c890f0f66d30969688f2b8b25d6299",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_f97a7df37f3173c7.npz": "4974226433a009dcdf1fbde02cfa39d500c34a0b1e8ea70bc18e1d694d1039ca",
+    "<PROJECT_ROOT>/four_view/artifacts/bar_shuffle_v1/validation/music_embeddings/rec_fec9ae4d88142615.npz": "d7b701e2ebf9d6b7fca32ddb1f46936a28160673b5c4d8b478b4798ab4e0d214"
+  },
+  "score_rows": 26262,
+  "identity_max_error": 1.2983772834651575e-07,
+  "finished_utc": "2026-12-06T07:10:00.211860+00:00",
+  "scores_sha256": "d779ecb235b2a0c127f89762d058f0120a45c7ddf486a92afca93cdb1a71de5d",
+  "summary_sha256": "d29542191cde45e92928ab237edad107d2238f0963233c4dd92fba921929ab3b"
+}

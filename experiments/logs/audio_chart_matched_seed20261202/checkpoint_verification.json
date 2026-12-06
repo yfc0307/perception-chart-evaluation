@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "started_utc": "2026-12-05T11:18:44.548287+00:00",
+  "script_sha256": "ab981bb68ddc3e29a59091c062d41c3bca7f7bf204ba51c7d8183e6c8e22ccbb",
+  "run_dir": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202",
+  "views": [
+    "A",
+    "C"
+  ],
+  "expected_pairs": [
+    "A-C",
+    "fused"
+  ],
+  "test_evaluation_performed": false,
+  "training_performed": false,
+  "epochs_completed": 33,
+  "optimizer_steps": 1320,
+  "all_logged_metrics_finite": true,
+  "all_validation_galleries_complete": true,
+  "validation_counts": {
+    "audio": 79,
+    "charts": 100,
+    "recordings": 79
+  },
+  "best_epoch_one_based": 25,
+  "stop_reason": "early_stopping",
+  "checkpoints": {
+    "best.pt": {
+      "sha256": "4c5b44220efcf3acfd1edf45990f075781b5041e0c8c76f6ebbc89391cff41a3",
+      "bytes": 105564643,
+      "epoch_one_based": 25,
+      "global_step": 1000,
+      "strict_model_load": true,
+      "model_and_optimizer_finite": true,
+      "optimizer_scheduler_scaler_load": true,
+      "optimizer_moment_shapes_valid": true,
+      "resume_cursor_valid": true,
+      "rng_state_present": true,
+      "checkpoint_matches_training_log": true,
+      "saved_input_hashes_match": true,
+      "verified_input_hashes": 38,
+      "fresh_validation_matches_saved_metrics_exactly": true,
+      "validation_report": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/validation_best.json",
+      "scores_output": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/validation_best_scores.npz",
+      "selection_score": 0.34411365269017735
+    },
+    "latest.pt": {
+      "sha256": "d0f5b2864ae9d60683c29d3cc8740d078fe519394ea9d8e0949e0eb1bb70a841",
+      "bytes": 105566411,
+      "epoch_one_based": 33,
+      "global_step": 1320,
+      "strict_model_load": true,
+      "model_and_optimizer_finite": true,
+      "optimizer_scheduler_scaler_load": true,
+      "optimizer_moment_shapes_valid": true,
+      "resume_cursor_valid": true,
+      "rng_state_present": true,
+      "checkpoint_matches_training_log": true,
+      "saved_input_hashes_match": true,
+      "verified_input_hashes": 38,
+      "fresh_validation_matches_saved_metrics_exactly": true,
+      "validation_report": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/validation_latest.json",
+      "scores_output": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202/validation_latest_scores.npz",
+      "selection_score": 0.27674084593888987
+    }
+  },
+  "finished_utc": "2026-12-05T11:18:49.908539+00:00"
+}

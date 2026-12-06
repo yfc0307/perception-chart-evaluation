@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "name": "song_level_retrieval_v1",
+  "seeds": [
+    20261202,
+    114514,
+    1919810
+  ],
+  "entity": "song defined by unchanged split_group_id metadata grouping",
+  "legacy_input_key": "song_ids contains the unchanged opaque song IDs",
+  "song_score": "arithmetic mean raw cosine or fused scores across the song's audio-file rows, no renormalization",
+  "song_to_chart": "one query per song, all chart columns retained, same-song charts relevant, equal song queries",
+  "chart_to_song": "one candidate per song, metrics averaged charts within audio file, then audio files within song, then songs equally",
+  "tie_policy": "ascending canonical chart IDs and song IDs",
+  "Q": "mean(song_to_chart mAP, song-weighted chart_to_song MRR)",
+  "inference": "saved evaluation batch size, precision and model configuration",
+  "checkpoint_selection": "unchanged historical A-C file-level validation selection",
+  "training": false,
+  "checkpoint_reselection": false,
+  "fusion_fitting": false,
+  "analysis_status": "post-hoc song-level reanalysis of previously inspected cohorts",
+  "source_hashes": {
+    "artifacts/processed/recordings.jsonl": "d5a106ee7862cb1eb24445eb249e7a806da99af017301e1e5be654dc95b17bb2",
+    "artifacts/processed/charts.jsonl": "c1d19906f4fff9f848872b520679d093234ef86583dac66b682294851497b743",
+    "artifacts/processed/split_manifest.json": "9975e5ad31a4f1086a791651aee73c7495da4cc6649a9904e5d0fd90a50b9d60",
+    "four_view/scripts/recompute_song_retrieval.py": "6e7af97bb7f12b0286a2ed879a0da8e6f8b9c6c22f5b8f5009020c5b7d997f54",
+    "four_view/fourview/song_retrieval.py": "4ada5fecd0838b3367d3203dbee39973a941e44513ad058ca3cf05b274ccd413"
+  },
+  "runs": [
+    {
+      "seed": 20261202,
+      "model": "two_view",
+      "run_dir": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed20261202",
+      "checkpoint_sha256": "4c5b44220efcf3acfd1edf45990f075781b5041e0c8c76f6ebbc89391cff41a3",
+      "selected_epoch_one_based": 25,
+      "source_hashes": {
+        "config.json": "2ada881675b6c718e78e5abaf345302730ed5d285491c717ad63d8eb9fe8cd42",
+        "checkpoint_verification.json": "2fe54ce38e9986944ce605e8e2825514c4e948e7a1be374f18be2c8959e80350",
+        "validation_best.json": "666fdbf2701066b9917968c12a2c7adaeee622404aa03ea6f49c3902497c2e6e",
+        "validation_best_scores.npz": "406bfdf575cbbf425925ad0723d4b6b81bc0e02b859615348395010751e1b010",
+        "environment.json": "61e6a429311675be8ddb48f256687a945e80899cea5e2a0c1deaf283f5c89666"
+      }
+    },
+    {
+      "seed": 20261202,
+      "model": "four_view",
+      "run_dir": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed20261202",
+      "checkpoint_sha256": "f6e2464f98c84d6569c0dd14ba021cf6c133be3949bb7b7040330b4dad74930c",
+      "selected_epoch_one_based": 36,
+      "source_hashes": {
+        "config.json": "e82f046505275a7136dff7d2f17ad091ba54d3d9a8ca22a72e92a0f6e4510c5f",
+        "checkpoint_verification.json": "13fac30a4a9e33ceae143d3bd1a5b52ce0ccb3ad2ee0440be5dc298228715a07",
+        "validation_best.json": "9be20f72be4e7ce7df003fcf14c5ae6e175621ae18c9f580ba6c080692d4e264",
+        "validation_best_scores.npz": "7aca7a3592452ab81897904e8aefacedc927c4ff1513a705b318e12a05036ff2",
+        "environment.json": "e2192885927ed1b3bb4937e8dfd7b73f6a51b71fe95f71cce5cb5ae7ab058f65"
+      }
+    },
+    {
+      "seed": 114514,
+      "model": "two_view",
+      "run_dir": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed114514",
+      "checkpoint_sha256": "16cbf8d101a416fd524e510c474d985ad3864ab73e7203309254f02cabbd3480",
+      "selected_epoch_one_based": 34,
+      "source_hashes": {
+        "config.json": "0d5f5af0f0299ec86c08651144299a8321f1ec0c4fa3e936e34479281f9e355c",
+        "checkpoint_verification.json": "0b99f94c0e63ff693f1adf450d516fe473e54fbe3891b985a15068e5900bfe47",
+        "validation_best.json": "8a28114af40831140f16e4f138b91141e7f5dc3c7459e720a1b75bba8d5a4d7a",
+        "validation_best_scores.npz": "a11daff6cba667846ec3176dd4270d37ba2af6d7a1467aa10c7b002324f4f63e",
+        "environment.json": "14d114665a172591782b74bc7955c1cf2e8c70b15f6d02fb00c1a4f4103bf566"
+      }
+    },
+    {
+      "seed": 114514,
+      "model": "four_view",
+      "run_dir": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514",
+      "checkpoint_sha256": "eceea058b61ef8976d1c085adbe8a5c15ff3ea56aaae12622d765fc455701838",
+      "selected_epoch_one_based": 34,
+      "source_hashes": {
+        "config.json": "f016f61dc4164c9ac352cc0debecbf0ad26bcd7568849989c0b5b3ace32bd9af",
+        "checkpoint_verification.json": "bf5445fd5b4b3a7c8aa1438a42500c9a9da708cdeb63e3bfa41cce0482fd78f8",
+        "validation_best.json": "abc9b75dda1cc1faed4bf005f5b44aed515756e82dc75381f8165a61fa94bb70",
+        "validation_best_scores.npz": "9fa3870ed7103701508c90f0db7d3240b4f949a3a93f80984aa203f2dfdebcbe",
+        "environment.json": "39d176aa4197223d2b92b77f28691c5dceeb61d06fad8a63aacde4b3fd92de51"
+      }
+    },
+    {
+      "seed": 1919810,
+      "model": "two_view",
+      "run_dir": "<PROJECT_ROOT>/four_view/runs/audio_chart_matched_seed1919810",
+      "checkpoint_sha256": "fdf407c0fe284d095144c986b248d165e2a6c1983dbae0fe6d208f1e55788bd4",
+      "selected_epoch_one_based": 8,
+      "source_hashes": {
+        "config.json": "0aad48ae1d7b173c9fcdf20134a15e2a55361281729272ed7c291342af683e75",
+        "checkpoint_verification.json": "f6002b9bd13d1e192512becd9f60f37e9626fb1f99ac62d52842c0040e404594",
+        "validation_best.json": "c546cd0b5ddf1e20b0b5eda7abc2d6ef5b97145e843863921f971916f7af96f7",
+        "validation_best_scores.npz": "fa662f10bd3b47f7061b13c81128ed501b876ba193e236a35e52cc39599e0243",
+        "environment.json": "fc93eee4970fc8772e1edc9a9ba73ca045553064a7f485f024b603c765732d7b"
+      }
+    },
+    {
+      "seed": 1919810,
+      "model": "four_view",
+      "run_dir": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed1919810",
+      "checkpoint_sha256": "d15a403d29684999520ee4389bf77bd887d3e7785b0891d0cb3f328181ec47af",
+      "selected_epoch_one_based": 31,
+      "source_hashes": {
+        "config.json": "5816b3e4bf5c538a436bd0bd3ecb933f07e6f215a08330748ffd4fd3a4994bd5",
+        "checkpoint_verification.json": "01915ee0d25cdc1afa98f43862a43ba724cbbfbda04a7415db2a45b899ad7c90",
+        "validation_best.json": "d5b0741fcc97445e189ce8a56f33c1a4f72f380ffd76ee80493115183e3f62e5",
+        "validation_best_scores.npz": "d559e8125271eee39e635f64fd0a89053f8b8cfd23fa17535d83c744a8bf0aa5",
+        "environment.json": "05511e14d86f6615dbbdcd57a3df4bf907ee590f9bafd99c6e3bb8f0cb1bfd19"
+      }
+    }
+  ],
+  "frozen_utc": "2026-12-06T09:18:38.125457+00:00"
+}

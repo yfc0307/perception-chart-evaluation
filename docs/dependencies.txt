@@ -1,0 +1,13 @@
+Saved-result reproduction: Python 3.10+, NumPy 1.26.4.
+Tests: pytest 8 or 9.
+Training/inference: PyTorch 2.6+, transformers 4.44.2, huggingface-hub >=0.24,<1,
+safetensors >=0.4, PyYAML >=6, Pillow >=10, matplotlib >=3.8.
+Pinned-source AMT adapter: einops >=0.4, mido >=1.3, packaging >=20.
+Audio decoding: ffmpeg and ffprobe executables on PATH.
+Recorded core environment: Python 3.10, NumPy 1.26.4, torch 2.11.0+cu128,
+transformers 4.44.2. Exported run environment records contain the original details.
+
+The AMT source is cloned at its documented revision, not installed with the full
+upstream application's dependency set. The upstream package also supports other
+features and optional dependencies which this adapter does not call. No beat
+detector, MIDI-export pipeline or upstream quantization is used for these runs.

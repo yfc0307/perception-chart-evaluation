@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "synthetic_training_and_evaluation_tests": 8,
+  "four_view_training_smoke_included": true,
+  "benchmark_gate_tests": 99,
+  "portable_configs": [
+    "audio_chart_matched.json",
+    "audio_chart_matched_seed114514.json",
+    "audio_chart_matched_seed1919810.json",
+    "extract_amt_local.json",
+    "four_view_recovered.json",
+    "four_view_recovered_seed114514.json",
+    "four_view_recovered_seed1919810.json",
+    "recover_amt.json"
+  ],
+  "actual_corpus_reconstruction": {
+    "status": "passed",
+    "charts": 1067,
+    "array_equality_checks": 9603,
+    "audio_file_song_split_checks": 794,
+    "source_writes": false,
+    "method": "Rebuild every published chart feature array from released metadata and existing source bytes, exact NumPy array equality with original processed caches"
+  },
+  "generated_export_inventory": {
+    "audio_files": 77,
+    "generated_charts": 154,
+    "source_mutations": false,
+    "checks": "Actual selected exports, hashes, metadata, timing grids and encoding passed"
+  },
+  "live_song_aggregation_numeric_comparisons": 3266,
+  "live_song_aggregation_tolerance": 1e-12,
+  "experiment_code_scope": "Training, preparation, extraction adapters, frozen temporal/lane/generated scoring, song metrics. Upstream pretrained extractors and generator implementations are external."
+}

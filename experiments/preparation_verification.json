@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "charts": 1067,
+  "array_equality_checks": 9603,
+  "audio_file_song_split_checks": 794,
+  "source_writes": false,
+  "method": "Rebuild every published chart feature array from released metadata and existing source bytes, exact NumPy array equality with original processed caches"
+}

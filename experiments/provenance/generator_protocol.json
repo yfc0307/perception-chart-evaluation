@@ -1,0 +1,115 @@
+{
+  "scope": "Actual selected generation pipelines used in the test comparison",
+  "selected_outputs_per_generator": 77,
+  "songs": 74,
+  "audio_files": 77,
+  "generators": {
+    "mug": {
+      "common_settings": {
+        "model": "mugdiffusion",
+        "release_version": "1.0.0",
+        "repository": "https://github.com/Keytoyze/Mug-Diffusion",
+        "repository_commit": "c2903d4e3d7216d94ef512a9872bc77423c6e0ac",
+        "checkpoint_sha256": "af6ab91337d0ef6b518367082ac3f849448c6daaa01fd987678fb25ea44ca184",
+        "model_config_sha256": "aa70281a92f57e3abfed75e78d2bd455ed206dccd660b0893c7318abc3b26901",
+        "feature_config_sha256": "6b1f7bd0538d61902c661866aa22e3cee5c8180cabb8385668b45ce7b5968a1b",
+        "sampler": "DDIM",
+        "steps": 100,
+        "guidance_scale": 5.0,
+        "eta": 0.0,
+        "rank_status": "ranked",
+        "target_sr_policy": "arithmetic mean of all eligible retained human charts per recording",
+        "sr_tolerance": 0.2,
+        "batch_size": 4,
+        "initial_candidates": 4,
+        "candidate_cap": 16,
+        "seed_base": 202611210,
+        "conditioning": "full original audio plus ranked status and requested SR; no human notes",
+        "audio_features": {
+          "sample_rate": 22050,
+          "n_fft": 512,
+          "hop_length": 128,
+          "n_mels": 128,
+          "audio_note_window_ratio": 8,
+          "resampling": "model feature extraction only; exported audio copied byte-for-byte"
+        },
+        "timing": "verbatim ranked reference TimingPoints at export; frozen reference grid for fragmentation",
+        "snap_policy": "no snapping, no gridify, no BPM/beat estimation, no reference notes",
+        "mini_jack_cleanup": {
+          "function": "remove_intractable_mania_mini_jacks",
+          "jack_interval_ms": 90,
+          "applied_before_common_normalization": true
+        },
+        "selection_policy": "initial four seeds; adaptive SR conditioning only; no density or tempo editing"
+      },
+      "selection_rule": "closest measured no-mod SR within acceptance range; ties by candidate index then seed",
+      "common_normalization_policy": "integer-ms serialization, canonical 4K coordinates, no custom hitsounds; remove invalid/out-of-audio/duplicate onsets; clip EOF and same-lane overlaps; convert nonpositive holds to taps; no timing estimation/snapping or difficulty-driven note editing"
+    },
+    "mapper": {
+      "common_settings": {
+        "model": "Mapperatorinator-v32/gamemode=3",
+        "repository_commit": "d31a634710945d74eb8efb72d54c0ea85a6d60c2",
+        "checkpoint_revision": "74f22583400d259bf424819e11027c17933efe54",
+        "checkpoint_files_sha256": {
+          "config.json": "38486bbba93ba1f8b2701ade96d9b356d4e5d57e5b6fdd4ec118c0f03af198db",
+          "generation_config.json": "10b901beeb3c982c16c53cd5b37a4f9b3d4674fc70cbc3e64c7b20fdb0433f51",
+          "model.safetensors": "3d5d1c2a01ad462bcc99bafaaf44174bc47be099724574b17cd68016be5a863f",
+          "tokenizer.json": "737148191316146ba76b6b7b0c59646baff6002ef834734dd113a8eb1e5036da"
+        },
+        "target_sr_policy": "arithmetic mean of all eligible retained human charts per recording",
+        "generation_conditioning": {
+          "gamemode": 3,
+          "keycount": 4,
+          "year": 2024,
+          "hitsounded": false,
+          "mapper_id": null,
+          "beatmap_id": null,
+          "hold_note_ratio": null,
+          "scroll_speed_ratio": null,
+          "descriptors": null
+        },
+        "timing_inference": false,
+        "timing_resnapping": false,
+        "timing_context_version": "frozen-v2-explicit-reset-adjustments",
+        "acceptance_tolerance": 0.2,
+        "fixed_initial_seeds": [
+          1001,
+          2027,
+          3037,
+          4051
+        ],
+        "adaptive_budget": 16,
+        "adaptive_prompt_policy": "Correct closest measured candidate toward target, quantize to0.5-star conditioning bins; after3 adaptive attempts explore adjacent bin up to3 times, then retain best-supported bin with new seeds."
+      },
+      "selection_rule": "closest measured no-mod SR within acceptance range; ties by candidate index then seed",
+      "common_normalization_policy": "integer-ms serialization, canonical 4K coordinates, no custom hitsounds; remove invalid/out-of-audio/duplicate onsets; clip EOF and same-lane overlaps; convert nonpositive holds to taps; no timing estimation/snapping or difficulty-driven note editing",
+      "common_inference_config": {
+        "gamemode": 3,
+        "year": 2024,
+        "keycount": 4,
+        "lookback": 0.5,
+        "lookahead": 0.4,
+        "in_context": [
+          "TIMING"
+        ],
+        "output_type": [
+          "MAP"
+        ],
+        "cfg_scale": 1.0,
+        "temperature": 0.9,
+        "timing_temperature": 0.1,
+        "mania_column_temperature": 0.8,
+        "top_p": 0.9,
+        "top_k": 0,
+        "parallel": false,
+        "do_sample": true,
+        "num_beams": 1,
+        "super_timing": false,
+        "resnap_events": false,
+        "generate_positions": false,
+        "precision": "bf16"
+      }
+    }
+  },
+  "source_records_sha256": "5b6349dc9799a0842fa6f34392be0ff1012036e6d2fca44bd93021a6e0fef791"
+}

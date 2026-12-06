@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "started_utc": "2026-12-05T12:16:52.311905+00:00",
+  "script_sha256": "ab981bb68ddc3e29a59091c062d41c3bca7f7bf204ba51c7d8183e6c8e22ccbb",
+  "run_dir": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514",
+  "views": [
+    "A",
+    "C",
+    "S",
+    "V"
+  ],
+  "expected_pairs": [
+    "A-C",
+    "A-V",
+    "S-C",
+    "S-V",
+    "fused"
+  ],
+  "test_evaluation_performed": false,
+  "training_performed": false,
+  "epochs_completed": 42,
+  "optimizer_steps": 1680,
+  "all_logged_metrics_finite": true,
+  "all_validation_galleries_complete": true,
+  "validation_counts": {
+    "audio": 79,
+    "charts": 100,
+    "recordings": 79
+  },
+  "best_epoch_one_based": 34,
+  "stop_reason": "early_stopping",
+  "checkpoints": {
+    "best.pt": {
+      "sha256": "eceea058b61ef8976d1c085adbe8a5c15ff3ea56aaae12622d765fc455701838",
+      "bytes": 214515877,
+      "epoch_one_based": 34,
+      "global_step": 1360,
+      "strict_model_load": true,
+      "model_and_optimizer_finite": true,
+      "optimizer_scheduler_scaler_load": true,
+      "optimizer_moment_shapes_valid": true,
+      "resume_cursor_valid": true,
+      "rng_state_present": true,
+      "checkpoint_matches_training_log": true,
+      "saved_input_hashes_match": true,
+      "verified_input_hashes": 751,
+      "fresh_validation_matches_saved_metrics_exactly": true,
+      "validation_report": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514/validation_best.json",
+      "scores_output": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514/validation_best_scores.npz",
+      "selection_score": 0.3960500203101023
+    },
+    "latest.pt": {
+      "sha256": "051aabf48099025e60a71453a64dfc8717719b6729a94bd3623e20cd915abe5b",
+      "bytes": 214518933,
+      "epoch_one_based": 42,
+      "global_step": 1680,
+      "strict_model_load": true,
+      "model_and_optimizer_finite": true,
+      "optimizer_scheduler_scaler_load": true,
+      "optimizer_moment_shapes_valid": true,
+      "resume_cursor_valid": true,
+      "rng_state_present": true,
+      "checkpoint_matches_training_log": true,
+      "saved_input_hashes_match": true,
+      "verified_input_hashes": 751,
+      "fresh_validation_matches_saved_metrics_exactly": true,
+      "validation_report": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514/validation_latest.json",
+      "scores_output": "<PROJECT_ROOT>/four_view/runs/four_view_recovered_seed114514/validation_latest_scores.npz",
+      "selection_score": 0.3789217090633432
+    }
+  },
+  "finished_utc": "2026-12-05T12:17:06.466027+00:00"
+}
