@@ -1,0 +1,692 @@
+{
+  "status": "passed",
+  "split": "validation",
+  "charts": 96,
+  "score_rows": 864,
+  "songs": 75,
+  "numeric_checks": 48,
+  "maximum_error": 3.3306690738754696e-16,
+  "independent_dot_product_maximum_error": 3.3306690738754696e-16,
+  "independent_binary_hand_optimizer": true,
+  "lane_conflicts": 0,
+  "all_candidates_preserve_exact_timing": true,
+  "all_candidates_achieve_maximum_left_onsets": true,
+  "manifest_sha256": "b053bfba238382223622f0825380813756e5dcb764fbfe2856908e7be3047cbf",
+  "scores_sha256": "a21f8ddac7e68faf6ecf1716d9f041d78e3cae3378cba2693115f6e6cfed979c",
+  "summary_sha256": "81693b10b5ed1618bd1ad5ec1546bc87afcd3efe9484619da3790676d79d599e",
+  "audit_script_sha256": "d9fba0d5c691863d383bd1625cc48df098fe5b532f1d29a1b400a523a4b1b8c9",
+  "per_chart": [
+    {
+      "chart_id": "chart_012d8fee8b4d4d462e950a07",
+      "notes": 894,
+      "original_left_onsets": 450,
+      "candidate_left_onsets": 844,
+      "independent_optimum": 844
+    },
+    {
+      "chart_id": "chart_0348d05e7cd00702f20e30e4",
+      "notes": 1485,
+      "original_left_onsets": 753,
+      "candidate_left_onsets": 1430,
+      "independent_optimum": 1430
+    },
+    {
+      "chart_id": "chart_052aa0fd2fe5633632bfd330",
+      "notes": 734,
+      "original_left_onsets": 373,
+      "candidate_left_onsets": 620,
+      "independent_optimum": 620
+    },
+    {
+      "chart_id": "chart_05b923d20108a12a9281c89a",
+      "notes": 1312,
+      "original_left_onsets": 654,
+      "candidate_left_onsets": 1174,
+      "independent_optimum": 1174
+    },
+    {
+      "chart_id": "chart_0bcc45b6c58d0a0c52e78c8b",
+      "notes": 614,
+      "original_left_onsets": 307,
+      "candidate_left_onsets": 605,
+      "independent_optimum": 605
+    },
+    {
+      "chart_id": "chart_0cd699dacb980d74345876b6",
+      "notes": 1119,
+      "original_left_onsets": 558,
+      "candidate_left_onsets": 1119,
+      "independent_optimum": 1119
+    },
+    {
+      "chart_id": "chart_0d15a73ad730be9502f80c88",
+      "notes": 924,
+      "original_left_onsets": 464,
+      "candidate_left_onsets": 799,
+      "independent_optimum": 799
+    },
+    {
+      "chart_id": "chart_101407c43a54f48c77c292d9",
+      "notes": 1086,
+      "original_left_onsets": 538,
+      "candidate_left_onsets": 949,
+      "independent_optimum": 949
+    },
+    {
+      "chart_id": "chart_1111ecd3253c2b08392dd9ff",
+      "notes": 1258,
+      "original_left_onsets": 629,
+      "candidate_left_onsets": 985,
+      "independent_optimum": 985
+    },
+    {
+      "chart_id": "chart_13597ffb4893c646ffe1e9ec",
+      "notes": 1015,
+      "original_left_onsets": 509,
+      "candidate_left_onsets": 849,
+      "independent_optimum": 849
+    },
+    {
+      "chart_id": "chart_13820081b4d83b15df71123f",
+      "notes": 1367,
+      "original_left_onsets": 680,
+      "candidate_left_onsets": 1180,
+      "independent_optimum": 1180
+    },
+    {
+      "chart_id": "chart_1c85bb65d019f4a21ab6b44a",
+      "notes": 1346,
+      "original_left_onsets": 670,
+      "candidate_left_onsets": 1184,
+      "independent_optimum": 1184
+    },
+    {
+      "chart_id": "chart_1ed59aa1bf130a15716a5ae3",
+      "notes": 1309,
+      "original_left_onsets": 654,
+      "candidate_left_onsets": 1254,
+      "independent_optimum": 1254
+    },
+    {
+      "chart_id": "chart_20ca2ad753b70f65f2a0d07c",
+      "notes": 1638,
+      "original_left_onsets": 839,
+      "candidate_left_onsets": 1638,
+      "independent_optimum": 1638
+    },
+    {
+      "chart_id": "chart_20f5ef369cb1d74672eb33f9",
+      "notes": 1017,
+      "original_left_onsets": 504,
+      "candidate_left_onsets": 933,
+      "independent_optimum": 933
+    },
+    {
+      "chart_id": "chart_247d720108c3863dada5ce50",
+      "notes": 1010,
+      "original_left_onsets": 501,
+      "candidate_left_onsets": 909,
+      "independent_optimum": 909
+    },
+    {
+      "chart_id": "chart_24f0a2c5be91494f232131a8",
+      "notes": 906,
+      "original_left_onsets": 458,
+      "candidate_left_onsets": 899,
+      "independent_optimum": 899
+    },
+    {
+      "chart_id": "chart_250a064e2a8aced158838351",
+      "notes": 928,
+      "original_left_onsets": 460,
+      "candidate_left_onsets": 834,
+      "independent_optimum": 834
+    },
+    {
+      "chart_id": "chart_26c6545022ee600697178592",
+      "notes": 1021,
+      "original_left_onsets": 497,
+      "candidate_left_onsets": 1019,
+      "independent_optimum": 1019
+    },
+    {
+      "chart_id": "chart_279804daf4f01d1b7c1ee386",
+      "notes": 834,
+      "original_left_onsets": 428,
+      "candidate_left_onsets": 750,
+      "independent_optimum": 750
+    },
+    {
+      "chart_id": "chart_2a194fc3ca1ef0a35500ee17",
+      "notes": 1356,
+      "original_left_onsets": 678,
+      "candidate_left_onsets": 1354,
+      "independent_optimum": 1354
+    },
+    {
+      "chart_id": "chart_2b217705173a11bd7742ec5a",
+      "notes": 1382,
+      "original_left_onsets": 683,
+      "candidate_left_onsets": 1372,
+      "independent_optimum": 1372
+    },
+    {
+      "chart_id": "chart_2c70bdc8dec4baa2387a60f9",
+      "notes": 956,
+      "original_left_onsets": 474,
+      "candidate_left_onsets": 795,
+      "independent_optimum": 795
+    },
+    {
+      "chart_id": "chart_30a2d8905b8643e48e4abff1",
+      "notes": 779,
+      "original_left_onsets": 389,
+      "candidate_left_onsets": 765,
+      "independent_optimum": 765
+    },
+    {
+      "chart_id": "chart_3675bf9a3f745920e3285a77",
+      "notes": 866,
+      "original_left_onsets": 437,
+      "candidate_left_onsets": 865,
+      "independent_optimum": 865
+    },
+    {
+      "chart_id": "chart_390ba6e5dc67e168b9487ff6",
+      "notes": 844,
+      "original_left_onsets": 426,
+      "candidate_left_onsets": 788,
+      "independent_optimum": 788
+    },
+    {
+      "chart_id": "chart_39627b18f57e42db78297058",
+      "notes": 1622,
+      "original_left_onsets": 805,
+      "candidate_left_onsets": 1605,
+      "independent_optimum": 1605
+    },
+    {
+      "chart_id": "chart_3dde0f291ba02713bcd6d40f",
+      "notes": 858,
+      "original_left_onsets": 433,
+      "candidate_left_onsets": 792,
+      "independent_optimum": 792
+    },
+    {
+      "chart_id": "chart_3ee98795889e573f77c55bb4",
+      "notes": 1124,
+      "original_left_onsets": 570,
+      "candidate_left_onsets": 1006,
+      "independent_optimum": 1006
+    },
+    {
+      "chart_id": "chart_42be8a1a8e095da5431513c0",
+      "notes": 1349,
+      "original_left_onsets": 676,
+      "candidate_left_onsets": 1349,
+      "independent_optimum": 1349
+    },
+    {
+      "chart_id": "chart_491a01e06d7865721729af52",
+      "notes": 924,
+      "original_left_onsets": 462,
+      "candidate_left_onsets": 781,
+      "independent_optimum": 781
+    },
+    {
+      "chart_id": "chart_4df4f1ccdca0e8997572f170",
+      "notes": 1256,
+      "original_left_onsets": 632,
+      "candidate_left_onsets": 1245,
+      "independent_optimum": 1245
+    },
+    {
+      "chart_id": "chart_4fdc3ae30082b246f63bce0d",
+      "notes": 1390,
+      "original_left_onsets": 696,
+      "candidate_left_onsets": 1390,
+      "independent_optimum": 1390
+    },
+    {
+      "chart_id": "chart_5205b392252b8863794a0851",
+      "notes": 979,
+      "original_left_onsets": 485,
+      "candidate_left_onsets": 813,
+      "independent_optimum": 813
+    },
+    {
+      "chart_id": "chart_58fd80bbdaf3cbfca3f25559",
+      "notes": 757,
+      "original_left_onsets": 380,
+      "candidate_left_onsets": 747,
+      "independent_optimum": 747
+    },
+    {
+      "chart_id": "chart_5ae8e2810e91dd8198886802",
+      "notes": 1188,
+      "original_left_onsets": 602,
+      "candidate_left_onsets": 1157,
+      "independent_optimum": 1157
+    },
+    {
+      "chart_id": "chart_5c526b1457fc7be0a8244c65",
+      "notes": 1347,
+      "original_left_onsets": 674,
+      "candidate_left_onsets": 1267,
+      "independent_optimum": 1267
+    },
+    {
+      "chart_id": "chart_6499ed8776b1b7bffb1b8ee9",
+      "notes": 794,
+      "original_left_onsets": 396,
+      "candidate_left_onsets": 760,
+      "independent_optimum": 760
+    },
+    {
+      "chart_id": "chart_65e44d390f935c66191a326c",
+      "notes": 1376,
+      "original_left_onsets": 679,
+      "candidate_left_onsets": 1376,
+      "independent_optimum": 1376
+    },
+    {
+      "chart_id": "chart_66405e80bd091e19a2e98e5f",
+      "notes": 754,
+      "original_left_onsets": 375,
+      "candidate_left_onsets": 710,
+      "independent_optimum": 710
+    },
+    {
+      "chart_id": "chart_691b2dbd07a87a18ede9091b",
+      "notes": 1051,
+      "original_left_onsets": 522,
+      "candidate_left_onsets": 1034,
+      "independent_optimum": 1034
+    },
+    {
+      "chart_id": "chart_6ca80c7e4255d6cce7e728a6",
+      "notes": 941,
+      "original_left_onsets": 471,
+      "candidate_left_onsets": 884,
+      "independent_optimum": 884
+    },
+    {
+      "chart_id": "chart_6cf8bf604c8a2034432c7bdd",
+      "notes": 1478,
+      "original_left_onsets": 751,
+      "candidate_left_onsets": 1468,
+      "independent_optimum": 1468
+    },
+    {
+      "chart_id": "chart_6e0a6450af8b53230e8f8ec4",
+      "notes": 1136,
+      "original_left_onsets": 575,
+      "candidate_left_onsets": 1103,
+      "independent_optimum": 1103
+    },
+    {
+      "chart_id": "chart_70346ef34ad2e0a84f4a0ed6",
+      "notes": 854,
+      "original_left_onsets": 432,
+      "candidate_left_onsets": 722,
+      "independent_optimum": 722
+    },
+    {
+      "chart_id": "chart_707d6abd0f7344a1ef3cdfe4",
+      "notes": 1216,
+      "original_left_onsets": 611,
+      "candidate_left_onsets": 1205,
+      "independent_optimum": 1205
+    },
+    {
+      "chart_id": "chart_70a5030c67dc1267c05f864d",
+      "notes": 1191,
+      "original_left_onsets": 591,
+      "candidate_left_onsets": 1191,
+      "independent_optimum": 1191
+    },
+    {
+      "chart_id": "chart_75cf70e8b773d0aabeafc494",
+      "notes": 786,
+      "original_left_onsets": 396,
+      "candidate_left_onsets": 782,
+      "independent_optimum": 782
+    },
+    {
+      "chart_id": "chart_785f0da754dbbf0f4e897081",
+      "notes": 1739,
+      "original_left_onsets": 876,
+      "candidate_left_onsets": 1620,
+      "independent_optimum": 1620
+    },
+    {
+      "chart_id": "chart_796489749abc07561ec1ddb8",
+      "notes": 806,
+      "original_left_onsets": 402,
+      "candidate_left_onsets": 806,
+      "independent_optimum": 806
+    },
+    {
+      "chart_id": "chart_7b68b814588b966fd52207a5",
+      "notes": 1090,
+      "original_left_onsets": 547,
+      "candidate_left_onsets": 971,
+      "independent_optimum": 971
+    },
+    {
+      "chart_id": "chart_7dc0ebd1b1052eea68f76d5d",
+      "notes": 1254,
+      "original_left_onsets": 642,
+      "candidate_left_onsets": 1248,
+      "independent_optimum": 1248
+    },
+    {
+      "chart_id": "chart_875ee46a434007501e5830eb",
+      "notes": 946,
+      "original_left_onsets": 470,
+      "candidate_left_onsets": 903,
+      "independent_optimum": 903
+    },
+    {
+      "chart_id": "chart_8bb3ce75ba5865d9b5239b16",
+      "notes": 1855,
+      "original_left_onsets": 920,
+      "candidate_left_onsets": 1690,
+      "independent_optimum": 1690
+    },
+    {
+      "chart_id": "chart_8fe47cc81b68e8b18610c09d",
+      "notes": 1481,
+      "original_left_onsets": 743,
+      "candidate_left_onsets": 1471,
+      "independent_optimum": 1471
+    },
+    {
+      "chart_id": "chart_9068352d5c2c8b63904edbe7",
+      "notes": 872,
+      "original_left_onsets": 437,
+      "candidate_left_onsets": 809,
+      "independent_optimum": 809
+    },
+    {
+      "chart_id": "chart_94e5c67fada8204da8057b54",
+      "notes": 886,
+      "original_left_onsets": 445,
+      "candidate_left_onsets": 775,
+      "independent_optimum": 775
+    },
+    {
+      "chart_id": "chart_96519ed3a0adc264d27871b4",
+      "notes": 958,
+      "original_left_onsets": 478,
+      "candidate_left_onsets": 927,
+      "independent_optimum": 927
+    },
+    {
+      "chart_id": "chart_97b610cfd5fc4dff22c905ba",
+      "notes": 1443,
+      "original_left_onsets": 726,
+      "candidate_left_onsets": 1368,
+      "independent_optimum": 1368
+    },
+    {
+      "chart_id": "chart_9c887a165df4722d49e50596",
+      "notes": 1386,
+      "original_left_onsets": 685,
+      "candidate_left_onsets": 1372,
+      "independent_optimum": 1372
+    },
+    {
+      "chart_id": "chart_9f263707c15ed23d18216a2a",
+      "notes": 740,
+      "original_left_onsets": 370,
+      "candidate_left_onsets": 721,
+      "independent_optimum": 721
+    },
+    {
+      "chart_id": "chart_a023a0a32b37e09580243f76",
+      "notes": 853,
+      "original_left_onsets": 426,
+      "candidate_left_onsets": 819,
+      "independent_optimum": 819
+    },
+    {
+      "chart_id": "chart_a56977ce0fecc58101a4af05",
+      "notes": 932,
+      "original_left_onsets": 465,
+      "candidate_left_onsets": 771,
+      "independent_optimum": 771
+    },
+    {
+      "chart_id": "chart_a57161cf2a93347a962f1376",
+      "notes": 1895,
+      "original_left_onsets": 943,
+      "candidate_left_onsets": 1892,
+      "independent_optimum": 1892
+    },
+    {
+      "chart_id": "chart_a5c2e365b44b52a660199ae8",
+      "notes": 1107,
+      "original_left_onsets": 566,
+      "candidate_left_onsets": 1106,
+      "independent_optimum": 1106
+    },
+    {
+      "chart_id": "chart_a7447765794c3c5aaed6dce1",
+      "notes": 873,
+      "original_left_onsets": 440,
+      "candidate_left_onsets": 853,
+      "independent_optimum": 853
+    },
+    {
+      "chart_id": "chart_aa6c995c1d40506d021a41b1",
+      "notes": 805,
+      "original_left_onsets": 407,
+      "candidate_left_onsets": 756,
+      "independent_optimum": 756
+    },
+    {
+      "chart_id": "chart_aa7e3aa2a1f9b80cd293a8d0",
+      "notes": 976,
+      "original_left_onsets": 489,
+      "candidate_left_onsets": 818,
+      "independent_optimum": 818
+    },
+    {
+      "chart_id": "chart_ae45547549403ded90e9f88b",
+      "notes": 797,
+      "original_left_onsets": 397,
+      "candidate_left_onsets": 700,
+      "independent_optimum": 700
+    },
+    {
+      "chart_id": "chart_afab34739fc0b21f050065da",
+      "notes": 1214,
+      "original_left_onsets": 610,
+      "candidate_left_onsets": 1203,
+      "independent_optimum": 1203
+    },
+    {
+      "chart_id": "chart_b06fa93622719a7d25b5b226",
+      "notes": 1123,
+      "original_left_onsets": 576,
+      "candidate_left_onsets": 1116,
+      "independent_optimum": 1116
+    },
+    {
+      "chart_id": "chart_b147dd4f25d5c2668410e0c5",
+      "notes": 1042,
+      "original_left_onsets": 521,
+      "candidate_left_onsets": 975,
+      "independent_optimum": 975
+    },
+    {
+      "chart_id": "chart_b8ff5f299fb11aca24ce2941",
+      "notes": 1091,
+      "original_left_onsets": 552,
+      "candidate_left_onsets": 984,
+      "independent_optimum": 984
+    },
+    {
+      "chart_id": "chart_b94fe545cf3bb096236f9ab4",
+      "notes": 1595,
+      "original_left_onsets": 800,
+      "candidate_left_onsets": 1396,
+      "independent_optimum": 1396
+    },
+    {
+      "chart_id": "chart_bda5663472378e2980fb053e",
+      "notes": 1565,
+      "original_left_onsets": 781,
+      "candidate_left_onsets": 1552,
+      "independent_optimum": 1552
+    },
+    {
+      "chart_id": "chart_c17918faacfacec8bec50129",
+      "notes": 1384,
+      "original_left_onsets": 684,
+      "candidate_left_onsets": 1324,
+      "independent_optimum": 1324
+    },
+    {
+      "chart_id": "chart_c28ae52d2e71dcd2a6df491a",
+      "notes": 1756,
+      "original_left_onsets": 870,
+      "candidate_left_onsets": 1638,
+      "independent_optimum": 1638
+    },
+    {
+      "chart_id": "chart_c8c0365b93b81aecb4147904",
+      "notes": 1300,
+      "original_left_onsets": 642,
+      "candidate_left_onsets": 1300,
+      "independent_optimum": 1300
+    },
+    {
+      "chart_id": "chart_c8cb4361643e568478763639",
+      "notes": 1641,
+      "original_left_onsets": 824,
+      "candidate_left_onsets": 1552,
+      "independent_optimum": 1552
+    },
+    {
+      "chart_id": "chart_cc06232c8516ad595250afff",
+      "notes": 1081,
+      "original_left_onsets": 547,
+      "candidate_left_onsets": 1047,
+      "independent_optimum": 1047
+    },
+    {
+      "chart_id": "chart_cd61cfcd8314833288a1009f",
+      "notes": 1385,
+      "original_left_onsets": 696,
+      "candidate_left_onsets": 1222,
+      "independent_optimum": 1222
+    },
+    {
+      "chart_id": "chart_cfa0c4dd1216ff5c7753d0ae",
+      "notes": 1552,
+      "original_left_onsets": 776,
+      "candidate_left_onsets": 1506,
+      "independent_optimum": 1506
+    },
+    {
+      "chart_id": "chart_d29c661d4e1a4bc531e683a1",
+      "notes": 779,
+      "original_left_onsets": 388,
+      "candidate_left_onsets": 649,
+      "independent_optimum": 649
+    },
+    {
+      "chart_id": "chart_dc1bcd789329e2e9eabf126b",
+      "notes": 1711,
+      "original_left_onsets": 857,
+      "candidate_left_onsets": 1685,
+      "independent_optimum": 1685
+    },
+    {
+      "chart_id": "chart_e1627dd608a9f0cac4d48d13",
+      "notes": 1156,
+      "original_left_onsets": 579,
+      "candidate_left_onsets": 1007,
+      "independent_optimum": 1007
+    },
+    {
+      "chart_id": "chart_e3469c7f0b338d0444e86508",
+      "notes": 741,
+      "original_left_onsets": 383,
+      "candidate_left_onsets": 647,
+      "independent_optimum": 647
+    },
+    {
+      "chart_id": "chart_e447025769342a2192f62d53",
+      "notes": 1425,
+      "original_left_onsets": 699,
+      "candidate_left_onsets": 1222,
+      "independent_optimum": 1222
+    },
+    {
+      "chart_id": "chart_e46a704572ceded37a27b328",
+      "notes": 787,
+      "original_left_onsets": 391,
+      "candidate_left_onsets": 785,
+      "independent_optimum": 785
+    },
+    {
+      "chart_id": "chart_e69c45262b18580467e63402",
+      "notes": 898,
+      "original_left_onsets": 452,
+      "candidate_left_onsets": 837,
+      "independent_optimum": 837
+    },
+    {
+      "chart_id": "chart_e8a0347575d57407715850e5",
+      "notes": 705,
+      "original_left_onsets": 355,
+      "candidate_left_onsets": 695,
+      "independent_optimum": 695
+    },
+    {
+      "chart_id": "chart_ea7d822eb7f599cde0574d19",
+      "notes": 970,
+      "original_left_onsets": 494,
+      "candidate_left_onsets": 806,
+      "independent_optimum": 806
+    },
+    {
+      "chart_id": "chart_ec2c3f6ecb438f9c88bb132b",
+      "notes": 1523,
+      "original_left_onsets": 764,
+      "candidate_left_onsets": 1494,
+      "independent_optimum": 1494
+    },
+    {
+      "chart_id": "chart_eefb4946a6e2bc250e1f4409",
+      "notes": 1749,
+      "original_left_onsets": 879,
+      "candidate_left_onsets": 1634,
+      "independent_optimum": 1634
+    },
+    {
+      "chart_id": "chart_ef28a13ba54a3c50900b5fac",
+      "notes": 1515,
+      "original_left_onsets": 766,
+      "candidate_left_onsets": 1480,
+      "independent_optimum": 1480
+    },
+    {
+      "chart_id": "chart_fc76d0b8e0a1a87dc333a95f",
+      "notes": 1456,
+      "original_left_onsets": 723,
+      "candidate_left_onsets": 1350,
+      "independent_optimum": 1350
+    },
+    {
+      "chart_id": "chart_fdf071addfd6b67359f2e61e",
+      "notes": 1496,
+      "original_left_onsets": 765,
+      "candidate_left_onsets": 1490,
+      "independent_optimum": 1490
+    }
+  ]
+}

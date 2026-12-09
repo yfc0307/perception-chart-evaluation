@@ -26,7 +26,8 @@ from fourview.song_retrieval import song_retrieval_metrics, summarize_seeds
 
 SEEDS = (20261202, 114514, 1919810)
 METHODS = ("two_view", "four_view", "fusion")
-TRACKS = ("temporal_validation", "temporal_test", "lanes_validation", "lanes_test", "generated_test")
+TRACKS = ("temporal_validation", "temporal_test", "lanes_validation", "lanes_test", "generated_test",
+          "hand_bias_validation", "hand_bias_test")
 MANIFEST = "experiments/provenance/export_manifest.json"
 
 

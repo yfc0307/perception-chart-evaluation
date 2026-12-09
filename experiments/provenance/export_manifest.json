@@ -992,6 +992,90 @@
     "four_view/artifacts/quality_extensions_v1/generated/imports/mug/rec_f77c65ef45a9c03f/generation.json": {
       "sha256": "3a904be0411b4a2fa8903fe7bd049cdd348306d312a5ec3022f94f9515916539",
       "bytes": 98820
+    },
+    "four_view/artifacts/hand_bias_v1/validation/evaluation.json": {
+      "sha256": "22318f28def3b7cd8a384af64fcf92480c67e6853aad9aca910847b1e6237dfa",
+      "bytes": 19729
+    },
+    "four_view/artifacts/hand_bias_v1/validation/independent_audit.json": {
+      "sha256": "df52de21f2755094bcc38825d0695766334a7944eacbb80e88bb7e43ddd52d07",
+      "bytes": 19778
+    },
+    "four_view/artifacts/hand_bias_v1/validation/scores.json": {
+      "sha256": "a21f8ddac7e68faf6ecf1716d9f041d78e3cae3378cba2693115f6e6cfed979c",
+      "bytes": 424375
+    },
+    "four_view/artifacts/hand_bias_v1/validation/summary.json": {
+      "sha256": "81693b10b5ed1618bd1ad5ec1546bc87afcd3efe9484619da3790676d79d599e",
+      "bytes": 715445
+    },
+    "four_view/artifacts/hand_bias_v1/validation/manifest.json": {
+      "sha256": "b053bfba238382223622f0825380813756e5dcb764fbfe2856908e7be3047cbf",
+      "bytes": 564441
+    },
+    "four_view/artifacts/hand_bias_v1/validation/scoring_protocol.json": {
+      "sha256": "97b7ebd32edc840fac3f1f70b0d9e6ca6d56ce1b61cadc7d71b49ad2574cc221",
+      "bytes": 1430
+    },
+    "four_view/artifacts/hand_bias_v1/test/evaluation.json": {
+      "sha256": "e5cae2c5258035e2fe0b5f15e3afa8aa01526945ecb1d44c84c51d79dc9e95f4",
+      "bytes": 19464
+    },
+    "four_view/artifacts/hand_bias_v1/test/independent_audit.json": {
+      "sha256": "154ec23e415b56a5b5cc6f35909cec6f0b01eca8e9e196c2202b9b01f062adc0",
+      "bytes": 21967
+    },
+    "four_view/artifacts/hand_bias_v1/test/scores.json": {
+      "sha256": "5984756ee646d2ad247fb9adeca568c0d625796a6ce7fb76a662b0f19ccf1475",
+      "bytes": 468109
+    },
+    "four_view/artifacts/hand_bias_v1/test/summary.json": {
+      "sha256": "41446df4a2b03687104579e8b0e76da26368d9cb3c618693ab732c0f83ea053c",
+      "bytes": 708969
+    },
+    "four_view/artifacts/hand_bias_v1/test/manifest.json": {
+      "sha256": "fd4523b198bbd8d182043b16a876c5da09aecd3b78df54c1511c12907a8cccff",
+      "bytes": 627088
+    },
+    "four_view/artifacts/hand_bias_v1/test/scoring_protocol.json": {
+      "sha256": "df760d091e43fc15dbfc5f877965ce5c7a723833f4958efd35b9243e2da802d1",
+      "bytes": 1430
+    },
+    "four_view/artifacts/hand_bias_v1/protocol_frozen.json": {
+      "sha256": "2a1e43f91f719223d0361cc4763864ae13f5cda90a377c177c29628a48ecffab",
+      "bytes": 2989
+    },
+    "four_view/artifacts/hand_bias_v1/completion.json": {
+      "sha256": "2e8334cea2b91041f5d1e15b3de59a36d573f199664de6c5f19a915908aa2f55",
+      "bytes": 2618
+    },
+    "four_view/artifacts/hand_bias_validation_prepare.log": {
+      "sha256": "997307b60fd7453cac96f46536b25e0d30a6122a44375ea60b8c0d4e2dd56141",
+      "bytes": 2583
+    },
+    "four_view/artifacts/hand_bias_validation_evaluate.log": {
+      "sha256": "25285423498822916e8aa82ee8eaca6d13a54591335a2551cb004023c49d3c34",
+      "bytes": 2672
+    },
+    "four_view/artifacts/hand_bias_freeze.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "four_view/artifacts/hand_bias_test_prepare.log": {
+      "sha256": "0ee565b57003afe1c41f7c99ab567d2944c832cd9584ec267626f624e171dffb",
+      "bytes": 2353
+    },
+    "four_view/artifacts/hand_bias_test_evaluate.log": {
+      "sha256": "874d5713ae3e99063ee4369c2e10c5c13725a656ebf489edfa7213305fc022e4",
+      "bytes": 2421
+    },
+    "four_view/artifacts/hand_bias_final_verification.log": {
+      "sha256": "f0471043b170e01ecedb6db028fd305b8c29debb454795b7e232a2e5d71a7324",
+      "bytes": 2312
+    },
+    "four_view/artifacts/hand_bias_v1/verification_tests.txt": {
+      "sha256": "f708ec6e1df102685b2c27d62fdfe0b76984129c79ed463786aab2d22e721711",
+      "bytes": 101
     }
   },
   "public_files": {
@@ -1888,9 +1972,188 @@
         "experiments/provenance/generated_pipeline_records.json.gz"
       ],
       "transformation": "Extracted common settings after equality checks across all77 outputs per generator. Full per-output logs retained."
+    },
+    "data/scores/hand_bias_test.json.gz": {
+      "sha256": "8d99678801ce7f6630608abdef93db700d510091c847778ea9e6c1eb2a5cd101",
+      "bytes": 32540,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/test/scores.json"
+      ],
+      "transformation": "Frozen numerical scores preserved. Song identity key and prefix normalized."
+    },
+    "data/scores/hand_bias_validation.json.gz": {
+      "sha256": "79db2126218f44ffdfcaa17880124f6f2de3323dd47f21f0884088d845cb2aff",
+      "bytes": 29268,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/validation/scores.json"
+      ],
+      "transformation": "Frozen numerical scores preserved. Song identity key and prefix normalized."
+    },
+    "experiments/logs/hand_bias/hand_bias_final_verification.log": {
+      "sha256": "5d7912eeae715596469ebf37267792cae716a541c1ed3200be7cb044db269764",
+      "bytes": 1973,
+      "sources": [
+        "four_view/artifacts/hand_bias_final_verification.log"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/logs/hand_bias/hand_bias_freeze.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "sources": [
+        "four_view/artifacts/hand_bias_freeze.log"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/logs/hand_bias/hand_bias_test_evaluate.log": {
+      "sha256": "f071a488271bd8bcc257a71c0906878c7a45157c55a9376fe097154a8aa73d51",
+      "bytes": 2307,
+      "sources": [
+        "four_view/artifacts/hand_bias_test_evaluate.log"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/logs/hand_bias/hand_bias_test_prepare.log": {
+      "sha256": "414110e4195568c6639846d404a76176d506908aac3878e4396802b9e2f373eb",
+      "bytes": 2246,
+      "sources": [
+        "four_view/artifacts/hand_bias_test_prepare.log"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/logs/hand_bias/hand_bias_validation_evaluate.log": {
+      "sha256": "71d1ea88040c3cfb295b05d48da379e96df62f5134429fdc1535ccc655386e7d",
+      "bytes": 2569,
+      "sources": [
+        "four_view/artifacts/hand_bias_validation_evaluate.log"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/logs/hand_bias/hand_bias_validation_prepare.log": {
+      "sha256": "425ccdaf971504b53284136fd4c7172e5a9a63f36910285632777eb758f80c34",
+      "bytes": 2487,
+      "sources": [
+        "four_view/artifacts/hand_bias_validation_prepare.log"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/logs/hand_bias/verification_tests.txt": {
+      "sha256": "b3bd2a9c130afdba2b2f0a909d61a5dbbae8d593f6bf49ca6b0c8ff99b59022e",
+      "bytes": 99,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/verification_tests.txt"
+      ],
+      "transformation": "Actual diagnostic execution log with local paths sanitized."
+    },
+    "experiments/provenance/hand_bias/completion.json": {
+      "sha256": "a1d45f0836a398be8cf43152329a40681cee53085ff7beb362f43f0310145929",
+      "bytes": 2527,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/completion.json"
+      ],
+      "transformation": "Archived freeze and completion metadata with local paths sanitized."
+    },
+    "experiments/provenance/hand_bias/protocol_frozen.json": {
+      "sha256": "9d42ec15369ccf9c968551cd75b03b087e9d0f21ad4ed8afa3f4a64445b2f388",
+      "bytes": 2900,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/protocol_frozen.json"
+      ],
+      "transformation": "Archived freeze and completion metadata with local paths sanitized."
+    },
+    "experiments/provenance/hand_bias/test/evaluation.json": {
+      "sha256": "4fc78e9bfa3e92a8f8d70d367f7611ba91099c6e610a02adcb0bf5c45dd8e80f",
+      "bytes": 18561,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/test/evaluation.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/test/independent_audit.json": {
+      "sha256": "08e3cee9ab2773d633fc36400df2b2c49b3af601fd222d8b1ea31f9cd6c17c14",
+      "bytes": 21198,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/test/independent_audit.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/test/manifest.json.gz": {
+      "sha256": "9e7cef0faa6fa2704f41480090cc53142f11b26c5f1811ef13c8f4ab57ce5dae",
+      "bytes": 51550,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/test/manifest.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/test/scoring_protocol.json": {
+      "sha256": "56dc58b3806588c2dd5b220c2ebb3465a27fd783d94a3ac559a6d3ad4f041bcd",
+      "bytes": 1398,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/test/scoring_protocol.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/validation/evaluation.json": {
+      "sha256": "1bf295053725007ecdb6dfe8a65ffe21a23a23a3fd4f9c7f36aa362645fd13e6",
+      "bytes": 18835,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/validation/evaluation.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/validation/independent_audit.json": {
+      "sha256": "296678d3dd8803069eda6c40658ae4ac2ea476751fa7014408785051db2b071d",
+      "bytes": 19086,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/validation/independent_audit.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/validation/manifest.json.gz": {
+      "sha256": "0fb53a7911e66b8b182f5cdc60f295d16a3ffe580206420302f1ef8920d63dda",
+      "bytes": 46676,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/validation/manifest.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "experiments/provenance/hand_bias/validation/scoring_protocol.json": {
+      "sha256": "50a023b21fe8391d2ca31319048f6d8947073a3dec9b4dfc70751ffc51bc6d46",
+      "bytes": 1398,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/validation/scoring_protocol.json"
+      ],
+      "transformation": "Archived metadata and audit. Local paths sanitized and song prefixes normalized. No chart arrays or embeddings included."
+    },
+    "results/reference/hand_bias_test.json": {
+      "sha256": "e121ab21bc5738dc0d90efc87d7db114ffded2b58595b42452569dbd4c928823",
+      "bytes": 693890,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/test/summary.json"
+      ],
+      "transformation": "Original song-level summary with unchanged numeric values and normalized song identities."
+    },
+    "results/reference/hand_bias_validation.json": {
+      "sha256": "be8682db4d30394087631691fa6d896127fef9ac9f7de4fe9b2fd20458be0656",
+      "bytes": 700198,
+      "sources": [
+        "four_view/artifacts/hand_bias_v1/validation/summary.json"
+      ],
+      "transformation": "Original song-level summary with unchanged numeric values and normalized song identities."
     }
   },
   "export_script_sha256": "cdb1d970e258774659a7e139a6aa524470692452e0bf74f16bcfe852e105a041",
   "note": "Original source hashes describe private archival artifacts. Public hashes describe their portable exports and are not interchangeable.",
-  "supplementary_export": "generator_protocol.json is a compact derived common-settings view of the exported complete generation records."
+  "supplementary_export": "generator_protocol.json is a compact derived common-settings view of the exported complete generation records.",
+  "hand_bias_extension": {
+    "export_date": "2026-12-07",
+    "direction": "left_only",
+    "validation_candidates": 96,
+    "test_candidates": 107,
+    "frozen_score_rows": 1827,
+    "original_score_values_preserved": true,
+    "source_completion_sha256": "2e8334cea2b91041f5d1e15b3de59a36d573f199664de6c5f19a915908aa2f55",
+    "export_helper_sha256": "96177e527f358a8d0fabe714de9fd184bae8fe933e54d812d043a309f1178d7b",
+    "public_runner_adjustment": "Freeze tests use the public location tests/test_song_benchmark.py. Numerical methods are unchanged."
+  }
 }

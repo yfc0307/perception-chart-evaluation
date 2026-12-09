@@ -1,0 +1,34 @@
+{
+  "protocol": {
+    "version": "hand_bias_v1",
+    "condition": "left_hand_bias",
+    "direction": "left_only_lanes_0_and_1",
+    "transformation": "globally maximize left-hand onset count under collision-free lane occupancy",
+    "secondary_objective": "minimize changed lane assignments then changes of lane index within a hand",
+    "candidate_selection": "one deterministic candidate per original including unchanged outcomes",
+    "scope": "whole chart including holds crossing bars, same original cohorts as previous diagnostics",
+    "labels": "original versus concentrated left-hand demand, not independently verified quality labels",
+    "model_seeds": [
+      20261202,
+      114514,
+      1919810
+    ],
+    "methods": [
+      "two_view",
+      "four_view",
+      "fusion"
+    ],
+    "precision": "fp32",
+    "tf32": false,
+    "chart_batch_size": 3,
+    "tie_tolerance": 1e-06,
+    "identity_tolerance": 1e-05,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 20261206,
+    "weighting": "charts within audio file, audio files within song, equal songs",
+    "gate": "structural and numerical validation only, no minimum preference rate",
+    "test_status": "exploratory extension after previous test analyses, no retraining or selection"
+  },
+  "signature": "648e75c80afab3f5c2356eb9f1d3f4ee49935cc4f31f13971cb980ffcb684ff8",
+  "created_utc": "2026-12-07T04:11:37.118458+00:00"
+}

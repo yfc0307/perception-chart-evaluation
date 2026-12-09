@@ -38,7 +38,8 @@ def draw(data: dict, output: Path, preview: Path | None = None) -> None:
     plt.rcParams.update({"font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8.5,
                          "legend.fontsize": 8, "pdf.fonttype": 42, "ps.fonttype": 42,
                          "font.family": "DejaVu Sans"})
-    fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.75),
+    height = 2.75 + .25 * max(0, max(len(p["rows"]) for p in data["panels"]) - 5)
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, height),
                              gridspec_kw={"width_ratios": [1.10, 1.]})
     handles = []
     for index, (ax, panel) in enumerate(zip(axes, data["panels"])):
@@ -55,8 +56,12 @@ def draw(data: dict, output: Path, preview: Path | None = None) -> None:
             if index == 0:
                 handles.append(handle)
         ax.axvline(50, color=".5", linewidth=.8, linestyle="--")
+        limits = [100 * endpoint for row in panel["rows"]
+                  for method in methods for endpoint in row["values"][method["id"]][1:]]
+        lower = max(0, min(30, 10 * math.floor(min(limits) / 10)))
+        upper = min(100, max(80, 10 * math.ceil(max(limits) / 10)))
         ax.set(yticks=list(range(len(labels))), yticklabels=labels,
-               xlim=(30, 80), xticks=[30, 40, 50, 60, 70, 80],
+               xlim=(lower, upper), xticks=list(range(lower, upper + 1, 10)),
                xlabel="Preference (%)", title=panel["title"])
         ax.set_ylim(len(labels) - .50, -.50)
         ax.grid(axis="x", alpha=.18)

@@ -1,0 +1,51 @@
+{
+  "protocol": {
+    "version": "hand_bias_v1",
+    "condition": "left_hand_bias",
+    "direction": "left_only_lanes_0_and_1",
+    "transformation": "globally maximize left-hand onset count under collision-free lane occupancy",
+    "secondary_objective": "minimize changed lane assignments then changes of lane index within a hand",
+    "candidate_selection": "one deterministic candidate per original including unchanged outcomes",
+    "scope": "whole chart including holds crossing bars, same original cohorts as previous diagnostics",
+    "labels": "original versus concentrated left-hand demand, not independently verified quality labels",
+    "model_seeds": [
+      20261202,
+      114514,
+      1919810
+    ],
+    "methods": [
+      "two_view",
+      "four_view",
+      "fusion"
+    ],
+    "precision": "fp32",
+    "tf32": false,
+    "chart_batch_size": 3,
+    "tie_tolerance": 1e-06,
+    "identity_tolerance": 1e-05,
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 20261206,
+    "weighting": "charts within audio file, audio files within song, equal songs",
+    "gate": "structural and numerical validation only, no minimum preference rate",
+    "test_status": "exploratory extension after previous test analyses, no retraining or selection"
+  },
+  "implementation_sha256": {
+    "<PROJECT_ROOT>/four_view/scripts/run_bar_shuffle_benchmark.py": "db5ede62e76b597582ccc5356e4fd71dbae10e0438308a8537bc4111ab7acd1e",
+    "<PROJECT_ROOT>/four_view/fourview/bar_shuffle.py": "4c678918de78a29e24d7fb742ef14187d39465245b22a1dd015acc504e76b13a",
+    "<PROJECT_ROOT>/four_view/fourview/shuffle_metrics.py": "4e2818a17f649edaf527d9bc74709e0ac55797ae4b28be430193ca82b66b12e9",
+    "<PROJECT_ROOT>/four_view/scripts/run_hand_bias_benchmark.py": "f50b346da3f9e3c9c24a9aaa0918a34d4f1e6dec7307ae9d4e67fbc446da1865",
+    "<PROJECT_ROOT>/four_view/fourview/hand_bias.py": "54edb1097a21a69b278cde3700423246cae759b5b3b3929004930367b3a388c0",
+    "<PROJECT_ROOT>/four_view/fourview/song_benchmark.py": "eaf148e93c36ca9fac67a6dabb512290aa631825b699876bb0251e79b40702f8",
+    "<PROJECT_ROOT>/four_view/fourview/render.py": "85858c7f20fe6d94585e43e09231cfbc5a76cb3fefde7260259af2bbf5042a4a",
+    "<PROJECT_ROOT>/four_view/scripts/run_quality_extensions.py": "dd66b638a91016d217f610f80fccfb8071c1a89f86790f5ed52f2b492feb5e7d"
+  },
+  "validation_sha256": {
+    "manifest.json": "b053bfba238382223622f0825380813756e5dcb764fbfe2856908e7be3047cbf",
+    "scores.json": "a21f8ddac7e68faf6ecf1716d9f041d78e3cae3378cba2693115f6e6cfed979c",
+    "summary.json": "81693b10b5ed1618bd1ad5ec1546bc87afcd3efe9484619da3790676d79d599e",
+    "evaluation.json": "22318f28def3b7cd8a384af64fcf92480c67e6853aad9aca910847b1e6237dfa",
+    "independent_audit.json": "df52de21f2755094bcc38825d0695766334a7944eacbb80e88bb7e43ddd52d07"
+  },
+  "validation_accuracy_used_as_gate": false,
+  "frozen_utc": "2026-12-07T04:13:11.290690+00:00"
+}

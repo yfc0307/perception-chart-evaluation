@@ -128,6 +128,26 @@
               0.6509018393393393
             ]
           }
+        },
+        {
+          "label": "Left-hand bias",
+          "values": {
+            "two_view": [
+              0.5825825825825827,
+              0.5179992492492491,
+              0.6456456456456457
+            ],
+            "four_view": [
+              0.6163663663663663,
+              0.5457957957957958,
+              0.6861861861861862
+            ],
+            "fusion": [
+              0.5885885885885885,
+              0.5135135135135138,
+              0.6606606606606608
+            ]
+          }
         }
       ]
     },
@@ -207,6 +227,10 @@
     "artifacts/song_level_v1/benchmarks/lanes_test.json": "9101392b865aad6a64ab096587236dad62b1723f18b4070af43451700aa5dd62",
     "artifacts/song_level_v1/benchmarks/lanes_validation.json": "44e934b0e299f11379fb83017f714e71b2f1e032bddf3adfc1aaec4f70e07098",
     "artifacts/song_level_v1/benchmarks/generated_test.json": "7ca4588ebd7f143ccf65add7f15ee3a8e57113474922809c8ee8d7116fdb409a",
-    "artifacts/song_level_v1/benchmarks/temporal_validation.json": "ddf6b6e32a60dda955748e1ed70d296f1104d4a992acbe18a61e7ac6d3172aeb"
+    "artifacts/song_level_v1/benchmarks/temporal_validation.json": "ddf6b6e32a60dda955748e1ed70d296f1104d4a992acbe18a61e7ac6d3172aeb",
+    "artifacts/hand_bias_v1/validation/manifest.json": "b053bfba238382223622f0825380813756e5dcb764fbfe2856908e7be3047cbf",
+    "artifacts/hand_bias_v1/validation/summary.json": "81693b10b5ed1618bd1ad5ec1546bc87afcd3efe9484619da3790676d79d599e",
+    "artifacts/hand_bias_v1/test/manifest.json": "fd4523b198bbd8d182043b16a876c5da09aecd3b78df54c1511c12907a8cccff",
+    "artifacts/hand_bias_v1/test/summary.json": "41446df4a2b03687104579e8b0e76da26368d9cb3c618693ab732c0f83ea053c"
   }
 }

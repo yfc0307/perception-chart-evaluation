@@ -1,0 +1,53 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-12-07T04:15:18.250204+00:00",
+  "version": "hand_bias_v1",
+  "direction": "left_only",
+  "training_performed": false,
+  "wrong_audio_scoring_performed": false,
+  "frozen_protocol_sha256": "2a1e43f91f719223d0361cc4763864ae13f5cda90a377c177c29628a48ecffab",
+  "implementation_sha256": {
+    "<PROJECT_ROOT>/four_view/scripts/run_bar_shuffle_benchmark.py": "db5ede62e76b597582ccc5356e4fd71dbae10e0438308a8537bc4111ab7acd1e",
+    "<PROJECT_ROOT>/four_view/fourview/bar_shuffle.py": "4c678918de78a29e24d7fb742ef14187d39465245b22a1dd015acc504e76b13a",
+    "<PROJECT_ROOT>/four_view/fourview/shuffle_metrics.py": "4e2818a17f649edaf527d9bc74709e0ac55797ae4b28be430193ca82b66b12e9",
+    "<PROJECT_ROOT>/four_view/scripts/run_hand_bias_benchmark.py": "f50b346da3f9e3c9c24a9aaa0918a34d4f1e6dec7307ae9d4e67fbc446da1865",
+    "<PROJECT_ROOT>/four_view/fourview/hand_bias.py": "54edb1097a21a69b278cde3700423246cae759b5b3b3929004930367b3a388c0",
+    "<PROJECT_ROOT>/four_view/fourview/song_benchmark.py": "eaf148e93c36ca9fac67a6dabb512290aa631825b699876bb0251e79b40702f8",
+    "<PROJECT_ROOT>/four_view/fourview/render.py": "85858c7f20fe6d94585e43e09231cfbc5a76cb3fefde7260259af2bbf5042a4a",
+    "<PROJECT_ROOT>/four_view/scripts/run_quality_extensions.py": "dd66b638a91016d217f610f80fccfb8071c1a89f86790f5ed52f2b492feb5e7d"
+  },
+  "validation_then_test": true,
+  "engineering_checks_only_gate": true,
+  "focused_tests_passed": 31,
+  "previous_benchmark_sources_and_results_intact": true,
+  "splits": {
+    "validation": {
+      "counts": {
+        "charts": 96,
+        "audio_files": 76,
+        "songs": 75,
+        "candidates": 96,
+        "unchanged_candidates": 0
+      },
+      "score_rows": 864,
+      "identity_max_error": 1.380444061283015e-07,
+      "independent_audit": "passed",
+      "evaluation_sha256": "22318f28def3b7cd8a384af64fcf92480c67e6853aad9aca910847b1e6237dfa",
+      "independent_audit_sha256": "df52de21f2755094bcc38825d0695766334a7944eacbb80e88bb7e43ddd52d07"
+    },
+    "test": {
+      "counts": {
+        "charts": 107,
+        "audio_files": 77,
+        "songs": 74,
+        "candidates": 107,
+        "unchanged_candidates": 0
+      },
+      "score_rows": 963,
+      "identity_max_error": 1.0644403025672489e-07,
+      "independent_audit": "passed",
+      "evaluation_sha256": "e5cae2c5258035e2fe0b5f15e3afa8aa01526945ecb1d44c84c51d79dc9e95f4",
+      "independent_audit_sha256": "154ec23e415b56a5b5cc6f35909cec6f0b01eca8e9e196c2202b9b01f062adc0"
+    }
+  }
+}

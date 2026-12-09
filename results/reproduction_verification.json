@@ -1,9 +1,9 @@
 {
   "status": "passed",
-  "public_files_verified": 92,
-  "manifest_sha256": "37c26548d3ecfed09a476b389f84afb67bc6dd97a9a6a2219c811f6bd7414015",
-  "numeric_checks": 155783,
-  "identity_checks": 30118,
+  "public_files_verified": 113,
+  "manifest_sha256": "0fac146de0319d2621eca31ee9cc1b9c85062a8dffb19d921aff2f7d8405bc56",
+  "numeric_checks": 174669,
+  "identity_checks": 33770,
   "maximum_absolute_difference": 0.0,
   "absolute_tolerance": 1e-12,
   "bootstrap_samples": 10000,
@@ -18,7 +18,7 @@
   "model_training_performed": false,
   "checkpoint_reselection_performed": false,
   "implementation_sha256": {
-    "scripts/reproduce_results.py": "f1a09d79680d2a0cf4ba9c5a9d1dafc8e1eae9969c09377b3e529982173402e5",
+    "scripts/reproduce_results.py": "a35581a50c18ad4490886ca55b1a70bac159ed863c24203cca33f277eadeb7a2",
     "four_view/fourview/song_retrieval.py": "4ada5fecd0838b3367d3203dbee39973a941e44513ad058ca3cf05b274ccd413",
     "four_view/fourview/song_benchmark.py": "eaf148e93c36ca9fac67a6dabb512290aa631825b699876bb0251e79b40702f8",
     "four_view/fourview/shuffle_metrics.py": "4e2818a17f649edaf527d9bc74709e0ac55797ae4b28be430193ca82b66b12e9",

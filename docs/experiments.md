@@ -105,12 +105,33 @@ python experiments/run_experiments.py aggregate-live --temporal four_view/artifa
 
 The original runners preserve raw per-comparison scores, candidate arrays and engineering gates. Their immediate summary files use historical audio-file weighting. The final `aggregate-live` command produces the current equal-song summaries. It retains the original chart/audio pairing and averages variants within charts, charts within audio files, audio files within songs, then songs equally. Confidence intervals use 10,000 paired song resamples.
 
+## Left-hand concentration
+
+This extension uses the same 96 validation and 107 test originals as the previous diagnostic cohorts. One deterministic candidate per chart maximizes note onsets in lanes 0 and 1. Exact onset and release times, chord sizes and hold durations remain unchanged. A dynamic program prevents lane collisions, including across bar boundaries. Tie-breaking minimizes changed lanes and then changes of lane index within a hand. The objective concerns onset allocation. Hold-duration allocation is reported separately.
+
+After the temporal benchmark has completed:
+
+```sh
+python -m pytest -q four_view/tests/test_hand_bias.py four_view/tests/test_hand_bias_benchmark.py tests/test_song_benchmark.py
+python four_view/scripts/run_hand_bias_benchmark.py prepare --split validation
+python four_view/scripts/run_hand_bias_benchmark.py evaluate --split validation
+python four_view/scripts/audit_hand_bias_benchmark.py --split validation
+python four_view/scripts/run_hand_bias_benchmark.py freeze
+python four_view/scripts/run_hand_bias_benchmark.py prepare --split test
+python four_view/scripts/run_hand_bias_benchmark.py evaluate --split test
+python four_view/scripts/audit_hand_bias_benchmark.py --split test
+```
+
+Outputs are stored in `four_view/artifacts/hand_bias_v1/`. Its summaries already use equal song weighting and 10,000 paired song bootstrap resamples. Validation gates check engineering integrity without a preference threshold. The independent audit verifies the optimum with a separate binary-hand optimizer and reconstructs scores from saved embeddings. Saved-score reproduction includes the validation and test results without requiring the original assets.
+
 ## Generated charts
 
-The paper evaluates previously selected outputs from external projects:
+The paper evaluates complete chart-generation pipelines using previously selected outputs from these projects:
 
 - MuGDiffusion: `https://github.com/Keytoyze/Mug-Diffusion`, code revision `c2903d4e3d7216d94ef512a9872bc77423c6e0ac`.
 - Mapperatorinator: `https://github.com/OliBomby/Mapperatorinator`, code revision `d31a634710945d74eb8efb72d54c0ea85a6d60c2`, mania checkpoint revision `74f22583400d259bf424819e11027c17933efe54`.
+
+Timing references, difficulty conditioning, candidate selection and cleanup support alignment with the corpus's four-key format, ranked-chart conventions and target difficulty. These procedures are retained as parts of each pipeline. Mapperatorinator receives ranked-reference timing as input context. MuGDiffusion receives audio and chart attributes, and reference timing points are copied at export. Both pipelines target the mean star rating of retained ranked charts for each recording and select seeded candidates within 0.2 stars of that target. MuGDiffusion applies 90-ms minijack cleanup, and common normalization handles invalid, duplicate and hold-boundary events. One retained output per generator falls below three stars within the target tolerance. The released records preserve these exceptions.
 
 The 154 sanitized generation records in `experiments/provenance/generated_pipeline_records.json.gz` retain model settings, candidate selection and postprocessing. Generator source code, their weights, raw charts and audio are external inputs. This repository reproduces the reported comparisons from the saved scores. It does not regenerate the selected outputs with one command.
 
